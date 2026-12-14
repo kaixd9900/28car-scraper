@@ -86,13 +86,17 @@ def html_report(results, now) -> str:
     total = len(results)
     return f"""<!doctype html><html lang="zh-HK"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
 <title>28car 私人賣車 {now:%Y-%m-%d}</title>
 <style>
 *{{box-sizing:border-box}}
 body{{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;margin:16px;background:#f4f6f9;color:#1f2937}}
 h1{{font-size:19px;margin:0 0 10px}}
 .bar{{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 12px}}
-input,select{{padding:8px 10px;border:1px solid #d1d5db;border-radius:8px;background:#fff;font-size:14px}}
+input,select,button{{padding:8px 10px;border:1px solid #d1d5db;border-radius:8px;background:#fff;font-size:14px}}
+button{{cursor:pointer;color:#374151;font-weight:600}}
+button:hover{{background:#e5e7eb}}
 #q{{flex:1 1 200px;min-width:160px}}
 #cnt{{font-size:13px;color:#4b5563;font-weight:600;margin-left:auto}}
 table{{border-collapse:collapse;width:100%;background:#fff;font-size:14px;border-radius:10px;overflow:hidden}}
@@ -114,9 +118,11 @@ s{{color:#9ca3af;font-size:12px}}
   body{{margin:10px}}
   h1{{font-size:16px}}
   .bar{{position:sticky;top:0;z-index:10;background:#f4f6f9;padding:8px 0;margin:0 0 8px;border-bottom:1px solid #e5e7eb}}
+  input,select,button{{font-size:16px}}
   #q{{flex:1 1 100%}}
   #g,#m,#s{{flex:1 1 calc(50% - 4px);min-width:120px}}
-  #cnt{{flex:1 1 100%;margin-left:0}}
+  #rst{{padding:6px 12px;font-size:14px}}
+  #cnt{{margin-left:auto}}
   table,tbody,tr,td{{display:block;width:100%}}
   table{{background:transparent}}
   thead{{display:none}}
@@ -133,7 +139,7 @@ s{{color:#9ca3af;font-size:12px}}
 </style></head><body>
 <h1>28car 私人賣車庫 — 一星期內 ({now:%Y-%m-%d %H:%M} HKT)</h1>
 <div class="bar">
-  <input id="q" placeholder="搜尋 型號 / 簡評 / 聯絡…" oninput="f()">
+  <input id="q" type="search" placeholder="搜尋 型號 / 簡評 / 聯絡…" oninput="f()">
   <select id="g" onchange="f()"><option value="">全部組別</option><option value="core">主要目標</option><option value="similar">相近車款</option></select>
   <select id="m" onchange="f()"><option value="">全部車款</option>{model_opts}</select>
   <select id="s" onchange="sortRows()">
@@ -143,19 +149,22 @@ s{{color:#9ca3af;font-size:12px}}
     <option value="price_desc">價錢：高至低</option>
     <option value="year_desc">年份：新至舊</option>
   </select>
+  <button type="button" id="rst" onclick="resetAll()">重設</button>
   <span id="cnt">顯示 {total} / {total} 個盤</span>
 </div>
 <table id="t"><thead><tr><th>相</th><th>車款</th><th>年份</th><th>售價</th><th>里數</th><th>更新</th><th>聯絡</th><th>簡評</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table>
 <script>
 const total={total};
+const allRows=[...document.querySelectorAll('#t tbody tr')];
+allRows.forEach(tr=>{{tr._t=tr.textContent.toLowerCase();}});
 function f(){{
   const q=document.getElementById('q').value.trim().toLowerCase(),
         g=document.getElementById('g').value,
         m=document.getElementById('m').value;
   let shown=0;
-  document.querySelectorAll('#t tbody tr').forEach(tr=>{{
-    const ok=(!g||tr.dataset.g===g)&&(!m||tr.dataset.m===m)&&(!q||tr.innerText.toLowerCase().includes(q));
+  allRows.forEach(tr=>{{
+    const ok=(!g||tr.dataset.g===g)&&(!m||tr.dataset.m===m)&&(!q||tr._t.includes(q));
     tr.style.display=ok?'':'none';
     if(ok)shown++;
   }});
@@ -175,10 +184,18 @@ function sortRows(){{
     return 0;
   }}).forEach(r=>tb.appendChild(r));
 }}
+function resetAll(){{
+  document.getElementById('q').value='';
+  document.getElementById('g').value='';
+  document.getElementById('m').value='';
+  document.getElementById('s').value='default';
+  sortRows();
+  f();
+}}
 document.querySelectorAll('#t th').forEach((th,i)=>th.onclick=()=>{{
   const tb=document.querySelector('#t tbody'),rs=[...tb.rows],asc=th.dataset.asc!=='1';
   th.dataset.asc=asc?'1':'0';
-  const v=r=>{{const c=r.cells[i];return c.dataset.v!==undefined?(isNaN(c.dataset.v)?c.dataset.v:+c.dataset.v):c.innerText}};
+  const v=r=>{{const c=r.cells[i];return c.dataset.v!==undefined?(isNaN(c.dataset.v)?c.dataset.v:+c.dataset.v):c.textContent}};
   rs.sort((a,b)=>(v(a)>v(b)?1:v(a)<v(b)?-1:0)*(asc?1:-1)).forEach(r=>tb.appendChild(r));
 }});
 f();

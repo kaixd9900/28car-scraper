@@ -116,6 +116,14 @@ def _record_ns(r: dict) -> SimpleNamespace:
     )
 
 
+def _page_url(base: str, now: datetime) -> str:
+    base = (base or "").strip()
+    if not base:
+        return ""
+    sep = "&" if "?" in base else "?"
+    return f"{base}{sep}v={now:%Y%m%d%H%M}"
+
+
 def telegram(results, new, drops, now):
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
@@ -125,19 +133,19 @@ def telegram(results, new, drops, now):
 
     date = now.strftime("%Y-%m-%d")
     core_n = sum(1 for r in results if r.group == "core")
+    page_url = _page_url(os.environ.get("REPORT_URL") or "", now)
     report_path = Path(__file__).resolve().parent / "data" / "report.html"
-    has_report = report_path.exists()
-    report_url = os.environ.get("REPORT_URL")
+    attach_html = (not page_url) and report_path.exists()
 
     header = (
         f"🚗 <b>28car 私人賣車 {date}</b>\n"
         f"一星期內符合: {len(results)} 個 (主要 {core_n} / 相近 {len(results) - core_n})\n"
         f"🆕 新盤 {len(new)} · ⬇️ 減價 {len(drops)}"
     )
-    if has_report:
-        header += "\n📋 完整車盤見下方 HTML 附件（免登入直接睇）"
-    elif report_url:
-        header += f'\n<a href="{html.escape(report_url, quote=True)}">完整列表</a>'
+    if page_url:
+        header += f'\n🌐 <a href="{html.escape(page_url, quote=True)}">打開完整互動網頁（搜尋／篩選／排序）</a>'
+    elif attach_html:
+        header += "\n📋 完整車盤見下方 HTML 附件"
 
     new_sids = {r.sid for r in new}
     items: list[tuple[object, str]] = [
@@ -152,12 +160,13 @@ def telegram(results, new, drops, now):
 
     blocks = [_line(r, prefix) for r, prefix in items[:MAX_ITEMS]]
     if len(items) > MAX_ITEMS:
-        if has_report:
-            more = f"… 另外仲有 {len(items) - MAX_ITEMS} 個新盤/減價，請打開下方 HTML 附件睇完整列表。"
+        if page_url:
+            more = (
+                f"… 另外仲有 {len(items) - MAX_ITEMS} 個新盤/減價，請打開網頁睇完整列表：\n"
+                f'🌐 <a href="{html.escape(page_url, quote=True)}">打開完整互動網頁</a>'
+            )
         else:
-            more = f"… 另外仲有 {len(items) - MAX_ITEMS} 個新盤/減價，請睇完整列表。"
-            if report_url:
-                more += f'\n<a href="{html.escape(report_url, quote=True)}">打開完整列表</a>'
+            more = f"… 另外仲有 {len(items) - MAX_ITEMS} 個新盤/減價，請打開下方 HTML 附件睇完整列表。"
         blocks.append(more)
     if not blocks:
         blocks.append("今日冇新盤 / 減價。")
@@ -168,7 +177,7 @@ def telegram(results, new, drops, now):
             time.sleep(1.2)
         _send(token, chat_id, text)
 
-    if has_report:
+    if attach_html:
         time.sleep(1.2)
         _send_document(
             token,
@@ -177,7 +186,7 @@ def telegram(results, new, drops, now):
             f"28car_{date}.html",
             caption=f"📋 28car 一星期內完整列表 {date}（{len(results)} 個：主要 {core_n} / 相近 {len(results) - core_n}）",
         )
-    log.info("telegram sent (%d msg%s)", len(chunks), " + html" if has_report else "")
+    log.info("telegram sent (%d msg%s)", len(chunks), " + html" if attach_html else "")
 
 
 def send_test():
@@ -201,30 +210,36 @@ def send_test():
     pool.sort(key=lambda r: r.updated or "", reverse=True)
     samples = pool[:3]
 
+    now_hkt = datetime.now(HKT)
+    page_url = _page_url(os.environ.get("REPORT_URL") or "", now_hkt)
+
     header_lines = [
         "✅ <b>Telegram 測試成功！</b>",
         "每日香港時間 09:00 會自動推送 28car 私人賣車新盤同減價。",
         f"現時已收錄: {len(all_items)} 個 (主要 {core_n} / 相近 {sim_n})",
-        f"📋 完整車盤（{len(all_items)} 個）已附喺下方 HTML 檔，直接撳開就睇到（唔使登入 GitHub）。",
     ]
+    if page_url:
+        header_lines.append(f'🌐 <a href="{html.escape(page_url, quote=True)}">打開完整互動網頁（搜尋／篩選／排序）</a>')
+    else:
+        header_lines.append(f"📋 完整車盤（{len(all_items)} 個）已附喺下方 HTML 檔。")
 
     blocks = [_line(r, "🚗 ") for r in samples]
     for text in _chunks("\n".join(header_lines), blocks):
         _send(token, chat_id, text, strict=True)
 
-    now_hkt = datetime.now(HKT)
-    html_bytes = report.html_report(all_items, now_hkt).encode("utf-8")
-    time.sleep(1.2)
-    _send_document(
-        token,
-        chat_id,
-        html_bytes,
-        f"28car_{now_hkt:%Y-%m-%d}.html",
-        caption=f"📋 28car 一星期內完整列表 {now_hkt:%Y-%m-%d}（{len(all_items)} 個：主要 {core_n} / 相近 {sim_n}）",
-        strict=True,
-    )
-    log.info("test telegram sent (%d sample listings + html with %d total)", len(samples), len(all_items))
-    print(f"Test Telegram message + HTML ({len(all_items)} listings) sent successfully.")
+    if not page_url:
+        html_bytes = report.html_report(all_items, now_hkt).encode("utf-8")
+        time.sleep(1.2)
+        _send_document(
+            token,
+            chat_id,
+            html_bytes,
+            f"28car_{now_hkt:%Y-%m-%d}.html",
+            caption=f"📋 28car 一星期內完整列表 {now_hkt:%Y-%m-%d}（{len(all_items)} 個：主要 {core_n} / 相近 {sim_n}）",
+            strict=True,
+        )
+    log.info("test telegram sent (%d sample listings%s)", len(samples), "" if page_url else " + html")
+    print(f"Test Telegram message sent successfully ({len(samples)} sample listings).")
 
 
 if __name__ == "__main__":

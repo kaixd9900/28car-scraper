@@ -3,7 +3,8 @@
 每日香港時間 **09:00** 用 GitHub Actions 爬 [28car 私人賣車庫](https://www.28car.com/sell_lst.php)，
 搵出**最近 7 日內更新過、未售**嘅目標車款，推送去 Telegram，並將結果存入 `data/`。
 
-📋 **最新結果：[data/latest.md](data/latest.md)** · [CSV](data/latest.csv) · [HTML 報告](data/report.html)（下載後用瀏覽器開）
+📋 **互動網頁版（手機免登入、可搜尋／篩選／排序）：[https://kaixd9900.github.io/28car-scraper/](https://kaixd9900.github.io/28car-scraper/)**
+📄 原始檔案：[Markdown](data/latest.md) · [CSV](data/latest.csv) · [HTML](docs/index.html)
 
 ## 目標車款
 
@@ -31,7 +32,7 @@
 
 - 🆕 **新盤**：第一次見到嘅編號（第一次跑會將現有全部當新盤）
 - ⬇️ **減價**：同上次記錄比較，售價低咗
-- 單次推送最多詳細列出 **30 個**（優先顯示主要目標），同時會直接附帶 **`28car_YYYY-MM-DD.html` 完整互動列表**（手機免登入 GitHub 直接開，可按車款篩選、搜尋及按價錢／年份排序）。
+- 單次推送最多詳細列出 **30 個**（優先顯示主要目標），並附上 [互動網頁版](https://kaixd9900.github.io/28car-scraper/) 連結，Telegram 撳開即用搜尋、車款篩選同價錢／年份排序（Telegram Bot Token 及 Chat ID 繼續加密存於 GitHub Secrets）。
 
 ## 運作方式
 

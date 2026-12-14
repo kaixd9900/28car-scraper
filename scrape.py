@@ -36,6 +36,7 @@ import report
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
+DOCS = ROOT / "docs"
 HKT = ZoneInfo("Asia/Hong_Kong")
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -405,13 +406,16 @@ CSV_FIELDS = [
 
 def write_outputs(results: list[Listing], now: datetime):
     DATA.mkdir(exist_ok=True)
+    DOCS.mkdir(exist_ok=True)
     with open(DATA / "latest.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
         w.writeheader()
         for r in results:
             w.writerow(asdict(r))
     (DATA / "latest.md").write_text(report.markdown(results, now), encoding="utf-8")
-    (DATA / "report.html").write_text(report.html_report(results, now), encoding="utf-8")
+    html_text = report.html_report(results, now)
+    (DATA / "report.html").write_text(html_text, encoding="utf-8")
+    (DOCS / "index.html").write_text(html_text, encoding="utf-8")
 
 
 def sort_key(r: Listing):
