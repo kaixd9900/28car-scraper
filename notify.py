@@ -1,7 +1,9 @@
 """Telegram 推送: 新盤 + 減價。冇設定 secret 就自動略過。"""
 from __future__ import annotations
 
+from datetime import datetime
 import html
+import io
 import json
 import logging
 import os
@@ -9,10 +11,14 @@ import sys
 import time
 from pathlib import Path
 from types import SimpleNamespace
+from zoneinfo import ZoneInfo
 
 import requests
 
+import report
+
 log = logging.getLogger("28car.notify")
+HKT = ZoneInfo("Asia/Hong_Kong")
 MAX_LEN = 3900  # Telegram 上限 4096
 MAX_ITEMS = 30  # 單次推送最多列出幾多架詳情，避免洗版
 
@@ -60,6 +66,56 @@ def _send(token: str, chat_id: str, text: str, strict: bool = False):
         log.warning("telegram error %s: %s", r.status_code, r.text[:300])
 
 
+def _send_document(
+    token: str,
+    chat_id: str,
+    content: Path | bytes,
+    filename: str,
+    caption: str = "",
+    strict: bool = False,
+):
+    data_bytes = content.read_bytes() if isinstance(content, Path) else content
+    r = requests.post(
+        f"https://api.telegram.org/bot{token}/sendDocument",
+        data={"chat_id": chat_id, "caption": caption[:1024]},
+        files={"document": (filename, io.BytesIO(data_bytes), "text/html; charset=utf-8")},
+        timeout=60,
+    )
+    if not r.ok:
+        msg = f"Telegram sendDocument error {r.status_code}: {r.text[:300]}"
+        if strict:
+            raise RuntimeError(msg)
+        log.warning("telegram sendDocument error %s: %s", r.status_code, r.text[:300])
+
+
+def _record_ns(r: dict) -> SimpleNamespace:
+    return SimpleNamespace(
+        sid=r.get("sid") or "",
+        vid=r.get("vid") or "",
+        make=r.get("make") or "",
+        model=r.get("model") or "",
+        fuel=r.get("fuel") or "",
+        seats=r.get("seats") or "",
+        engine=r.get("engine") or "",
+        transmission=r.get("transmission") or "",
+        year=r.get("year"),
+        price=r.get("price"),
+        price_dropped=bool(r.get("price_dropped")),
+        updated=r.get("updated") or "",
+        summary=r.get("summary") or "",
+        matched=r.get("matched") or "",
+        group=r.get("group") or "core",
+        contact=r.get("contact") or "",
+        original_price=r.get("original_price"),
+        mileage=r.get("mileage") or "",
+        photo=r.get("photo") or "",
+        url=r.get("url") or "",
+        first_seen=r.get("first_seen") or "",
+        is_new=bool(r.get("is_new")),
+        prev_price=r.get("prev_price"),
+    )
+
+
 def telegram(results, new, drops, now):
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
@@ -69,13 +125,18 @@ def telegram(results, new, drops, now):
 
     date = now.strftime("%Y-%m-%d")
     core_n = sum(1 for r in results if r.group == "core")
+    report_path = Path(__file__).resolve().parent / "data" / "report.html"
+    has_report = report_path.exists()
+    report_url = os.environ.get("REPORT_URL")
+
     header = (
         f"🚗 <b>28car 私人賣車 {date}</b>\n"
         f"一星期內符合: {len(results)} 個 (主要 {core_n} / 相近 {len(results) - core_n})\n"
         f"🆕 新盤 {len(new)} · ⬇️ 減價 {len(drops)}"
     )
-    report_url = os.environ.get("REPORT_URL")
-    if report_url:
+    if has_report:
+        header += "\n📋 完整車盤見下方 HTML 附件（免登入直接睇）"
+    elif report_url:
         header += f'\n<a href="{html.escape(report_url, quote=True)}">完整列表</a>'
 
     new_sids = {r.sid for r in new}
@@ -91,9 +152,12 @@ def telegram(results, new, drops, now):
 
     blocks = [_line(r, prefix) for r, prefix in items[:MAX_ITEMS]]
     if len(items) > MAX_ITEMS:
-        more = f"… 另外仲有 {len(items) - MAX_ITEMS} 個新盤/減價，請睇完整列表。"
-        if report_url:
-            more += f'\n<a href="{html.escape(report_url, quote=True)}">打開完整列表</a>'
+        if has_report:
+            more = f"… 另外仲有 {len(items) - MAX_ITEMS} 個新盤/減價，請打開下方 HTML 附件睇完整列表。"
+        else:
+            more = f"… 另外仲有 {len(items) - MAX_ITEMS} 個新盤/減價，請睇完整列表。"
+            if report_url:
+                more += f'\n<a href="{html.escape(report_url, quote=True)}">打開完整列表</a>'
         blocks.append(more)
     if not blocks:
         blocks.append("今日冇新盤 / 減價。")
@@ -103,7 +167,17 @@ def telegram(results, new, drops, now):
         if i > 0:
             time.sleep(1.2)
         _send(token, chat_id, text)
-    log.info("telegram sent (%d msg)", len(chunks))
+
+    if has_report:
+        time.sleep(1.2)
+        _send_document(
+            token,
+            chat_id,
+            report_path,
+            f"28car_{date}.html",
+            caption=f"📋 28car 一星期內完整列表 {date}（{len(results)} 個：主要 {core_n} / 相近 {len(results) - core_n}）",
+        )
+    log.info("telegram sent (%d msg%s)", len(chunks), " + html" if has_report else "")
 
 
 def send_test():
@@ -116,44 +190,41 @@ def send_test():
 
     data_file = Path(__file__).resolve().parent / "data" / "listings.json"
     records = list(json.loads(data_file.read_text(encoding="utf-8")).values()) if data_file.exists() else []
-    core_n = sum(1 for r in records if r.get("group") == "core")
-    sim_n = len(records) - core_n
+    all_items = [_record_ns(r) for r in records]
+    all_items.sort(key=lambda r: (0 if r.group == "core" else 1, r.matched, -(r.year or 0), r.price or 10**9))
 
-    core_recs = [r for r in records if r.get("group") == "core"]
-    pool = core_recs if core_recs else records
-    pool.sort(key=lambda r: r.get("updated") or "", reverse=True)
+    core_n = sum(1 for r in all_items if r.group == "core")
+    sim_n = len(all_items) - core_n
 
-    samples = [
-        SimpleNamespace(
-            make=r.get("make") or "",
-            model=r.get("model") or "",
-            year=r.get("year"),
-            price=r.get("price"),
-            mileage=r.get("mileage") or "",
-            prev_price=r.get("prev_price"),
-            summary=r.get("summary") or "",
-            contact=r.get("contact") or "",
-            url=r.get("url") or "",
-            sid=r.get("sid") or "",
-            updated=r.get("updated") or "",
-        )
-        for r in pool[:3]
-    ]
+    core_recs = [r for r in all_items if r.group == "core"]
+    pool = list(core_recs if core_recs else all_items)
+    pool.sort(key=lambda r: r.updated or "", reverse=True)
+    samples = pool[:3]
 
     header_lines = [
         "✅ <b>Telegram 測試成功！</b>",
         "每日香港時間 09:00 會自動推送 28car 私人賣車新盤同減價。",
-        f"現時已收錄: {len(records)} 個 (主要 {core_n} / 相近 {sim_n})",
+        f"現時已收錄: {len(all_items)} 個 (主要 {core_n} / 相近 {sim_n})",
+        f"📋 完整車盤（{len(all_items)} 個）已附喺下方 HTML 檔，直接撳開就睇到（唔使登入 GitHub）。",
     ]
-    report_url = (os.environ.get("REPORT_URL") or "").strip()
-    if report_url:
-        header_lines.append(f'<a href="{html.escape(report_url, quote=True)}">完整列表</a>')
 
     blocks = [_line(r, "🚗 ") for r in samples]
     for text in _chunks("\n".join(header_lines), blocks):
         _send(token, chat_id, text, strict=True)
-    log.info("test telegram sent (%d sample listings)", len(samples))
-    print(f"Test Telegram message sent successfully ({len(samples)} sample listings).")
+
+    now_hkt = datetime.now(HKT)
+    html_bytes = report.html_report(all_items, now_hkt).encode("utf-8")
+    time.sleep(1.2)
+    _send_document(
+        token,
+        chat_id,
+        html_bytes,
+        f"28car_{now_hkt:%Y-%m-%d}.html",
+        caption=f"📋 28car 一星期內完整列表 {now_hkt:%Y-%m-%d}（{len(all_items)} 個：主要 {core_n} / 相近 {sim_n}）",
+        strict=True,
+    )
+    log.info("test telegram sent (%d sample listings + html with %d total)", len(samples), len(all_items))
+    print(f"Test Telegram message + HTML ({len(all_items)} listings) sent successfully.")
 
 
 if __name__ == "__main__":
