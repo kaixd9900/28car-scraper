@@ -1,0 +1,49 @@
+# 28car 私人賣車庫 爬蟲設定
+# 修改呢個檔就可以加/減車款，唔使改 code。
+
+lookback_days: 7          # 只要最近 N 日內更新過嘅盤
+only_unsold: true         # 只要「未售」
+max_price: null           # 例如 400000；null = 唔限
+max_pages_per_make: 80    # 每個車廠最多翻幾多頁（每頁 20 個盤；BMW 一星期大約 30 頁）
+request_delay_sec: [5, 9] # 每個 request 之間隨機等幾秒（28car 太快會出 busy page）
+fetch_details: true       # 入詳細頁攞電話、完整簡評、原價
+include_groups: [core, similar]
+
+# 28car 車廠代號 (h_f_mk)
+makes:
+  BMW: 7      # 寶馬
+  Benz: 36    # 平治
+  Audi: 5     # 奧迪
+  VW: 57      # 福士
+
+# pattern 係 regex，對住 28car 「型號」欄 (會轉做大楷)
+# (?<![A-Z0-9]) 確保 C200 唔會撞到 GLC200、A45 唔會撞到 CLA45
+models:
+  # ---------- 主要目標 (core) ----------
+  - {name: "BMW 320i G20", make: BMW, group: core, min_year: 2019, pattern: '(?<![A-Z0-9])320I'}
+  - {name: "BMW 330i",     make: BMW, group: core, pattern: '(?<![A-Z0-9])330I'}
+  - {name: "BMW 340i",     make: BMW, group: core, pattern: '(?<![A-Z0-9])M?340I'}
+  - {name: "BMW 420i",     make: BMW, group: core, pattern: '(?<![A-Z0-9])420I'}
+  - {name: "BMW 430i",     make: BMW, group: core, pattern: '(?<![A-Z0-9])430I'}
+  - {name: "BMW 440i",     make: BMW, group: core, pattern: '(?<![A-Z0-9])M?440I'}
+  - {name: "Benz C43",     make: Benz, group: core, pattern: '(?<![A-Z0-9])C[\s-]?43(?!\d)'}
+  - {name: "Benz C200",    make: Benz, group: core, pattern: '(?<![A-Z0-9])C[\s-]?200(?!\d)'}
+  - {name: "Benz C300",    make: Benz, group: core, pattern: '(?<![A-Z0-9])C[\s-]?300(?!\d)'}
+  - {name: "Benz CLA250",  make: Benz, group: core, pattern: '(?<![A-Z0-9])CLA[\s-]?250(?!\d)'}
+  - {name: "Benz CLA45",   make: Benz, group: core, pattern: '(?<![A-Z0-9])CLA[\s-]?45(?!\d)'}
+  - {name: "Benz A45",     make: Benz, group: core, pattern: '(?<![A-Z0-9])A[\s-]?45(?!\d)'}
+
+  # ---------- 相近車款 (similar) ----------
+  - {name: "BMW 330e",             make: BMW, group: similar, pattern: '(?<![A-Z0-9])330E'}
+  - {name: "BMW 325i/328i/335i",    make: BMW, group: similar, min_year: 2012, pattern: '(?<![A-Z0-9])3(25|28|35)I'}
+  - {name: "BMW 428i/435i",        make: BMW, group: similar, pattern: '(?<![A-Z0-9])4(28|35)I'}
+  - {name: "BMW 230i/M235i/M240i", make: BMW, group: similar, pattern: '(?<![A-Z0-9])(230I|M?240I|M235I)'}
+  - {name: "BMW M135i/M140i",      make: BMW, group: similar, pattern: '(?<![A-Z0-9])M1[34][05]I'}
+  - {name: "BMW M2/M3/M4",         make: BMW, group: similar, pattern: '(?<![A-Z0-9])M[234](?![0-9])'}
+  - {name: "Benz C180/C260",       make: Benz, group: similar, min_year: 2015, pattern: '(?<![A-Z0-9])C[\s-]?(180|250|260)(?!\d)'}
+  - {name: "Benz C350e/C63",       make: Benz, group: similar, pattern: '(?<![A-Z0-9])C[\s-]?(350|63)(?!\d)'}
+  - {name: "Benz CLA200/CLA35",    make: Benz, group: similar, pattern: '(?<![A-Z0-9])CLA[\s-]?(180|200|220|35)(?!\d)'}
+  - {name: "Benz A35/A250",        make: Benz, group: similar, pattern: '(?<![A-Z0-9])A[\s-]?(35|250)(?!\d)'}
+  - {name: "Audi S3/RS3",          make: Audi, group: similar, pattern: '(?<![A-Z0-9])R?S[\s-]?3(?!\d)'}
+  - {name: "Audi A4/S4/A5/S5",     make: Audi, group: similar, min_year: 2017, pattern: '(?<![A-Z0-9])(A4|S4|A5|S5|RS5)(?!\d)'}
+  - {name: "VW Golf GTI/R",        make: VW,   group: similar, pattern: 'GOLF.*(?:\bGTI\b|(?:\b|[78](?:\.5)?)R\b(?!\s*-?\s*LINE))|\bGTI\b'}
