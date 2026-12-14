@@ -1,0 +1,24 @@
+name: test-telegram
+
+on:
+  workflow_dispatch: {}    # 手動撳一下即時測試 Telegram 推送（唔會等爬蟲排隊）
+
+jobs:
+  test-telegram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Send test Telegram message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REPORT_URL: ${{ github.server_url }}/${{ github.repository }}/blob/main/data/latest.md
+        run: python notify.py --test

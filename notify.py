@@ -2,9 +2,13 @@
 from __future__ import annotations
 
 import html
+import json
 import logging
 import os
+import sys
 import time
+from pathlib import Path
+from types import SimpleNamespace
 
 import requests
 
@@ -43,13 +47,16 @@ def _chunks(header: str, blocks: list[str]):
         yield msg
 
 
-def _send(token: str, chat_id: str, text: str):
+def _send(token: str, chat_id: str, text: str, strict: bool = False):
     r = requests.post(
         f"https://api.telegram.org/bot{token}/sendMessage",
         data={"chat_id": chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"},
         timeout=30,
     )
     if not r.ok:
+        msg = f"Telegram API error {r.status_code}: {r.text[:300]}"
+        if strict:
+            raise RuntimeError(msg)
         log.warning("telegram error %s: %s", r.status_code, r.text[:300])
 
 
@@ -97,3 +104,62 @@ def telegram(results, new, drops, now):
             time.sleep(1.2)
         _send(token, chat_id, text)
     log.info("telegram sent (%d msg)", len(chunks))
+
+
+def send_test():
+    token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    chat_id = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    missing = [k for k, v in (("TELEGRAM_BOT_TOKEN", token), ("TELEGRAM_CHAT_ID", chat_id)) if not v]
+    if missing:
+        print(f"Missing required environment variable(s): {', '.join(missing)}", file=sys.stderr)
+        raise SystemExit(1)
+
+    data_file = Path(__file__).resolve().parent / "data" / "listings.json"
+    records = list(json.loads(data_file.read_text(encoding="utf-8")).values()) if data_file.exists() else []
+    core_n = sum(1 for r in records if r.get("group") == "core")
+    sim_n = len(records) - core_n
+
+    core_recs = [r for r in records if r.get("group") == "core"]
+    pool = core_recs if core_recs else records
+    pool.sort(key=lambda r: r.get("updated") or "", reverse=True)
+
+    samples = [
+        SimpleNamespace(
+            make=r.get("make") or "",
+            model=r.get("model") or "",
+            year=r.get("year"),
+            price=r.get("price"),
+            mileage=r.get("mileage") or "",
+            prev_price=r.get("prev_price"),
+            summary=r.get("summary") or "",
+            contact=r.get("contact") or "",
+            url=r.get("url") or "",
+            sid=r.get("sid") or "",
+            updated=r.get("updated") or "",
+        )
+        for r in pool[:3]
+    ]
+
+    header_lines = [
+        "✅ <b>Telegram 測試成功！</b>",
+        "每日香港時間 09:00 會自動推送 28car 私人賣車新盤同減價。",
+        f"現時已收錄: {len(records)} 個 (主要 {core_n} / 相近 {sim_n})",
+    ]
+    report_url = (os.environ.get("REPORT_URL") or "").strip()
+    if report_url:
+        header_lines.append(f'<a href="{html.escape(report_url, quote=True)}">完整列表</a>')
+
+    blocks = [_line(r, "🚗 ") for r in samples]
+    for text in _chunks("\n".join(header_lines), blocks):
+        _send(token, chat_id, text, strict=True)
+    log.info("test telegram sent (%d sample listings)", len(samples))
+    print(f"Test Telegram message sent successfully ({len(samples)} sample listings).")
+
+
+if __name__ == "__main__":
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    if "--test" in sys.argv[1:]:
+        send_test()
+    else:
+        print("Usage: python notify.py --test", file=sys.stderr)
+        raise SystemExit(2)
