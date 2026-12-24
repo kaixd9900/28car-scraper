@@ -76,6 +76,16 @@ class Listing:
     extra: dict = field(default_factory=dict)
 
 
+BLOCK_TITLES = ("just a moment", "attention required", "access denied", "cloudflare")
+
+
+def _page_title(text: str) -> str:
+    m = re.search(r"<title[^>]*>(.*?)</title>", text or "", flags=re.I | re.S)
+    if not m:
+        return ""
+    return re.sub(r"\s+", " ", html.unescape(m.group(1))).strip()[:80]
+
+
 # --------------------------------------------------------------------------- HTTP
 class Client:
     def __init__(self, delay: tuple[float, float]):
@@ -97,6 +107,8 @@ class Client:
             if m:
                 log.info("content host: %s", m.group(1))
                 return m.group(1)
+            title = _page_title(r.content.decode("big5hkscs", errors="replace"))
+            log.warning("resolve host unexpected response (status %s, loc=%r, title=%r), using fallback %s", r.status_code, loc, title, FALLBACK_HOST)
         except requests.RequestException as e:
             log.warning("resolve host failed: %s", e)
         return FALLBACK_HOST
@@ -123,9 +135,17 @@ class Client:
                 log.warning("request error (%s), retry %d", e, attempt)
                 time.sleep(10 * attempt)
                 continue
-            if "msg_busy.php" in text or r.status_code >= 500 or len(text) < 3000:
+            title = _page_title(text)
+            title_low = title.lower()
+            is_blocked = any(k in title_low for k in BLOCK_TITLES)
+            if r.status_code != 200 or "msg_busy.php" in text or len(text) < 3000 or is_blocked:
+                log.warning(
+                    "28car invalid/blocked page (status %s, %d bytes, title=%r), attempt %d/5",
+                    r.status_code, len(text), title, attempt,
+                )
+                if r.status_code in (401, 403) and attempt >= 2:
+                    raise RuntimeError(f"HTTP {r.status_code} blocked fetching {url} (title={title!r})")
                 wait = 20 * attempt
-                log.warning("28car busy / short page (status %s, %d bytes), sleep %ds", r.status_code, len(text), wait)
                 time.sleep(wait)
                 continue
             return text
@@ -285,6 +305,7 @@ def scrape(cfg: dict, now: datetime) -> list[Listing]:
     max_price = cfg.get("max_price")
     used_makes = {m["make"] for m in cfg["_models"]}
     results: list[Listing] = []
+    total_rows = 0
 
     for make_key, make_id in cfg["makes"].items():
         if make_key not in used_makes:
@@ -298,7 +319,10 @@ def scrape(cfg: dict, now: datetime) -> list[Listing]:
             page = client.fetch("sell_lst.php", {**form, "h_page": str(page_no)})
             rows, total = parse_list(page, now)
             if not rows:
+                if page_no == 1:
+                    log.warning("%s page 1 returned 0 rows (%d bytes, title=%r)", make_key, len(page), _page_title(page))
                 break
+            total_rows += len(rows)
             reached_cutoff = False
             for r in rows:
                 seen_make += 1
@@ -317,6 +341,9 @@ def scrape(cfg: dict, now: datetime) -> list[Listing]:
             if reached_cutoff:
                 break
             page_no += 1
+
+    if total_rows == 0:
+        raise RuntimeError("Scraped 0 listing rows across all makes — aborting without overwriting existing data")
 
     # 同一個盤可能出現喺兩頁 (翻頁期間有人更新)
     uniq: dict[str, Listing] = {}
