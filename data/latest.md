@@ -1,17 +1,17 @@
-# 28car 私人賣車 — 一星期內 (2026-12-24 12:46 HKT)
+# 28car 私人賣車 — 一星期內 (2026-12-24 15:01 HKT)
 
-共 345 個盤。🆕 = 今次第一次見到。[CSV](latest.csv) · [HTML](report.html)
+共 348 個盤。🆕 = 今次第一次見到。[CSV](latest.csv) · [HTML](report.html)
 
-## 主要目標 (205)
+## 主要目標 (208)
 
 | 車款 | 型號 | 年份 | 售價 | 里數 | 更新 | 聯絡 | 簡評 |
 |---|---|---|---|---|---|---|---|
 | BMW 320i G20 | [320i M SPORT](https://www.28car.com/sell_dsp.php?h_vid=679809128&h_vw=y) | 2021 | $128,000 ~~$148,000~~ |  | 12-22 17:52 | Yeung 電話:62777789 | 天窗 M Sport包圍 M Sport電動座椅 氣氛燈 GPS 後波鏡 Harman Kardon音響 M Sport… |
 | BMW 320i G20 | [320i M SPORT](https://www.28car.com/sell_dsp.php?h_vid=679787406&h_vw=y) | 2021 | $129,000 ~~$148,000~~ | 8萬公里 | 12-19 12:12 | Jack au 電話:98399444 | 2021制、1字、m sport 專屬套件、8萬公里、超靚原廠內籠、直版任驗、歡迎約試查詢 |
-| 🆕 BMW 320i G20 | [320iA M SPORT EDITION G20](https://www.28car.com/sell_dsp.php?h_vid=680819762&h_vw=y) | 2021 | $148,000 |  | 12-23 05:40 | adrian chan 電話:92795991 | 2021製 1首 5座 灰色黑色皮籠 BMW 320IA M SPORT TD1373 |
+| BMW 320i G20 | [320iA M SPORT EDITION G20](https://www.28car.com/sell_dsp.php?h_vid=680819762&h_vw=y) | 2021 | $148,000 |  | 12-23 05:40 | adrian chan 電話:92795991 | 2021製 1首 5座 灰色黑色皮籠 BMW 320IA M SPORT TD1373 |
 | BMW 320i G20 | [320i M SPORT G20](https://www.28car.com/sell_dsp.php?h_vid=680288373&h_vw=y) | 2021 | $167,999 ~~$168,000~~ | 2萬km | 12-24 08:28 | DOMINIC 電話:63060663 | 0首、2萬km、原廠M sport package、詳細描述在留言區、歡迎上會trade in |
+| 🆕 BMW 320i G20 | [320i M SPORT G20](https://www.28car.com/sell_dsp.php?h_vid=680829906&h_vw=y) | 2020 | $148,000 ~~$158,000~~ |  | 12-24 14:02 | 陳 Chris chan 電話:66060605 | 行貨、h/k音響、天窗、keylessgo、後泊鏡、msport包圍、大迫力、頂級半皮猄皮桶座、Bluetooth、gp… |
 | BMW 320i G20 | [320i M SPORT G20](https://www.28car.com/sell_dsp.php?h_vid=680304662&h_vw=y) | 2020 | $148,000 |  | 12-23 13:07 | 蔡生 電話:63372121 | 0首 天窗 M Sport包圍 M Sport電動座椅 氣氛燈 GPS 後波鏡 Harman Kardon音響 M Sp… |
-| 🆕 BMW 320i G20 | [320i M SPORT G20](https://www.28car.com/sell_dsp.php?h_vid=680693762&h_vw=y) | 2020 | $148,000 ~~$158,000~~ |  | 12-22 16:45 | 陳 Chris chan 電話:66060605 | 行貨、h/k音響、天窗、keylessgo、後泊鏡、msport包圍、大迫力、頂級半皮猄皮桶座、Bluetooth、gp… |
 | BMW 320i G20 | [320i M SPORT G20](https://www.28car.com/sell_dsp.php?h_vid=679100017&h_vw=y) | 2020 | $148,000 ~~$158,000~~ | 5萬公里 | 12-22 01:50 | Keith Lee 電話:95311937 | 1首行貨 5萬公里 M SPORT 天窗 氣氛燈 KEYLESS 後拍鏡頭藍牙免提 原廠導航 內外新淨 |
 | BMW 320i G20 | [320i M SPORT](https://www.28car.com/sell_dsp.php?h_vid=680410295&h_vw=y) | 2020 | $148,000 ~~$158,000~~ |  | 12-20 14:42 | wa 電話:55056337 | 行貨0首、天窗、包圍、氣氛燈、泊車鏡、HK音響、LED燈、後排冷氣、導航、KEYLESS GO、藍芽音樂、18吋軨 |
 | BMW 320i G20 | [320i M SPORT G20](https://www.28car.com/sell_dsp.php?h_vid=680511095&h_vw=y) | 2020 | $148,000 ~~$158,000~~ |  | 12-20 13:03 | chris 電話:97769550 | 行貨、h/k音響、天窗、keylessgo、後泊鏡、msport包圍、大迫力、頂級半皮猄皮桶座、Bluetooth、gp… |
@@ -36,7 +36,7 @@
 | BMW 420i | [420iA COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=677543162&h_vw=y) | 2021 | $218,001 ~~$238,000~~ |  | 12-23 13:41 | 黃先生 電話:93244428 | M package、行貨1手、天窗、KeylessGo、數碼錶板、360泊車感應、GPS、鏡頭、氣氛燈 |
 | BMW 420i | [420iA COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=674257539&h_vw=y) | 2020 | $178,000 ~~$188,000~~ | 59xxx公里 | 12-22 11:07 | John 電話:92007751 | 行貨 1字 59xxx公里 21登記 MSport版 天窗 泊車鏡頭 導航 keyless 氣氛燈 腳踢尾冚 20吋BB… |
 | BMW 420i | [420iA GRAN COUPE](https://www.28car.com/sell_dsp.php?h_vid=663354095&h_vw=y) | 2018 | $78,000 ~~$88,000~~ |  | 12-21 18:01 | Sunny 電話:98792298 | 行貨、0>1、Gran Coupe 4門5座轎跑、Facelift新版、電子錶板、原廠GPS導航、天窗、腳踢電動尾門、泊… |
-| 🆕 BMW 420i | [420iA GRAN COUPE](https://www.28car.com/sell_dsp.php?h_vid=671637273&h_vw=y) | 2018 | $98,000 | 64xxxkm | 12-23 16:39 | Ricky 電話:68407615 | 3字牌簿里數64xxx km4門5座Sport版泊 剛續牌費 到08/27 已換全車油水 車機能連接Apple CarP… |
+| BMW 420i | [420iA GRAN COUPE](https://www.28car.com/sell_dsp.php?h_vid=671637273&h_vw=y) | 2018 | $98,000 | 64xxxkm | 12-23 16:39 | Ricky 電話:68407615 | 3字牌簿里數64xxx km4門5座Sport版泊 剛續牌費 到08/27 已換全車油水 車機能連接Apple CarP… |
 | BMW 420i | [420iA CABRIO F33](https://www.28car.com/sell_dsp.php?h_vid=676941273&h_vw=y) | 2016 | $68,880 ~~$78,000~~ | 10萬公里 | 12-18 19:19 | Abi Lam 電郵:abilsw22@gmail.com | 白色/黑籠 1首 10萬公里 全電動硬頂篷 電座椅 Keyless 泊車鏡頭 有花 不合原理主義者 內籠新淨 機件好精神 |
 | BMW 420i | [420iA COUPE](https://www.28car.com/sell_dsp.php?h_vid=676283940&h_vw=y) | 2015 | $38,000 ~~$58,000~~ | 63xxxkm | 12-23 13:32 | Ms Cheng 電話:98899907 | 罕有0首車 咪少63xxxkm 天窗 電尾門 電動記憶皮座 keyless go 泊車鏡頭 藍芽 內外新淨企理 |
 | BMW 420i | [420iA GRAN COUPE 428i](https://www.28car.com/sell_dsp.php?h_vid=664089662&h_vw=y) | 2015 | $38,000 ~~$39,000~~ | 67000km | 12-19 00:02 | Dean 電話:56699963 | 2 hands, 67000km, license expired, MOT valid, too good condi… |
@@ -51,14 +51,14 @@
 | Benz A45 | [A45S](https://www.28car.com/sell_dsp.php?h_vid=676509128&h_vw=y) | 2020 | $378,000 ~~$378,001~~ | 100Km | 12-18 12:21 | Thomas YAU 電話:98588316 | 仁孚行貨 1字牌簿 低咪 0-100Km/h 3.9秒 Keyless-Go Burmester 環繞音響 全景式電動天… |
 | Benz A45 | [AMG A45S4MATIC](https://www.28car.com/sell_dsp.php?h_vid=666240662&h_vw=y) | 2020 | $387,996 ~~$448,000~~ | 48000km | 12-21 14:13 | Neighbourcar-Jay 電話:54099282 | 0首、48000km、盲點提示、天窗、後拍鏡頭 |
 | Benz A45 | [A45S](https://www.28car.com/sell_dsp.php?h_vid=664681295&h_vw=y) | 2020 | $387,999 ~~$448,000~~ | 48000km | 12-17 15:34 | Jay 電話:54099282 | 0首48000km、盲點提示、天窗、後拍鏡頭、氣氛燈、動態調整座椅、Apple CarPlay / Android Au… |
-| Benz A45 | [A45 S AMG](https://www.28car.com/sell_dsp.php?h_vid=664656906&h_vw=y) | 2020 | $388,001 ~~$448,000~~ |  | 12-20 11:38 | David 電話:91590296 | 0首車、天窗、後泊鏡頭、氣氛燈、暖桶蹬、carplay、android auto、盲点提示、.歡迎約睇! |
+| Benz A45 | [A45 S AMG](https://www.28car.com/sell_dsp.php?h_vid=664656906&h_vw=y) | 2020 | $388,000 ~~$448,000~~ |  | 12-24 14:21 | David 電話:91590296 | 0首車、天窗、後泊鏡頭、氣氛燈、暖桶蹬、carplay、android auto、盲点提示、.歡迎約睇! |
 | Benz A45 | [A45S](https://www.28car.com/sell_dsp.php?h_vid=664689095&h_vw=y) | 2020 | $397,888 ~~$448,000~~ | 48000km | 12-18 14:22 | Leung 電話:96895634 | 0首48000km AMG桶凳 動態調整座椅 盲點提示 天窗 後拍鏡頭 氣氛燈、歡迎上會高價trade in舊車 |
 | Benz A45 | [A45 AMG](https://www.28car.com/sell_dsp.php?h_vid=679626339&h_vw=y) | 2014 | $89,809 |  | 12-24 08:24 | 得 電話:90303689 | 14制A45 AMG全景天幕AMG桶坐原廠後泊鏡多功能撥片+/-包圍直版車靚保証免修即用歡迎約試 |
 | Benz C200 | [C200 AMG ESTATE](https://www.28car.com/sell_dsp.php?h_vid=680606940&h_vw=y) | 2022 | $238,000 | 2萬幾公里 | 12-21 15:01 | Wong Stephen 電話:92618343 | 行貨、0首、只行2萬幾公里、雙天窗、CarPlay、氣氛燈、電尾冚、360泊車鏡頭、牌費到2027年8月 |
-| Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=679278339&h_vw=y) | 2022 | $252,000 ~~$288,000~~ | 4萬km | 12-23 06:30 | Kin 電話:59013901 | 1首 4萬km c63樣 中尾喉 armaspeed intake 19吋AMG鈴 碳纖軚盤 車主極錫車 移民放售 歡迎… |
-| 🆕 Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=680757662&h_vw=y) | 2022 | $257,000 ~~$288,000~~ | 4萬公里 | 12-23 14:58 | WING 電話:98676675 | 2022岀廠、行貨0首、4萬公里、雙天窗、360鏡頭、CarPlay、63包圍、AMG鈴、開關喉、牌費至27年9月 |
+| Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=679278339&h_vw=y) | 2022 | $250,000 ~~$288,000~~ | 4萬km | 12-24 14:31 | Kin 電話:59013901 | 1首 4萬km c63樣 中尾喉 armaspeed intake 19吋AMG鈴 碳纖軚盤 車主極錫車 移民放售 歡迎… |
+| Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=680757662&h_vw=y) | 2022 | $257,000 ~~$288,000~~ | 4萬公里 | 12-23 14:58 | WING 電話:98676675 | 2022岀廠、行貨0首、4萬公里、雙天窗、360鏡頭、CarPlay、63包圍、AMG鈴、開關喉、牌費至27年9月 |
 | Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=680675162&h_vw=y) | 2022 | $257,000 ~~$288,000~~ | 4萬公里 | 12-22 14:57 | katrina 電話:61691818 | 2022岀廠、行貨0首、4萬公里、雙天窗、360鏡頭、CarPlay、全車63包圍、AMG鈴、開關喉、牌費至27年9月 |
-| Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680626140&h_vw=y) | 2022 | $257,980 ~~$258,000~~ | 41xxx公里 | 12-23 15:01 | CL 電話:92686861 | 0首、41xxx公里、車身藍色、內籠黑色、設備: Keyless Go、雙天窗、360鏡頭、CarPlay、64色氣氛燈 |
+| Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680626140&h_vw=y) | 2022 | $257,960 ~~$258,000~~ | 41xxx公里 | 12-24 14:26 | CL 電話:92686861 | 0首、41xxx公里、車身藍色、內籠黑色、設備: Keyless Go、雙天窗、360鏡頭、CarPlay、64色氣氛燈 |
 | Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=679968273&h_vw=y) | 2022 | $258,000 ~~$288,000~~ |  | 12-21 14:26 | Mr Tsang 電話:92738282 | 行貨 0首 只行4萬 全改C63包圍 AMG 4 pot 制動 AMG19吋鈴 11吋大Mon Carplay 雙色內籠… |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680374539&h_vw=y) | 2022 | $258,000 | 2xxxxkm | 12-18 06:08 | 羅生 電話:61998800 | 行貨、2xxxxkm原廠保養紀錄、天幕頂、電尾冚、氣氛燈、CARPLAY、360泊車鏡頭、KEYLESS、GPS、車靚 |
 | Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=679786684&h_vw=y) | 2022 | $258,001 | 21000km | 12-22 12:30 | Mr Chiu 電話:65057591 | 仁孚行貨、1首、21000km 1.5Turbo引擎48V、雙天窗、CarPlay、氣氛燈BM音響Keyless電尾冚3… |
@@ -69,15 +69,14 @@
 | Benz C200 | [C200 AMG ESTATE FL](https://www.28car.com/sell_dsp.php?h_vid=680376273&h_vw=y) | 2020 | $178,000 ~~$188,000~~ |  | 12-18 07:34 | Mr Cheung 電郵:sunnyccf6978@yahoo.com.hk | 0首行貨 慳油家庭車 原廠Night Edition184匹馬力 玻璃天幕頂 數碼錶板 電尾冚AMG包圍/18吋軚軨 |
 | Benz C200 | [C200 AMG ESTATE](https://www.28car.com/sell_dsp.php?h_vid=677423017&h_vw=y) | 2020 | $178,800 ~~$218,000~~ |  | 12-23 13:22 | 權志龍 電話:98154848 | 行貨 0首 AMG旅行版 雙天窗 電尾門 氣氛燈 後鏡 原廠AMG Option 9速 見車必合 有意直接致電 |
 | Benz C200 | [C200 AMG ESTATE](https://www.28car.com/sell_dsp.php?h_vid=676889762&h_vw=y) | 2020 | $188,000 | 6萬公里 | 12-20 12:46 | Angus Yu 電話:90781780 | 行貨 2020制 罕有尾期旅行版 0首 6萬公里 Night Edition 詳情如下 |
-| 🆕 Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680783551&h_vw=y) | 2019 | $88,000 | 5萬幾公里 | 12-23 14:16 | 孫生 電話:51343578 | 2字牌薄 5萬幾公里 牌費到27年2月 1500cc慳油引擎 AMG尾期款 9速波箱 氣氛燈 原裝大車機 玻璃天窗 內外… |
-| Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=679883017&h_vw=y) | 2019 | $89,000 ~~$108,000~~ |  | 12-18 20:08 | 陳 Chris chan 電話:66060605 | 行貨、天窗、EQBOOST、keylessgo、後泊鏡、頭尾泊車雷達、真皮記憶電座、Bluetooth、大迫力 |
+| Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680783551&h_vw=y) | 2019 | $88,000 | 5萬幾公里 | 12-23 14:16 | 孫生 電話:51343578 | 2字牌薄 5萬幾公里 牌費到27年2月 1500cc慳油引擎 AMG尾期款 9速波箱 氣氛燈 原裝大車機 玻璃天窗 內外… |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680400906&h_vw=y) | 2019 | $89,900 ~~$98,000~~ |  | 12-18 23:51 | chris 電話:97769550 | 行貨、天窗、EQBOOST、keylessgo、後泊鏡、頭尾泊車雷達、真皮記憶電座、Bluetooth、大迫力 |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=674658339&h_vw=y) | 2019 | $98,000 ~~$108,000~~ | 8萬公里 | 12-23 12:27 | 黎先生 電話:94937539 | 行貨0首只行咗8萬公里、天窗keyless、車身機件靚已經驗車牌費有4個月、元朗睇車 |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=674907095&h_vw=y) | 2019 | $99,700 ~~$108,000~~ |  | 12-22 12:36 | Tim 電話:92983355 | 請看下述留言區 了解車輛資料狀況 按連結可以直接whatsapp聯絡 |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=678936273&h_vw=y) | 2019 | $99,998 ~~$128,888~~ | 6萬km | 12-24 02:05 | 葉先生 電話:68866696 | 1首行貨銀色/黑籠新款引擎1.5turbo頂級AMG版天窗電動皮座包圍9速+/-波智能音響後波鏡6萬km新車一樣車極靚 |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=675359373&h_vw=y) | 2019 | $108,001 ~~$118,000~~ |  | 12-22 12:25 | Mr Chiu 電話:93102644 | 行貨 0首 1500cc Turbo引擎 AMG版 天窗 氣氛燈 泊車鏡頭 原廠AMG包圍 AMG大卡鉗 18吋AMG軨… |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=677848740&h_vw=y) | 2019 | $113,000 ~~$115,000~~ |  | 12-24 00:12 | 葉先生 電話:91286268 | 2020年落地、黑色黑籠、全車原裝、絕無中港、低咪數、室內車場、剛驗車、牌費到2027年3月底、可再續2季牌費 |
-| 🆕 Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680759017&h_vw=y) | 2019 | $118,000 ~~$128,000~~ | 48xxxkm | 12-23 15:06 | WING 電話:98676675 | 行貨1首、48xxxkm、黑色黑籠、Keyless、後泊鏡頭、CarPlay、AMG Package、可上會trade … |
+| Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680759017&h_vw=y) | 2019 | $118,000 ~~$128,000~~ | 48xxxkm | 12-23 15:06 | WING 電話:98676675 | 行貨1首、48xxxkm、黑色黑籠、Keyless、後泊鏡頭、CarPlay、AMG Package、可上會trade … |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680682095&h_vw=y) | 2019 | $118,000 ~~$138,000~~ | 48xxxkm | 12-22 15:05 | katrina 電話:61691818 | 行貨1首、48xxxkm、黑色黑籠、Keyless、後泊鏡頭、CarPlay、AMG Package、可上會trade … |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=651261662&h_vw=y) | 2019 | $125,000 ~~$135,000~~ | 5萬公里 | 12-21 18:38 | Keith Lee 電話:95311937 | 0首行貨 5萬公里 EQ BOOST 天窗 電動真皮座椅 KEYLESS 後拍鏡頭 新款引擎 慳油好力 內外新淨 |
 | Benz C200 | [C200 COUPE AMG FL](https://www.28car.com/sell_dsp.php?h_vid=678443762&h_vw=y) | 2019 | $128,001 ~~$168,000~~ | 5xxxxkm | 12-22 10:56 | 鄧 電話:62378666 | 2首 5xxxxkm AMG版 記憶双電座 天窗 9速波箱 EQ BOOST 電尾門 Keyless go 歡迎約試 |
@@ -94,8 +93,8 @@
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680501373&h_vw=y) | 2018 | $83,000 |  | 12-20 06:47 | Cho 電話:69913988 | 行貨1首 勤保養 內外新淨 牌費27年4月尾 EQBoost混能系統 9速波箱 記憶電動皮座 天窗 泊車鏡頭 元朗睇車 |
 | Benz C200 | [C200 W205](https://www.28car.com/sell_dsp.php?h_vid=676678740&h_vw=y) | 2018 | $83,001 ~~$88,000~~ | 70600km | 12-24 11:34 | Carro HK 電話:30016749 | 1字行貨、70600km、Keyless、皮座、泊車鏡頭、電摺鏡、有意請WHATSAPP以下電話 |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=676215728&h_vw=y) | 2018 | $83,008 ~~$85,000~~ | 8萬咪 | 12-24 09:57 | kk 電話:96430308 | 行貨2字海豚灰大天幕8萬咪牌至27年3月尾360泊車鏡頭 新款1.5 Turbo慳油電動尾箱Carplay 電子標板 k… |
-| 🆕 Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680713539&h_vw=y) | 2018 | $85,000 |  | 12-23 01:04 | Ng 電話:61137303 | 新款1.5 EQ Boost、行貨、1字、AMG Package、內外超靚仔、藍芽、後泊鏡、可免息分期及trade in |
-| 🆕 Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680804373&h_vw=y) | 2018 | $85,001 ~~$96,000~~ |  | 12-24 11:36 | 唐生 電話:97658100 | 18製行貨1字AMG、EQboost引擎、全原廠保養至上星期、藍芽後鏡頭、牌費到27年1月尾、內外極新可上會換車分期 |
+| Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680713539&h_vw=y) | 2018 | $85,000 |  | 12-23 01:04 | Ng 電話:61137303 | 新款1.5 EQ Boost、行貨、1字、AMG Package、內外超靚仔、藍芽、後泊鏡、可免息分期及trade in |
+| Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680804373&h_vw=y) | 2018 | $85,001 ~~$96,000~~ |  | 12-24 11:36 | 唐生 電話:97658100 | 18製行貨1字AMG、EQboost引擎、全原廠保養至上星期、藍芽後鏡頭、牌費到27年1月尾、內外極新可上會換車分期 |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=680672017&h_vw=y) | 2018 | $85,001 |  | 12-23 00:16 | Freddy 電話:64796565 | 行貨 1字 AMG package 天窗 氣氛燈 泊車鏡頭 原廠AMG包圍 AMG大卡鉗 18吋AMG軨 見車必合 |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680606551&h_vw=y) | 2018 | $86,000 |  | 12-21 16:07 | eric chan 電話:61633999 | 行貨二首 天幕頂 後波鏡頭 前後車cam 牌費到九月 行車静冇花冇凹 私讓 |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680540017&h_vw=y) | 2018 | $88,000 |  | 12-20 15:31 | 王生 電話:95884699 | 行貨0首、日常代步車、勤保養、無需維修、1500cc慳油引擎、原廠泊車鏡、Keyless、盲點、防撞、藍芽、24cam |
@@ -109,6 +108,8 @@
 | Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=677947351&h_vw=y) | 2018 | $128,000 |  | 12-24 11:51 | 威 電話:64166488 | 行貨、0首、天窗、LED錶板、電動記憶座椅、氣氛燈、泊車鏡頭、咪少 |
 | Benz C200 | [C200 COUPE AMG](https://www.28car.com/sell_dsp.php?h_vid=674569684&h_vw=y) | 2018 | $128,000 ~~$150,000~~ | 39000km | 12-21 12:29 | ArYu 電話:54980312 | FL 2字 低咪39000km 超級新淨 勤保養泊室內 私人放售 有意WhatsApp詳談 |
 | Benz C200 | [C200 ESTATE](https://www.28car.com/sell_dsp.php?h_vid=676565406&h_vw=y) | 2018 | $137,999 ~~$138,000~~ |  | 12-23 01:26 | 阿肥 電話:91985815 | 2字 牌費到1/2027 1500cc極慳油引擎 大尾箱 電尾 氣氛燈 全車極新 360鏡頭 電動記憶真皮座椅 可換車分… |
+| Benz C200 | [C200 AMG ESTATE FL](https://www.28car.com/sell_dsp.php?h_vid=678945484&h_vw=y) | 2018 | $138,000 |  | 12-24 14:02 | Ka Ming 電話:69932936 | 行貨2字 facelift版 1.5慳油EQBoost混能 AMG版 後排冷氣 特大電動尾箱 360泊車鏡頭 可換車碌卡… |
+| Benz C200 | [C200 AMG ESTATE](https://www.28car.com/sell_dsp.php?h_vid=676497728&h_vw=y) | 2018 | $138,000 |  | 12-24 12:50 | 阿軒 電話:59390227 | 行貨 2字 牌費至1月 AMG package 9速波箱 CarPlay keyless 360鏡頭 內外新淨 即買即用… |
 | Benz C200 | [C200 CAB](https://www.28car.com/sell_dsp.php?h_vid=676485095&h_vw=y) | 2018 | $168,000 |  | 12-19 23:05 | King 電話:62686627 | 罕有白車黑軟篷AMG外型搶眼、藍黑猿毛內飾質感豪華、開篷、假日車、咪數少、牌費到27年6月 |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=679810140&h_vw=y) | 2017 | $55,000 ~~$65,000~~ |  | 12-20 18:10 | Pinky 電話:66618850 | 2字牌簿、牌費到27年5月 |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=658990295&h_vw=y) | 2017 | $66,800 ~~$75,000~~ | 54xxxkm | 12-24 10:39 | Hazel 電話:44498889 | 行貨 AMG 54xxxkm Keyless 天窗 藍芽音樂 定速巡航 多功能軚控 原廠皮座 雙電動記憶座椅 安全氣袋x… |
@@ -122,17 +123,17 @@
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=678707373&h_vw=y) | 2016 | $49,800 ~~$55,000~~ |  | 12-23 15:04 | MR MUI 電話:59259668 | 紅色、天窗、泊車感應、免匙啟動、保養佳、內外新淨、1字牌簿、約+/-一萬公里、保養好 |
 | Benz C200 | [C200 COUPE AMG](https://www.28car.com/sell_dsp.php?h_vid=678813484&h_vw=y) | 2016 | $78,000 |  | 12-20 14:57 | Sokaho 電話:55070425 | 三字牌簿 九萬餘公里(持續上升中)牌費至6/2027 |
 | Benz C200 | [C200 AMG ESTATE](https://www.28car.com/sell_dsp.php?h_vid=663563762&h_vw=y) | 2016 | $78,000 ~~$89,000~~ |  | 12-19 15:48 | Cheung 電話:93166160 | Brembo GT6pot bilstein 避震 機件正常 牌費到27年2月 |
-| 🆕 Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=655810351&h_vw=y) | 2016 | $79,800 ~~$99,800~~ |  | 12-22 23:20 | Ben 電話:64986544 | 行貨 1字 低咪 內外新净 長泊室內 已做大保養 全車鍍膜 米仔四條新呔 避震 新電池 長牌费 |
+| Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=655810351&h_vw=y) | 2016 | $79,800 ~~$99,800~~ |  | 12-22 23:20 | Ben 電話:64986544 | 行貨 1字 低咪 內外新净 長泊室內 已做大保養 全車鍍膜 米仔四條新呔 避震 新電池 長牌费 |
 | Benz C200 | [C200 AMG ESTATE](https://www.28car.com/sell_dsp.php?h_vid=669117273&h_vw=y) | 2016 | $81,001 ~~$88,000~~ |  | 12-22 22:35 | Mr. Wong 電話:56193151 | 原色白包銀紫色、跟兩條車匙、冇撞過、基本保養做足、換車所以放 |
-| 🆕 Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=680704351&h_vw=y) | 2015 | $48,800 |  | 12-22 14:11 | Tiffany ling 電話:98649366 | 4字 少咪 AGM中至喉 牌費至5/2027 |
+| Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=680704351&h_vw=y) | 2015 | $48,800 |  | 12-22 14:11 | Tiffany ling 電話:98649366 | 4字 少咪 AGM中至喉 牌費至5/2027 |
 | Benz C200 | [C200](https://www.28car.com/sell_dsp.php?h_vid=678395162&h_vw=y) | 2015 | $49,801 ~~$68,000~~ |  | 12-20 13:44 | C.P Wong 電話:92343462 | 行貨 質素高 天幕頂 內籠極新淨 勤保養 |
-| 🆕 Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=680713684&h_vw=y) | 2015 | $55,000 | 10xxxxkm | 12-22 23:12 | Eddie 電話:63023198 | 1字 10xxxxkm AMG edition Carplay 後泊鏡頭 牌費到2027年7月 內外新淨 |
+| Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=680713684&h_vw=y) | 2015 | $55,000 | 10xxxxkm | 12-22 23:12 | Eddie 電話:63023198 | 1字 10xxxxkm AMG edition Carplay 後泊鏡頭 牌費到2027年7月 內外新淨 |
 | Benz C200 | [C200 C250](https://www.28car.com/sell_dsp.php?h_vid=679607940&h_vw=y) | 2015 | $63,000 | 41000km | 12-22 23:33 | Tommy 電話:51120031 | 15年 行貨 0首 只行41000km 雙天窗 泊車鏡頭 keyless 後排出風口 全原裝車 內外極企理 |
 | Benz C200 | [C200](https://www.28car.com/sell_dsp.php?h_vid=678673295&h_vw=y) | 2015 | $68,000 |  | 12-24 10:17 | 洪先生 電話:61524531 | 3字牌薄、九萬八千幾公里、有定期保養、車頭、波相、冷氣全部靚、牌費到2027年3月中 |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680609762&h_vw=y) | 2015 | $88,000 |  | 12-24 11:32 | Louis 電話:95843888 | 首次登記16、頂級版、原AMG包圍、跑車撥片呔盤、天幕頂、後波鏡頭、米芝連pS5車呔、低咪、内外新淨. |
 | Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=679667551&h_vw=y) | 2014 | $23,000 ~~$25,000~~ |  | 12-21 12:57 | TY 電話:95129431 | 3首 直板 正常使用痕跡 八萬中公里 定期換油 元天屯睇車 價少議 |
 | Benz C200 | [C200](https://www.28car.com/sell_dsp.php?h_vid=680651940&h_vw=y) | 2014 | $25,000 ~~$28,000~~ | 6萬公里 | 12-23 20:48 | ben lam 電話:65744383 | 0首、6萬公里 |
-| 🆕 Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680776351&h_vw=y) | 2013 | $22,800 | 72000km | 12-23 21:05 | s 電話:90136938 | 2字、72000km、牌費到明年3月、AMG版、低價走、機件正常冷氣凍 |
+| Benz C200 | [C200 AMG](https://www.28car.com/sell_dsp.php?h_vid=680776351&h_vw=y) | 2013 | $22,800 | 72000km | 12-23 21:05 | s 電話:90136938 | 2字、72000km、牌費到明年3月、AMG版、低價走、機件正常冷氣凍 |
 | Benz C200 | [C200 AMG EDITION](https://www.28car.com/sell_dsp.php?h_vid=677013273&h_vw=y) | 2013 | $26,800 ~~$28,000~~ |  | 12-24 11:49 | Peter 電話:95906005 | 絕對企理 行貨3字 AMG包圍合金鈴 天窗 黑皮籠 後泊鏡 EasyEntry +/-撥片軚控 牌費至12月可2季 見車… |
 | Benz C200 | [C200 AMG FL](https://www.28car.com/sell_dsp.php?h_vid=678435728&h_vw=y) | 2013 | $29,800 ~~$38,000~~ | 8萬多km | 12-23 14:08 | Sunny 電話:98792298 | 仁孚行貨、1字、只8萬多km、AMG版、Facelift尾期款、Harman Kardon音響、天窗、保養極佳、牌費至4… |
 | Benz C200 | [C200 BLUEEFFICIENCY](https://www.28car.com/sell_dsp.php?h_vid=680589273&h_vw=y) | 2013 | $33,000 |  | 12-21 07:01 | 吳小姐 電話:67695528 | C200 BlueEFFICIENCY AMG Edition FL 1796cc 2013年出廠2014年落地 1首 … |
@@ -146,6 +147,7 @@
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=650854295&h_vw=y) | 2018 | $178,000 ~~$198,000~~ | 6萬公里 | 12-21 12:10 | Keith Lee 電話:95311937 | 2首行貨 6萬公里 直板 9速波箱 四輪驅動 天窗 軚盤撥片 氣氛燈 電子錶板 後拍鏡頭  內外新淨 |
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=671352517&h_vw=y) | 2017 | $120,000 ~~$168,000~~ |  | 12-21 00:37 | Lam 電話:51224260 | 17年落地 行貨 藍色 2首 V6引擎 4Matic 360匹 9速 天窗 藍牙 後泊鏡 後座冷氣 新淨企理 牌費至27… |
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=670127940&h_vw=y) | 2017 | $120,001 ~~$178,000~~ |  | 12-22 22:54 | 唐生 電話:97658100 | 17落地行貨、367HP、9速波箱、牌薄價73萬、藍芽車機連後泊鏡、內外100%新淨、牌費到27年5月尾、可上會換車 |
+| 🆕 Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=680843017&h_vw=y) | 2017 | $168,000 |  | 12-24 15:03 | EDDY 電話:66775535 | 17/18、0首、9速、AMG桶椅、KW V3避震、MACH5中之尾、19寸ADVAN GT、公里高!介意不用來電 |
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=675550928&h_vw=y) | 2016 | $98,000 ~~$138,000~~ |  | 12-24 12:39 | Michael 電話:97476242 | 2016製造 2016登記 1首行貨 367匹 9速波箱 玻璃天窗 跑車記憶電座 Night Package 泊車鏡頭感… |
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=676094940&h_vw=y) | 2016 | $114,999 ~~$128,000~~ |  | 12-17 15:18 | Lam 電話:51224260 | 16年行貨 AMG 白色 4Matic 天窗 氣氛燈 藍牙 後泊鏡 呔鈴 電子避震 高性能房車 內外新淨 保養佳 可上會… |
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=678621484&h_vw=y) | 2016 | $115,000 ~~$138,000~~ |  | 12-24 12:29 | Stella 電話:94380673 | 0首、少咪、AMG馬力足、直版全原裝、天窗、Keyless、後泊鏡、後排冷氣、車cam、新車質素、有興趣whatsapp… |
@@ -155,7 +157,7 @@
 | Benz C43 | [C43 COUPE AMG](https://www.28car.com/sell_dsp.php?h_vid=674101539&h_vw=y) | 2016 | $138,000 ~~$158,000~~ | 50700km | 12-18 10:08 | Carro HK 電話:30016749 | 1字行貨、50700km、Keyless、皮座、泊車鏡頭、電摺鏡、有意請WHATSAPP以下電話 |
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=680602539&h_vw=y) | 2016 | $149,000 ~~$158,000~~ | 40xxxKM | 12-24 11:18 | Michael 電話:63163976 | 40xxxKM 天窗 KEYLESS 後泊鏡頭 電動座椅記憶 座椅加熱 電尾門 後排冷氣 CARPLAY 牌費到27年5… |
 | Benz C43 | [C43 AMG](https://www.28car.com/sell_dsp.php?h_vid=680593928&h_vw=y) | 2016 | $160,001 ~~$168,000~~ | 75xxxKM | 12-21 12:56 | Kenji Cheung 電話:91376660 | 首次登記2017年 75xxxKM 天窗 KEYLESS 座椅加熱 CARPLAY Burmester音響 KW V3避… |
-| Benz CLA250 | [CLA250 PLUS AMG](https://www.28car.com/sell_dsp.php?h_vid=679872662&h_vw=y) | 2026 | $558,008 ~~$559,000~~ | 900km | 12-21 13:11 | ck 電話:90782782 | 仁孚車1字只行900km原廠保養AMG-package 發光面罩792 續航 |
+| Benz CLA250 | [CLA250 PLUS AMG](https://www.28car.com/sell_dsp.php?h_vid=679872662&h_vw=y) | 2026 | $559,000 | 900km | 12-24 13:13 | ck 電話:90782782 | 仁孚車1字只行900km原廠保養AMG-package 發光面罩792 續航 |
 | Benz CLA250 | [CLA250 PLUS AMG](https://www.28car.com/sell_dsp.php?h_vid=677448517&h_vw=y) | 2025 | $538,800 ~~$578,000~~ | 5100KM | 12-24 12:43 | Michael 電話:97476242 | 2025製造 2026登記 1首行貨 5100KM 延長三年保養 玻璃天幕 Night Package 發光鬼面罩 36… |
 | Benz CLA250 | [CLA250 PLUS AMG LINE](https://www.28car.com/sell_dsp.php?h_vid=679879351&h_vw=y) | 2025 | $558,001 | 792km | 12-23 14:53 | Mr. Wong 電話:95897733 | 26登記、行貨792km續航、只行900KM、原廠保養、玻璃天幕、發光鬼面罩、360泊車6鏡頭、電尾門、歡迎trade-… |
 | Benz CLA250 | [CLA250](https://www.28car.com/sell_dsp.php?h_vid=680266140&h_vw=y) | 2022 | $218,000 | 20000公里 | 12-17 16:31 | Mr chan 電話:69153569 | 內外極新 0字牌簿 只行左20000公里 長泊室內 原廠保養 |
@@ -174,9 +176,9 @@
 | Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=680385662&h_vw=y) | 2020 | $188,000 ~~$198,000~~ |  | 12-18 07:37 | Mr Cheung 電郵:sunnyccf6978@yahoo.com.hk | 優質行貨 224匹馬力 Keyless 玻璃天幕頂 雙屏幕大錶板 AMG包圍 360度泊車鏡頭 Advan GT 19吋… |
 | Benz CLA250 | [CLA250 AMG FACELIFT C117](https://www.28car.com/sell_dsp.php?h_vid=680098740&h_vw=y) | 2019 | $88,000 |  | 12-20 15:28 | sam 電話:92866148 | 2019制行貨AMG版罕有0首2.0T-211匹7速軚盤+-玻璃天窗全Keyless新款電子儀3記憶電動座泊車鏡頭LED… |
 | Benz CLA250 | [CLA250 COUPE AMG](https://www.28car.com/sell_dsp.php?h_vid=680370339&h_vw=y) | 2019 | $125,000 | 9xxxxkm | 12-18 06:03 | JAY YIP 電話:52918392 | 1首 9xxxxkm 電子標版 天幕頂 新淨靚仔 啱啱換電 牌費到27年3月中 歡迎睇車 可上會及Trade-In |
-| 🆕 Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=680831406&h_vw=y) | 2019 | $128,000 |  | 12-24 12:32 | martine 電話:67575866 | 牌費到27年4月、Rays 鈴、Cla45包圍、氣氛燈、液晶錶板、藍牙車機、後泊鏡頭、天窗、可碌卡分期、Trade in |
-| 🆕 Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=680721906&h_vw=y) | 2019 | $128,000 |  | 12-23 00:58 | Ng 電話:61137303 | 行貨、全改45包圍、氣氛燈、牌費到04/27、已大修機器有單、無需維修、全車內外超新、可上會及trade in |
-| 🆕 Benz CLA250 | [CLA250 COUPE AMG](https://www.28car.com/sell_dsp.php?h_vid=680805662&h_vw=y) | 2019 | $128,001 ~~$139,000~~ |  | 12-24 11:28 | 唐生 電話:97658100 | 19製行貨、3字、全改45s仕樣、Stage1電腦、氣氛燈、過萬保養有單、牌費到27年4月、即買即玩可上會換車 |
+| Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=680831406&h_vw=y) | 2019 | $128,000 |  | 12-24 12:32 | martine 電話:67575866 | 牌費到27年4月、Rays 鈴、Cla45包圍、氣氛燈、液晶錶板、藍牙車機、後泊鏡頭、天窗、可碌卡分期、Trade in |
+| Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=680721906&h_vw=y) | 2019 | $128,000 |  | 12-23 00:58 | Ng 電話:61137303 | 行貨、全改45包圍、氣氛燈、牌費到04/27、已大修機器有單、無需維修、全車內外超新、可上會及trade in |
+| Benz CLA250 | [CLA250 COUPE AMG](https://www.28car.com/sell_dsp.php?h_vid=680805662&h_vw=y) | 2019 | $128,001 ~~$139,000~~ |  | 12-24 11:28 | 唐生 電話:97658100 | 19製行貨、3字、全改45s仕樣、Stage1電腦、氣氛燈、過萬保養有單、牌費到27年4月、即買即玩可上會換車 |
 | Benz CLA250 | [CLA250 COUPE AMG](https://www.28car.com/sell_dsp.php?h_vid=680657373&h_vw=y) | 2019 | $128,001 |  | 12-23 00:16 | Freddy 電話:64796565 | 行貨 牌費到下年四月 已rebuilt機器 執晒所有通病 全車包圍 RAVS鈴 液晶標版 電動記憶座椅 見車必合 |
 | Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=680638740&h_vw=y) | 2019 | $138,000 | 70xxxkm | 12-24 11:36 | 高生 電話:98605392 | 行貨 70xxxkm 全改45包圍 RayVV21S車鈴 氣氛燈 剛做過萬元保養 新電池 新車胎 保養極佳 天窗 Car… |
 | Benz CLA250 | [CLA250 COUPE](https://www.28car.com/sell_dsp.php?h_vid=680535339&h_vw=y) | 2019 | $138,000 |  | 12-20 08:24 | Koey Chan 電話:62050289 | CLA35包圍、AMG、新款雙連屏+MBUX系統、電動記憶皮椅、電動天窗、CarPlay、後泊鏡頭、氣氛燈、RAYS車鈴 |
@@ -186,13 +188,14 @@
 | Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=680196273&h_vw=y) | 2018 | $76,999 ~~$78,000~~ |  | 12-22 22:22 | Kit 電郵:lautk23ultra@gmail.com | 私人放、尾期款、19落地、全車45仕樣、AMG鮑魚、Stage1、pop and bang、開關喉、改裝碳纖撥片+/-軚… |
 | Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=680313662&h_vw=y) | 2018 | $128,000 | 21XXX公里 | 12-19 19:28 | F 電話:61538448 | 1字 21XXX公里 假日車 基本外觀改裝氛圍燈 車況精神冇野要整 因換車有意可議 爽快 |
 | Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=679931762&h_vw=y) | 2017 | $73,000 ~~$95,000~~ | 6xxxxkm | 12-23 11:04 | Morris 電話:64321001 | 尾期行貨 6xxxxkm 大天窗 記憶電櫈 Engine start免匙啟動 19吋鈴 車身完美冇花 元朗睇車 價可議 |
-| Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=675177273&h_vw=y) | 2015 | $49,400 |  | 12-23 13:32 | 阿域 電話:69663298 | 少咪、全原裝、行貨、天幕頂、碳纖維鏡殼、黑籠、AMG鈴、米仔PS5呔、車架正形冇撞 |
+| 🆕 Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=680824351&h_vw=y) | 2017 | $78,000 ~~$88,000~~ | 6萬km | 12-24 09:05 | Ms Cheng 電話:98899907 | 行貨 1字 超長牌費到11/2027 6萬km 天幕天窗 半皮電動桶座 泊車鏡頭 藍芽 |
+| Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=675177273&h_vw=y) | 2015 | $49,000 |  | 12-24 13:25 | 阿域 電話:69663298 | 少咪、全原裝、行貨、天幕頂、碳纖維鏡殼、黑籠、AMG鈴、米仔PS5呔、車架正形冇撞 |
 | Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=675939484&h_vw=y) | 2015 | $55,000 ~~$62,888~~ |  | 12-20 07:42 | Hom 電郵:bokhom1220@gmail.com | 2015制、白色、FACELIFT、AMG版、3手、全原裝、HARMAN KARDON、天窗、藍芽、泊車鏡頭、企理新淨、… |
 | Benz CLA250 | [CLA250 AMG FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=675540273&h_vw=y) | 2015 | $55,001 ~~$66,000~~ |  | 12-24 12:24 | Kk 電話:98845448 | 2015制、白色、FACELIFT、AMG版、3手、全原裝、HARMAN KARDON、天窗、藍芽、泊車鏡頭、企理新淨、… |
 | Benz CLA250 | [CLA250 SHOOTING BRAKE](https://www.28car.com/sell_dsp.php?h_vid=679636740&h_vw=y) | 2015 | $58,005 | 9萬多km | 12-21 09:53 | Eddie Lam 電話:96886849 | 行貨1首 罕有旅行版 9萬多km保養良好 全直板原裝油 原廠AMG包圍 天窗 半皮紅線內籠 電尾 PS5新呔 高質免修 |
 | Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=670293484&h_vw=y) | 2015 | $59,000 ~~$70,000~~ |  | 12-17 23:22 | Jacky Fan 電話:98683222 | 1首 玻璃天窗 電動記憶皮座 18吋鈴 避震頂巴 AMG鮑魚 牌費至27年7月 |
 | Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=678715351&h_vw=y) | 2014 | $32,800 ~~$49,800~~ |  | 12-22 15:06 | La La 電話:59883629 | 機件冷氣波箱正常已驗車 2字牌簿 |
-| 🆕 Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=680782351&h_vw=y) | 2014 | $34,000 ~~$39,000~~ |  | 12-23 21:05 | ROY 電話:96018855 | 行貨 特大玻璃天窗 AMG版 車一切正常 牌費至27年5月 勤保養 即買即用 |
+| Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=680782351&h_vw=y) | 2014 | $34,000 ~~$39,000~~ |  | 12-23 21:05 | ROY 電話:96018855 | 行貨 特大玻璃天窗 AMG版 車一切正常 牌費至27年5月 勤保養 即買即用 |
 | Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=678209762&h_vw=y) | 2014 | $43,000 ~~$50,000~~ |  | 12-24 12:23 | 劉小姐 電話:56109707 | 1首 AMG SPORTS PACKAGE 已換損耗品 全原裝 藍牙音響 泊車鏡頭 內外新淨 有意Wts |
 | Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=680591762&h_vw=y) | 2014 | $48,000 |  | 12-21 11:06 | Wong 電話:44501013 | 有興趣whatsapp傾 |
 | Benz CLA250 | [CLA250 AMG](https://www.28car.com/sell_dsp.php?h_vid=650652517&h_vw=y) | 2014 | $58,000 ~~$65,000~~ |  | 12-20 16:55 | 馬生 電話:96565296 | 天窗 靚呔鈴 後泊鏡 車cam 長牌費 |
@@ -204,13 +207,13 @@
 | Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=680397128&h_vw=y) | 2015 | $98,001 ~~$118,000~~ | 72xxx公里 | 12-23 21:57 | 車城∼林生 電話:55250777 | 行貨啞黑色、只行72xxx公里、AMG包圍、19吋呔鈴、6遮鲍魚、双出喉、後波鏡頭、機件正常 |
 | Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=679859940&h_vw=y) | 2015 | $98,003 ~~$115,003~~ |  | 12-24 11:45 | 世一 電話:52950041 | 行貨 消光黑PPF 大turbo輸出365匹馬力 DCT變速 雙電動記憶真皮Recaro桶櫈 AMG中控台 鋁合金+/-… |
 | Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=679763017&h_vw=y) | 2015 | $98,008 | 7萬公里 | 12-22 21:19 | Adam Carcity 電話:92895136 | 灰色PPF 7萬公里 360匹馬力、配4MATIC四驅與7速雙離合器、0-100km/h僅4.6秒、兼具四門轎跑加激昂排… |
-| 🆕 Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=680721339&h_vw=y) | 2015 | $105,800 |  | 12-23 01:00 | AA 電郵:wnwnbvci@gmail.com | 尾期款、心機車、勤保養、低字低咪 |
+| Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=680721339&h_vw=y) | 2015 | $105,800 |  | 12-23 01:00 | AA 電郵:wnwnbvci@gmail.com | 尾期款、心機車、勤保養、低字低咪 |
 | Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=678633517&h_vw=y) | 2015 | $108,000 ~~$118,000~~ | 6xxxx公里 | 12-19 14:28 | Alvin 電話:54078262 | 3字、6xxxx公里、天窗、四驅、AMG包圍、AMG桶凳、AMG軚盤、電摺鏡、泊車鏡頭、雙中控螢幕、泊車感應 |
 | Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=678927484&h_vw=y) | 2015 | $115,000 ~~$120,000~~ |  | 12-23 01:05 | Lok 電話:95929382 | 0手 全原裝 假日車 勤保養 上個月換咗正廠尾避震 |
+| Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=678471339&h_vw=y) | 2014 | $85,000 ~~$100,000~~ |  | 12-24 13:01 | Nancy 電話:65080077 | 型格房跑、天窗、AMG碳纖跑車桶櫈、電動暖椅、包圍、尾翼、藍牙車機、後泊鏡頭、行車紀錄儀、可wts |
 | Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=677936373&h_vw=y) | 2014 | $85,000 ~~$120,000~~ |  | 12-19 12:56 | GARY MO 電話:61688281 | AMG跑款電動記憶皮座 多功能7速波撥片軚盤 AMG高性能煞車卡鉗 玻璃天窗 前後感應 後泊鏡 雙區冷氣 |
-| Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=678471339&h_vw=y) | 2014 | $86,000 ~~$100,000~~ |  | 12-23 23:20 | Nancy 電話:65080077 | 型格房跑、天窗、AMG碳纖跑車桶櫈、電動暖椅、包圍、尾翼、藍牙車機、後泊鏡頭、行車紀錄儀、可wts |
 | Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=679762895&h_vw=y) | 2014 | $98,000 ~~$108,000~~ |  | 12-24 11:29 | Marco 電話:46903565 | 14制、Wrap啞黑、45 AMG版本、超靚聲响喉、玻璃頂、跑車座椅、車爽好力、全齊設備 |
-| 🆕 Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=680807373&h_vw=y) | 2014 | $99,000 |  | 12-21 10:05 | 唐生 電話:97658100 | 14製0首新車至今、355HP、7速DCT波箱、定期保養、車爽好玩、內外100%新淨、牌費到27年6月、可換車免息分期 |
+| Benz CLA45 | [CLA45 AMG](https://www.28car.com/sell_dsp.php?h_vid=680807373&h_vw=y) | 2014 | $99,000 |  | 12-21 10:05 | 唐生 電話:97658100 | 14製0首新車至今、355HP、7速DCT波箱、定期保養、車爽好玩、內外100%新淨、牌費到27年6月、可換車免息分期 |
 
 ## 相近車款 (140)
 
@@ -223,12 +226,12 @@
 | Audi A4/S4/A5/S5 | [A5 SPORTBACK 40TFSI](https://www.28car.com/sell_dsp.php?h_vid=680280517&h_vw=y) | 2017 | $52,800 ~~$53,800~~ |  | 12-23 00:16 | Tsang 電話:63871823 | 3首 車靚企理 天窗電皮座 電尾門 後泊鏡 見車必合 可trade |
 | Audi A4/S4/A5/S5 | [A5 SPORTBACK 40TFSI](https://www.28car.com/sell_dsp.php?h_vid=680578684&h_vw=y) | 2017 | $58,000 |  | 12-20 11:01 | Ka Ming 電話:69932936 | 17製 帥氣代步車 全車皮座 天窗 後排冷氣 泊車鏡頭 實用尾箱 泊車鏡頭 藍牙車機 可換車碌卡免息分期 |
 | Audi A4/S4/A5/S5 | [A5 SPORTBACK 40TFSI](https://www.28car.com/sell_dsp.php?h_vid=680453762&h_vw=y) | 2017 | $58,000 |  | 12-19 10:42 | Freddy 電話:64796565 | 行貨 新年份型仔性價比必選 內外新淨 藍牙車機 天窗 電動記憶座椅 恆溫冷氣 VARRO鈴 可免息分期 |
-| 🆕 Audi A4/S4/A5/S5 | [A5 SPORTBACK 40TFSI](https://www.28car.com/sell_dsp.php?h_vid=680803351&h_vw=y) | 2017 | $58,001 ~~$66,000~~ |  | 12-24 11:32 | 唐生 電話:97658100 | 17製行貨3字、電子標版、keyless、藍芽後鏡頭、內外100%新淨、牌費就到包政府驗車、型男岩用可換車免息分期 |
+| Audi A4/S4/A5/S5 | [A5 SPORTBACK 40TFSI](https://www.28car.com/sell_dsp.php?h_vid=680803351&h_vw=y) | 2017 | $58,001 ~~$66,000~~ |  | 12-24 11:32 | 唐生 電話:97658100 | 17製行貨3字、電子標版、keyless、藍芽後鏡頭、內外100%新淨、牌費就到包政府驗車、型男岩用可換車免息分期 |
 | Audi A4/S4/A5/S5 | [A4 40TFSI SLINE](https://www.28car.com/sell_dsp.php?h_vid=680171373&h_vw=y) | 2017 | $58,008 ~~$78,000~~ |  | 12-23 00:19 | Billy 電話:60160647 | 0首、行貨、S-Line、玻璃天窗、原廠真皮電動座椅、多功能軚盤、包圍、合金軨、泊車鏡頭 |
 | Audi A4/S4/A5/S5 | [A4 40TFSI SLINE AVANT](https://www.28car.com/sell_dsp.php?h_vid=664449128&h_vw=y) | 2017 | $62,800 |  | 12-22 13:34 | Chan 電話:95827180 | 1字、牌費至九月尾、旅行版、四門Keyless Go、泊車鏡頭、天幕頂、特大尾箱、RS鬼面罩、 |
 | Audi A4/S4/A5/S5 | [A4 40TFSI SLINE AVANT](https://www.28car.com/sell_dsp.php?h_vid=665703484&h_vw=y) | 2017 | $62,808 |  | 12-23 08:39 | 呀樑 電話:62749813 | 1字 小鋼炮 RS 面罩 Keyless Go 天幕大頂 原裝黑皮內籠 後泊鏡頭 特大尾箱 車爽好力 歡迎查詢 |
 | Audi A4/S4/A5/S5 | [A4 40TFSI SLINE](https://www.28car.com/sell_dsp.php?h_vid=679161339&h_vw=y) | 2017 | $68,000 | 40000km | 12-22 15:18 | Cheng 電話:91750024 | 0首 行貨 40000km 玻璃天窗 S-LINE 7+/-波箱 真皮電動坐椅 190匹馬力 LED頭燈 多功能軚盤 |
-| 🆕 Audi A4/S4/A5/S5 | [A4 AVANT](https://www.28car.com/sell_dsp.php?h_vid=646332906&h_vw=y) | 2017 | $108,000 ~~$148,000~~ |  | 12-24 08:43 | 黃生 電話:69066660 | 2字 改24尾期款 前後拋沙版 KWV3避震 19'Rays G025 Alcon鮑魚 S4電子錶版 B&O音響 機器波… |
+| Audi A4/S4/A5/S5 | [A4 AVANT](https://www.28car.com/sell_dsp.php?h_vid=646332906&h_vw=y) | 2017 | $108,000 ~~$148,000~~ |  | 12-24 08:43 | 黃生 電話:69066660 | 2字 改24尾期款 前後拋沙版 KWV3避震 19'Rays G025 Alcon鮑魚 S4電子錶版 B&O音響 機器波… |
 | Audi S3/RS3 | [RS3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=675180273&h_vw=y) | 2022 | $518,001 |  | 12-22 12:30 | Mr Chiu 電話:65057591 | 行貨 0首車 直五Turbo引擎 400匹 Quattro四驅 360鏡頭、天窗HUD、B&O音響、Carplay、電尾… |
 | Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680531551&h_vw=y) | 2021 | $193,333 | 19000KM | 12-20 14:43 | Alex Chan 電話:93089932 | 2021年尾、Vorsprung 頂版、錫車小揸19000KM、長拍室內 原廠保養剛更換Potenza Sport、0字 |
 | Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680103484&h_vw=y) | 2021 | $193,333 | 42xxxxkm | 12-18 18:20 | Gabbles 電話:66128313 | 頂配、42xxxxkm、B&O音響、ppf 保護、原廠保養至2025年、有單、私放、高抬貴手🙏 |
@@ -238,33 +241,33 @@
 | Audi S3/RS3 | [RS3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=676313017&h_vw=y) | 2021 | $498,000 | 30000km | 12-23 00:28 | 阿軒 電話:59390227 | 行貨30000km 7速波箱 熱血紅色 400匹 四輪驅動 keyless 平底跑車方向盤 RS甩尾模式 即買即飛 可上… |
 | Audi S3/RS3 | [RS3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=678694684&h_vw=y) | 2021 | $498,001 |  | 12-23 15:45 | Marco Wong 電話:63606036 | 行貨21製新款心機車、KW避震、AK喉、JDY冬菇、RAYS鈴、RS Torque Splitter扭力分配、RS桶座 … |
 | Audi S3/RS3 | [RS3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=676399351&h_vw=y) | 2021 | $498,001 ~~$518,000~~ |  | 12-22 12:30 | 唐生 電話:97658100 | 21製行貨、KwV3CS避震、JDY冬菇、全鍛AK喉、過10萬心機改裝、瘋狂駕駛感、牌費到27年2月可上會換車免息分期 |
-| 🆕 Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680733128&h_vw=y) | 2018 | $108,000 |  | 12-23 12:08 | martine 電話:67575866 | 0首、尾期、310匹、7速波箱、VirtualCockpit、雙出四尾喉、Keyless、藍牙車機、可碌卡分期、可換車 |
+| Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680733128&h_vw=y) | 2018 | $108,000 |  | 12-23 12:08 | martine 電話:67575866 | 0首、尾期、310匹、7速波箱、VirtualCockpit、雙出四尾喉、Keyless、藍牙車機、可碌卡分期、可換車 |
 | Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680609406&h_vw=y) | 2018 | $108,000 | 70000公里 | 12-21 03:47 | Freddy 電話:64796565 | 行貨 0字 超級尾期 極速小鋼炮 改裝潛力極高 70000公里 內外極度新淨 新款、電子液晶標版 不需維修 |
-| 🆕 Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680805128&h_vw=y) | 2018 | $108,001 ~~$116,000~~ |  | 12-24 11:26 | 唐生 電話:97658100 | 18製行貨尾期0字、310HP、7速S tronic、電子標版、天窗、全原裝、牌費就到包政府驗車、車爽好玩可上會換車 |
+| Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680805128&h_vw=y) | 2018 | $108,001 ~~$116,000~~ |  | 12-24 11:26 | 唐生 電話:97658100 | 18製行貨尾期0字、310HP、7速S tronic、電子標版、天窗、全原裝、牌費就到包政府驗車、車爽好玩可上會換車 |
 | Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680290539&h_vw=y) | 2017 | $108,000 | 86xxxKM | 12-17 19:03 | HYERI 電話:62933812 | 首次登記2018年 2首 86xxxKM 雙出四尾喉 電動座椅 天窗 Keyless Border racing 避震 … |
 | Audi S3/RS3 | [S3 SPORTBACK QUATTRO FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=679380273&h_vw=y) | 2016 | $158,800 | 38000KM | 12-24 12:41 | Michael 電話:97476242 | 2016製造 2017登記 1首行貨 全原廠保養紀錄 38000KM 310匹 玻璃天幕 猄皮跑車電座 泊車鏡頭感應 1… |
 | Audi S3/RS3 | [S3 SPORTBACK QUATTRO](https://www.28car.com/sell_dsp.php?h_vid=680589484&h_vw=y) | 2014 | $73,000 | 11xxxxkm | 12-21 05:34 | Joe 電話:91914602 | 2 字、11xxxxkm、有改裝 |
 | BMW 230i/M235i/M240i | [M235I GRAN COUPE](https://www.28car.com/sell_dsp.php?h_vid=680423940&h_vw=y) | 2020 | $168,000 ~~$188,000~~ | 7萬餘公里 | 12-19 07:17 | KARZ Automotive 峠 電話:67900956 | 行貨0首新車購入 7萬餘公里 OPTION猄皮M桶座 M包圍/避震/剎車 電子錶版 氣氛燈 玩味一流寶馬最強操控 |
 | BMW 230i/M235i/M240i | [M235I](https://www.28car.com/sell_dsp.php?h_vid=673205406&h_vw=y) | 2014 | $59,000 ~~$88,000~~ | 11萬公里 | 12-17 21:28 | Mr. Tam 電話:98896399 | 3.0 N55 機器、全原裝、11萬公里、機件精神勤保養、冷氣凍、Apple CarPlay、請WhatsApp |
-| 🆕 BMW 230i/M235i/M240i | [M235I](https://www.28car.com/sell_dsp.php?h_vid=680785295&h_vw=y) | 2014 | $68,000 ~~$69,000~~ |  | 12-24 12:36 | Yuki 電話:54844384 | Msport Ed Ap鮑魚 RaysTE37 BC避震 M呔環 嘩佬喉 天窗 罕有紅籠 電動座椅 藍牙 內外新淨 勤保… |
+| BMW 230i/M235i/M240i | [M235I](https://www.28car.com/sell_dsp.php?h_vid=680785295&h_vw=y) | 2014 | $68,000 ~~$69,000~~ |  | 12-24 12:36 | Yuki 電話:54844384 | Msport Ed Ap鮑魚 RaysTE37 BC避震 M呔環 嘩佬喉 天窗 罕有紅籠 電動座椅 藍牙 內外新淨 勤保… |
 | BMW 230i/M235i/M240i | [M235I](https://www.28car.com/sell_dsp.php?h_vid=680279551&h_vw=y) | 2014 | $78,000 |  | 12-17 17:28 | Tong Lui 電話:52314095 | 黑色、保養佳、內外新淨、歡迎WhatsApp查詢、完全大改 詳情睇留言 |
 | BMW 325i/328i/335i | [328iA SALOON M SPORT SE](https://www.28car.com/sell_dsp.php?h_vid=659114940&h_vw=y) | 2017 | $88,000 ~~$148,000~~ |  | 12-24 09:10 | Mr Tse 電話:61019814 | 2字 TwinPower Turbo 直列四缸渦 輪增壓引擎 245匹 steptronic 新淨企理 連中港牌出售 |
 | BMW 325i/328i/335i | [328i TOURING](https://www.28car.com/sell_dsp.php?h_vid=673943017&h_vw=y) | 2014 | $38,000 ~~$42,000~~ | 11萬公里 | 12-18 21:34 | Mr Koo 電話:94845135 | 車靚 三電門 3字 皮座 11萬公里 |
-| 🆕 BMW 325i/328i/335i | [328i SPORT](https://www.28car.com/sell_dsp.php?h_vid=672645484&h_vw=y) | 2013 | $25,000 ~~$38,000~~ |  | 12-22 22:33 | khan jahangir 電話:91753887 | 葵涌睇車WhatsApp聯絡價錢可商量 |
+| BMW 325i/328i/335i | [328i SPORT](https://www.28car.com/sell_dsp.php?h_vid=672645484&h_vw=y) | 2013 | $25,000 ~~$38,000~~ |  | 12-22 22:33 | khan jahangir 電話:91753887 | 葵涌睇車WhatsApp聯絡價錢可商量 |
 | BMW 325i/328i/335i | [328iA GRAN TURISMO SPORT](https://www.28car.com/sell_dsp.php?h_vid=676841017&h_vw=y) | 2013 | $28,800 | 118000km | 12-21 10:04 | KEVIN 電話:93411665 | 行貨、0首118000km、白色、红色皮籠、特大天窗、後泊車鏡頭. |
-| 🆕 BMW 325i/328i/335i | [328i SPORT](https://www.28car.com/sell_dsp.php?h_vid=642706684&h_vw=y) | 2013 | $42,000 ~~$45,000~~ | 8xxxx公里 | 12-23 19:15 | Jackson 電話:54801477 | 車靚 精神 接手冇野整 2 3字牌簿 8xxxx公里 啱啱先揸咗8000公里 詳細可以WhatsApp |
+| BMW 325i/328i/335i | [328i SPORT](https://www.28car.com/sell_dsp.php?h_vid=642706684&h_vw=y) | 2013 | $42,000 ~~$45,000~~ | 8xxxx公里 | 12-23 19:15 | Jackson 電話:54801477 | 車靚 精神 接手冇野整 2 3字牌簿 8xxxx公里 啱啱先揸咗8000公里 詳細可以WhatsApp |
 | BMW 325i/328i/335i | [328i M SPORT](https://www.28car.com/sell_dsp.php?h_vid=677520906&h_vw=y) | 2013 | $42,000 ~~$60,000~~ | 29xxx公里 | 12-20 15:02 | Vincent 電話:64790595 | 0首、私放、29xxx公里、原廠M Sport軚盤、M鮑魚、M鈴、全車harman音響、牌費到明年3月、直版任驗 |
 | BMW 325i/328i/335i | [328i SPORT](https://www.28car.com/sell_dsp.php?h_vid=679437095&h_vw=y) | 2012 | $20,000 ~~$25,000~~ | 7萬公里 | 12-18 12:31 | Elvis 電話:64633342 | 行左7萬公里 3字牌簿 換左12.3寸顯示屏 mp內飾改裝10件套 龍麟燈 葵涌睇車 |
 | BMW 325i/328i/335i | [328i SPORT](https://www.28car.com/sell_dsp.php?h_vid=661397406&h_vw=y) | 2012 | $21,111 ~~$38,000~~ | 9萬餘km | 12-24 10:09 | wai 電話:94894797 | 0首 衹行9萬餘km 天窗 雙電動黑皮座椅 撥片+/- 波 原裝漆 無碰無揰無漏油 高質素 全原裝 內外新凈 |
 | BMW 428i/435i | [428i CAB M SPORT](https://www.28car.com/sell_dsp.php?h_vid=676412017&h_vw=y) | 2014 | $48,000 ~~$69,000~~ |  | 12-20 22:45 | Cheung Tung 電話:94351381 | 車頭幾乎全新、全部水油喉、turbo喉、value冚、油底殼、皮帶 皮帶張緊器 氣門油封 正時鏈等全已更換 |
 | BMW 428i/435i | [428i COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=680310339&h_vw=y) | 2014 | $48,000 |  | 12-17 20:36 | Ka Ming 電話:69932936 | 14製造一首 型格單門跑車 原廠M Sport版 牌費到27年4月 紅籠 原裝電子錶板 泊車鏡頭 可換車免息分期 |
 | BMW 428i/435i | [428iA COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=679977095&h_vw=y) | 2014 | $48,001 ~~$59,000~~ |  | 12-22 22:37 | 唐生 電話:97658100 | 14製行貨1字、245hp、8速波箱、option紅籠、天窗、藍牙車機後鏡頭、牌費到27年4月、內外極新可換車免息分期 |
-| BMW 428i/435i | [428i COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=680405017&h_vw=y) | 2014 | $53,800 |  | 12-19 00:11 | martine 電話:67575866 | 長牌費到27年7月、MST風箱、碳纖頭冚、碳纖尾冚、Maxton頭唇、藍牙車機、後泊鏡頭、可碌卡分期 |
+| BMW 428i/435i | [428i COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=680405017&h_vw=y) | 2014 | $53,801 |  | 12-24 13:11 | martine 電話:67575866 | 長牌費到27年7月、MST風箱、碳纖頭冚、碳纖尾冚、Maxton頭唇、藍牙車機、後泊鏡頭、可碌卡分期 |
 | BMW 428i/435i | [428iA COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=680425295&h_vw=y) | 2014 | $53,801 ~~$66,000~~ | 65000KM | 12-22 12:46 | 唐生 電話:97658100 | 14製造行貨、65000KM、過萬元心機改裝、風箱、Stage 1電腦、堅鈴、牌費到27年7月、可換車免息分期 |
 | BMW 428i/435i | [428i COUPE M SPORT](https://www.28car.com/sell_dsp.php?h_vid=680170895&h_vw=y) | 2014 | $60,000 | 5萬幾公里 | 12-18 16:59 | Ms Kwok 電話:68947844 | 假日車、2門、245匹 2L turbo 直4引擎、5萬幾公里數 |
 | BMW 428i/435i | [435I COUPE](https://www.28car.com/sell_dsp.php?h_vid=680554140&h_vw=y) | 2014 | $65,000 | 3公里 | 12-20 18:24 | 洪 電話:56347965 | 2字牌簿 8萬3公里 無牌費 已驗車 N55引擎 Stage 1、WhatsApp查詢 |
 | BMW 428i/435i | [428i CAB M SPORT](https://www.28car.com/sell_dsp.php?h_vid=679074095&h_vw=y) | 2014 | $69,000 ~~$78,000~~ | 81xxxkm | 12-23 22:25 | Mr. Wong 電話:94876836 | 2字、M Sport 版、81xxxkm、原厰後泊鏡頭、牌費至27年7月、機器波箱靚免維修、轉名即享受、任驗 |
-| 🆕 BMW 428i/435i | [428i CAB M SPORT](https://www.28car.com/sell_dsp.php?h_vid=666509373&h_vw=y) | 2014 | $75,800 ~~$75,888~~ |  | 12-23 06:34 | cheung 電話:93278121 | M Sport PKG Stage one 19吋AdvanGT Hawk四出喉(可變聲Valve) 碳纖維尾擾流尾翼 … |
+| BMW 428i/435i | [428i CAB M SPORT](https://www.28car.com/sell_dsp.php?h_vid=666509373&h_vw=y) | 2014 | $75,800 ~~$75,888~~ |  | 12-23 06:34 | cheung 電話:93278121 | M Sport PKG Stage one 19吋AdvanGT Hawk四出喉(可變聲Valve) 碳纖維尾擾流尾翼 … |
 | BMW 428i/435i | [428i CAB M SPORT](https://www.28car.com/sell_dsp.php?h_vid=678911017&h_vw=y) | 2014 | $75,800 |  | 12-21 12:06 | 鄭先生 電話:90482288 | 行貨 罕有硬頂開蓬 原廠M SPORT包圍 KEYLESS-GO STAGE-1 19吋 ADVAN呤 |
 | BMW 428i/435i | [428i CAB M SPORT](https://www.28car.com/sell_dsp.php?h_vid=666776373&h_vw=y) | 2014 | $75,880 ~~$86,000~~ |  | 12-18 22:21 | Ivan 電話:53666822 | M Sport PKG stage one keyless 19"Advan GT Hawk四出變聲喉 碳纖擾流 泊車鏡… |
 | BMW 428i/435i | [428i CAB M SPORT](https://www.28car.com/sell_dsp.php?h_vid=677237406&h_vw=y) | 2014 | $78,100 ~~$83,000~~ | 6萬km | 12-23 15:07 | lee 電話:97774433 | 行貨 2字 M package 只行6萬km 頭尾alcon鮑魚 避震 rays鈴 靚聲中至尾死氣喉 假日車極少用 車靚… |
@@ -279,7 +282,7 @@
 | BMW M2/M3/M4 | [M4 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=679743484&h_vw=y) | 2022 | $798,000 |  | 12-22 12:28 | Mr Chiu 電話:65057591 | 行貨 0首車 510匹 碳纖車頂 賽車座椅 碳纖飾件 harman/kardon音響 氣氛燈 360鏡頭 19"軨 電尾… |
 | BMW M2/M3/M4 | [M4 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=679305128&h_vw=y) | 2022 | $798,001 ~~$848,000~~ |  | 12-22 11:06 | 阿強 電話:53601171 | 行貨*0首*電子&投射錶板510匹碳纖車頂GPS&360鏡頭H&K音響腳掃電尾門防追撞系統 氣氛燈全原廠保養紀錄無中港 |
 | BMW M2/M3/M4 | [M3 M4 G80](https://www.28car.com/sell_dsp.php?h_vid=676441684&h_vw=y) | 2021 | $668,000 ~~$698,000~~ | 38xxx公里 | 12-22 18:19 | Andy 電話:52241470 | 棍波 一字、38xxx公里、東九龍睇車 |
-| 🆕 BMW M2/M3/M4 | [M4 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=680703095&h_vw=y) | 2021 | $738,000 ~~$788,000~~ | 42000Km | 12-22 16:35 | chu 電話:90852045 | 1字行貨、42000Km、還有一次免費回廠換油、碳纖車頂、510匹、變聲響喉、投射錶板、跑車桶椅、HK音響、質高. |
+| BMW M2/M3/M4 | [M4 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=680703095&h_vw=y) | 2021 | $739,000 ~~$788,000~~ | 42000Km | 12-24 13:38 | chu 電話:90852045 | 1字行貨、42000Km、還有一次免費回廠換油、碳纖車頂、510匹、變聲響喉、投射錶板、跑車桶椅、HK音響、質高. |
 | BMW M2/M3/M4 | [M3 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=674082095&h_vw=y) | 2021 | $798,000 ~~$858,000~~ | 25000km | 12-20 22:57 | Allen 電話:61112699 | 0首25000km、棍波、full exterior carbon、抬頭顯示、氣氛燈、hk音響、歡迎trade in |
 | BMW M2/M3/M4 | [M3 COMPETITION G80](https://www.28car.com/sell_dsp.php?h_vid=670463406&h_vw=y) | 2021 | $815,000 ~~$858,000~~ |  | 12-19 10:42 | Andy chow 電郵:lemonchow61@gmail.com | 行貨 2首 TwinTurbo 8速+/-510匹 電子錶板 桶椅360鏡 Carplay H/K音響 GPS Capr… |
 | BMW M2/M3/M4 | [M2 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=677269928&h_vw=y) | 2019 | $375,000 ~~$420,000~~ | 4萬公里 | 12-23 12:54 | Angus Yu 電話:90781780 | 1字 4萬公里 2019登記 車極靚 內外如新 過10萬正廠改裝(有單)剛完成大保養(有單) |
@@ -287,16 +290,15 @@
 | BMW M2/M3/M4 | [M2 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=674891762&h_vw=y) | 2019 | $428,001 ~~$438,000~~ | 45xxxkm | 12-24 09:10 | Mr Tse 電話:61019814 | 2019/2020 3字 45xxxkm 天窗 後泊鏡頭 碳纖內外飾件 19"Rays鈴 |
 | BMW M2/M3/M4 | [M2 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=672426339&h_vw=y) | 2018 | $338,001 |  | 12-24 09:09 | Mr Tse 電話:61019814 | 3字 Carbon Fibre 內外飾件 天窗 Harman Kardon 後泊鏡頭 AK exhausted |
 | BMW M2/M3/M4 | [M2 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=677085728&h_vw=y) | 2018 | $418,000 ~~$488,000~~ | 34000KM | 12-24 12:42 | Michael 電話:97476242 | 2018製造 2019登記 行貨 34000KM Harman Kardon 大Mon M Performance軚 E… |
-| BMW M2/M3/M4 | [M2 COUPE](https://www.28car.com/sell_dsp.php?h_vid=674535095&h_vw=y) | 2016 | $168,001 | 32000公里 | 12-19 12:05 | Wong 電話:98818423 | 行貨、啞黑色黑籠(底色藍)、3.0直六、370匹馬力、32000公里、免匙、HK音響、後泊鏡、+/-撥片、19吋黑鈴 |
+| BMW M2/M3/M4 | [M2 COUPE](https://www.28car.com/sell_dsp.php?h_vid=674535095&h_vw=y) | 2016 | $168,000 | 32000公里 | 12-24 15:02 | Wong 電話:98818423 | 行貨、啞黑色黑籠(底色藍)、3.0直六、370匹馬力、32000公里、免匙、HK音響、後泊鏡、+/-撥片、19吋黑鈴 |
 | BMW M2/M3/M4 | [M2 COUPE](https://www.28car.com/sell_dsp.php?h_vid=680534551&h_vw=y) | 2016 | $258,000 | 7xxxxKM | 12-20 16:42 | Kenneth Lo 電話:64693886 | 1字 7xxxxKM 全車PPF 原廠M四出開關排氣喉 原敷KW代工M絞牙避震 碳纖內飾件 KEYLESS H&K音響 … |
-| BMW M2/M3/M4 | [M4 COMPETITION](https://www.28car.com/sell_dsp.php?h_vid=678516517&h_vw=y) | 2016 | $336,800 ~~$338,000~~ |  | 12-17 14:15 | Thomas Ng 電話:94413609 | 16行貨 上會價 碳纖頂 氛圍燈 Msport座椅 電子泊車倒後鏡 HUD Harman Kardon 碳纖kit 20… |
 | BMW M2/M3/M4 | [M3 CRT](https://www.28car.com/sell_dsp.php?h_vid=680442095&h_vw=y) | 2012 | $2,480,000 | 22000公里 | 12-18 06:12 | Rico Chan 電話:46121662 | 全球限量67部 右軚5部 行貨 1首車 只行22000公里 CRT碳纖桶椅 猄皮軚環 Two Tone內籬 |
 | BMW M2/M3/M4 | [M3 CRT DCT](https://www.28car.com/sell_dsp.php?h_vid=680354551&h_vw=y) | 2012 | $2,480,000 | 22000km | 12-18 02:43 | Yannes Yeung 電話:91221460 | E90"CRT"全球限量67部 右軚僅5部 行貨 1字 22000km 專屬啞銀色 碳纖桶座 紅黑內籠 19"鍛鈴 合收… |
 | BMW M2/M3/M4 | [M3 COUPE](https://www.28car.com/sell_dsp.php?h_vid=679642895&h_vw=y) | 2011 | $216,800 ~~$218,000~~ |  | 12-19 00:27 | Cheng 電話:93274464 | 一首車、V8 自然吸氣引擎、DCT 加減撥片波箱、KW Clubsport、19"Advan Racing Rims、A… |
 | BMW M2/M3/M4 | [M3 DCT E93](https://www.28car.com/sell_dsp.php?h_vid=656673873&h_vw=y) | 2009 | $138,888 | 110000km | 12-18 19:06 | Tommy Leung 電話:52688145 | 07年白色M3 4.0行貨4字DCT波箱E93開蓬直版機件全正常110000km黑籠皮櫈少量牌費 |
 | BMW M2/M3/M4 | [M3](https://www.28car.com/sell_dsp.php?h_vid=660083406&h_vw=y) | 2008 | $140,001 ~~$188,000~~ | 5xxxxkm | 12-21 22:52 | Mr.Yuen 電話:56023208 | 行貨、移民出讓、罕有M3原裝味道、5xxxxkm、心機保養、420匹基本改裝鮑魚 避震 死氣喉、電尾簾、車行免問 |
 | BMW M2/M3/M4 | [M3 COUPE](https://www.28car.com/sell_dsp.php?h_vid=675902940&h_vw=y) | 2008 | $163,880 ~~$168,000~~ |  | 12-22 17:46 | Brian 電話:97694015 | 極高質素3首、咪極少、全車消耗品已換、長牌費、有idrive |
-| 🆕 Benz A35/A250 | [A220 W177 A250](https://www.28car.com/sell_dsp.php?h_vid=680796517&h_vw=y) | 2020 | $85,001 ~~$96,000~~ |  | 12-24 11:27 | 唐生 電話:97658100 | 20落地行貨、190HP、7速波箱、電子錶版、半桶座椅、keyless、藍芽連後鏡頭、新年份代步操車首選可免息分期 |
+| Benz A35/A250 | [A220 W177 A250](https://www.28car.com/sell_dsp.php?h_vid=680796517&h_vw=y) | 2020 | $85,001 ~~$96,000~~ |  | 12-24 11:27 | 唐生 電話:97658100 | 20落地行貨、190HP、7速波箱、電子錶版、半桶座椅、keyless、藍芽連後鏡頭、新年份代步操車首選可免息分期 |
 | Benz A35/A250 | [A220 W177 A250](https://www.28car.com/sell_dsp.php?h_vid=676439551&h_vw=y) | 2020 | $95,001 ~~$105,000~~ | 37000KM | 12-22 12:09 | 唐生 電話:97658100 | 20落地行貨1字、只行37000KM、電子標版、64色氣氛燈、原裝油、0事故碰撞、牌費到27年5月、可上會免息分期 |
 | Benz A35/A250 | [A250 AMG](https://www.28car.com/sell_dsp.php?h_vid=677099406&h_vw=y) | 2019 | $108,000 ~~$118,000~~ |  | 12-24 03:01 | Jason 電話:92829639 | 行貨 0首 日行燈 Keyless 雙Mon電子錶板 泊車鏡頭 64色氣氛燈 Turbo引擎 214匹 7速波箱 AMG… |
 | Benz A35/A250 | [A250 AMG](https://www.28car.com/sell_dsp.php?h_vid=675527940&h_vw=y) | 2019 | $128,000 ~~$138,000~~ | 5xxxxkm | 12-24 11:38 | K S 電話:54981566 | 行貨1字12月車5xxxxkm天窗7速224匹氣氛燈泊車鏡頭18寸Advan GT鈴後排出風口已做coating長泊室內… |
@@ -311,46 +313,47 @@
 | Benz C180/C260 | [C250](https://www.28car.com/sell_dsp.php?h_vid=679060740&h_vw=y) | 2015 | $63,000 ~~$73,500~~ | 42000km | 12-23 10:07 | Tom 電話:52229150 | 行貨0首 只行42000km 2.0 Engine 211匹 七速波箱 全景天窗 藍牙系統 後泊鏡頭 車靚企理 歡迎上架 |
 | Benz C180/C260 | [C250](https://www.28car.com/sell_dsp.php?h_vid=679128906&h_vw=y) | 2015 | $63,000 ~~$63,499~~ | 42000km | 12-19 13:54 | Royce 電話:94876662 | 行貨 0首 42000km 全景雙天窗 泊車鏡頭前後感應 藍牙 定速巡航 真皮記憶座椅 後排出風口 內外極企理 |
 | Benz C180/C260 | [C250 AMG](https://www.28car.com/sell_dsp.php?h_vid=654155762&h_vw=y) | 2015 | $64,000 ~~$78,000~~ | 5萬km | 12-23 09:41 | Eddie Lam 電話:96886849 | 高質 行貨1首 5萬km假日車 原廠AMG PKG包圍 內飾 天窗 白籠 keyless 藍牙後視 211匹 7速 保養… |
-| 🆕 Benz C350e/C63 | [AMG C63 S E PERFORMANCE ESTATE](https://www.28car.com/sell_dsp.php?h_vid=665631339&h_vw=y) | 2025 | $1,388,000 ~~$1,468,000~~ | 5000km | 12-23 23:02 | 吳先生 電話:60300009 | 0手5000km 混合動力 360泊車鏡頭 高級音響 |
+| Benz C350e/C63 | [AMG C63 S E PERFORMANCE ESTATE](https://www.28car.com/sell_dsp.php?h_vid=665631339&h_vw=y) | 2025 | $1,388,000 ~~$1,468,000~~ | 5000km | 12-23 23:02 | 吳先生 電話:60300009 | 0手5000km 混合動力 360泊車鏡頭 高級音響 |
 | Benz C350e/C63 | [C63S AMG COUPE](https://www.28car.com/sell_dsp.php?h_vid=672730740&h_vw=y) | 2019 | $468,000 ~~$478,000~~ | 5xxxxkm | 12-23 18:28 | Eddie Lam 電話:96886849 | 新款Facelift 行貨0首 5xxxxkm原廠AMG包圍 桶座 天幕頂 柏林音響 開關響喉 HUD抬顯 360鏡頭 … |
 | Benz C350e/C63 | [C63S AMG ESTATE](https://www.28car.com/sell_dsp.php?h_vid=680381373&h_vw=y) | 2017 | $380,000 ~~$380,001~~ | 4萬KM | 12-19 12:31 | Branton Mo 電話:55192278 | 3字4萬KM 剛續一年牌費 原裝啞灰色 Night Package Burmester音響 IWC 響喉制 AMG桶凳 … |
-| Benz C350e/C63 | [C63S ESTATE](https://www.28car.com/sell_dsp.php?h_vid=679785128&h_vw=y) | 2017 | $380,001 |  | 12-17 14:14 | Thomas Ng 電話:94413609 | 17行貨 上會價 45'XXXKM 長排費 剛驗車 質素高 多選配 硒灰 AMG桶凳 360 柏林之音 天窗 電尾門 |
 | Benz C350e/C63 | [C63 AMG](https://www.28car.com/sell_dsp.php?h_vid=670130551&h_vw=y) | 2016 | $178,000 ~~$198,000~~ |  | 12-23 21:12 | 唐生 電話:97658100 | 16製行貨4.0V8、476hp、7速波箱、twotone內籠、柏林之聲、牌薄價130萬、牌費到27年2月即買即玩、可上… |
 | Benz C350e/C63 | [C63 AMG W205](https://www.28car.com/sell_dsp.php?h_vid=670692906&h_vw=y) | 2016 | $178,000 ~~$188,000~~ | 70000km | 12-20 01:33 | 阿肥 電話:91985815 | 2字行貨 70000km 牌費到2/2027 電尾 天窗 全車新淨 柏林之聲 HUD顯示 馬力之選 476hp 有開關喉… |
 | Benz C350e/C63 | [C63 AMG](https://www.28car.com/sell_dsp.php?h_vid=670089273&h_vw=y) | 2016 | $178,001 ~~$188,000~~ | 7萬公里 | 12-18 11:26 | Ng 電話:61137303 | 正16製行貨、2字、7萬公里、牌費到02/27、HUD投射錶版、柏林之聲、原裝476匹、可信用卡分期及trade in |
 | Benz C350e/C63 | [C63 AMG](https://www.28car.com/sell_dsp.php?h_vid=670450895&h_vw=y) | 2016 | $178,008 ~~$188,000~~ |  | 12-19 01:21 | Ka Ming 電話:69932936 | 行貨16製 2字 暴力V8Turbo房跑車 476匹 牌費到27年2月 HUD顯示 原廠開關喉 車爽好力 可換車碌卡分期 |
-| Benz C350e/C63 | [C63 AMG](https://www.28car.com/sell_dsp.php?h_vid=670473517&h_vw=y) | 2016 | $188,000 |  | 12-17 12:55 | 阿軒 電話:59390227 | 行貨 2字 牌費到2月 V8引擎 HUD顯示 476匹 開關喉 柏林之聲音響 藍牙車機 後拍鏡頭 無需維修 即買即飛 |
 | Benz C350e/C63 | [C63S AMG](https://www.28car.com/sell_dsp.php?h_vid=680598339&h_vw=y) | 2016 | $280,000 ~~$288,000~~ | 76xxxKM | 12-24 11:18 | HYERI 電話:62933812 | 首次登記2017年 76xxxKM NIGHT PACKAGE 天窗 後泊鏡 Burmester音響 電動記憶座椅 CA… |
 | Benz C350e/C63 | [C63S AMG](https://www.28car.com/sell_dsp.php?h_vid=679721406&h_vw=y) | 2015 | $155,999 ~~$158,000~~ |  | 12-23 06:19 | chan 電話:69385392 | 手數略高 公里略高 價錢對板 歡迎上架驗車 |
 | Benz C350e/C63 | [C63 AMG](https://www.28car.com/sell_dsp.php?h_vid=680194895&h_vw=y) | 2015 | $188,000 ~~$198,000~~ |  | 12-24 12:38 | Fiona 電話:93180295 | AMG V8 Engine Twins Turbo 馬力澎湃 2首 電動座椅 Keyless 藍牙Burmester音響… |
 | Benz C350e/C63 | [C63S AMG W205](https://www.28car.com/sell_dsp.php?h_vid=661260906&h_vw=y) | 2015 | $188,000 ~~$228,000~~ |  | 12-20 01:33 | 阿肥 電話:91985815 | 超靚行貨 全車新淨 原廠電子避震 開關喉 機件精神無需維修 黑白雙色內籠 液晶屏幕 電動記憶真皮暖櫈 |
 | Benz C350e/C63 | [C63S AMG](https://www.28car.com/sell_dsp.php?h_vid=661343017&h_vw=y) | 2015 | $188,008 ~~$228,000~~ |  | 12-20 03:15 | Ka Ming 電話:69932936 | 行貨15製 低調暴力4門跑車 Full option、Race mode AMG桶椅 AMG頭6尾4 原廠開關喉 歡迎換… |
+| Benz C350e/C63 | [C63S AMG](https://www.28car.com/sell_dsp.php?h_vid=661465539&h_vw=y) | 2015 | $208,000 ~~$228,000~~ |  | 12-24 12:51 | 阿軒 電話:59390227 | 行貨 原裝避震 開關喉 keyless 雙天窗 後拍鏡頭 藍牙車機 電尾冚 柏林之聲 510匹 信用卡分期 |
 | Benz C350e/C63 | [C63S AMG](https://www.28car.com/sell_dsp.php?h_vid=680434140&h_vw=y) | 2015 | $268,000 | 9萬公里 | 12-19 13:55 | AMG 電話:66060818 | 行貨ED.1 全完裝 長泊室內 9萬公里 牌費27年7月 |
 | Benz C350e/C63 | [C350 COUPE AMG C204](https://www.28car.com/sell_dsp.php?h_vid=677772517&h_vw=y) | 2012 | $48,000 ~~$58,000~~ | 89000KM | 12-23 21:15 | 唐生 電話:97658100 | 12落地行貨V6NA引擎、89000KM、306HP、7速波箱、四出喉、Niche鈴、牌費27年2月尾、型格單門跑車可換… |
 | Benz C350e/C63 | [C63 AMG COUPE FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=676582740&h_vw=y) | 2012 | $81,000 ~~$98,000~~ |  | 12-23 23:11 | Grace 電話:56214367 | C63 AMG V8引擎 馬力澎湃 正廠Rays 頭尾AMG鮑魚 碳纖包圍 天窗 泊車鏡頭 內外新淨 泊有蓋 有意Wha… |
 | Benz C350e/C63 | [C63 AMG COUPE FACELIFT](https://www.28car.com/sell_dsp.php?h_vid=675285906&h_vw=y) | 2012 | $128,000 ~~$168,000~~ |  | 12-23 17:34 | kenneth chow 電話:60169359 | 2字牌簿 低里數 18吋AMG合金鈴 Keyless-Go Harman/Kardo音響 Apple CarPlay 後… |
-| 🆕 Benz C350e/C63 | [C63 AMG COUPE](https://www.28car.com/sell_dsp.php?h_vid=680727095&h_vw=y) | 2012 | $128,000 |  | 12-23 11:10 | Thomas YAU 電話:98588316 | 2字牌簿 低里數 18吋AMG 合金軨 Keyless-Go 雙區恆溫冷氣 Harmon/Kardon 音響 Apple… |
-| 🆕 Benz C350e/C63 | [C63S AMG COUPE](https://www.28car.com/sell_dsp.php?h_vid=675579728&h_vw=y) | 2012 | $128,000 ~~$168,000~~ |  | 12-23 11:03 | Wilfred Chan 電話:96853856 | 前後泊車感應、後泊鏡頭、多功能軚盤、+ / - 撥片詳細資料請看留言 |
+| Benz C350e/C63 | [C63 AMG COUPE](https://www.28car.com/sell_dsp.php?h_vid=680727095&h_vw=y) | 2012 | $128,000 |  | 12-23 11:10 | Thomas YAU 電話:98588316 | 2字牌簿 低里數 18吋AMG 合金軨 Keyless-Go 雙區恆溫冷氣 Harmon/Kardon 音響 Apple… |
+| Benz C350e/C63 | [C63S AMG COUPE](https://www.28car.com/sell_dsp.php?h_vid=675579728&h_vw=y) | 2012 | $128,000 ~~$168,000~~ |  | 12-23 11:03 | Wilfred Chan 電話:96853856 | 前後泊車感應、後泊鏡頭、多功能軚盤、+ / - 撥片詳細資料請看留言 |
 | Benz C350e/C63 | [C63 AMG COUPE](https://www.28car.com/sell_dsp.php?h_vid=680670095&h_vw=y) | 2012 | $128,000 ~~$168,000~~ |  | 12-23 10:09 | Jeana 電話:64686860 | 2字、低里數、18吋AMG 合金鈴、紅黑雙色真皮電動記憶座椅、加裝 Apple CarPlay |
-| 🆕 Benz C350e/C63 | [C350 COUPE](https://www.28car.com/sell_dsp.php?h_vid=678110551&h_vw=y) | 2011 | $48,000 | 8萬餘公里 | 12-23 13:44 | Cheuk Yin 電話:53218551 | 行貨 8萬餘公里 牌費到27年2月尾 V6後驅房跑 原廠300匹 紅皮籠 大天窗 後拍感應 藍牙 內外企理 可碌卡分期 |
+| Benz C350e/C63 | [C350 COUPE W204](https://www.28car.com/sell_dsp.php?h_vid=677643095&h_vw=y) | 2011 | $48,000 |  | 12-24 14:03 | Ka Ming 電話:69932936 | 12落地 罕有單門w204 牌費到27年2月 跑車紅色內籠 天窗 尾喉 車爽機器精神 型格首選 可換車分期 |
+| Benz C350e/C63 | [C350 COUPE](https://www.28car.com/sell_dsp.php?h_vid=678110551&h_vw=y) | 2011 | $48,000 | 8萬餘公里 | 12-23 13:44 | Cheuk Yin 電話:53218551 | 行貨 8萬餘公里 牌費到27年2月尾 V6後驅房跑 原廠300匹 紅皮籠 大天窗 後拍感應 藍牙 內外企理 可碌卡分期 |
 | Benz C350e/C63 | [C63 AMG](https://www.28car.com/sell_dsp.php?h_vid=679857095&h_vw=y) | 2011 | $192,800 ~~$198,000~~ | 6xxxxKM | 12-18 16:27 | BRIAN LAM 電話:65802842 | 3字 6xxxxKM 19' BBS LM軨 BILSTEIN B16 PSS10避震 9成新SC7 AMG跑車桶椅 H… |
 | Benz CLA200/CLA35 | [CLA35 AMG 4MATIC](https://www.28car.com/sell_dsp.php?h_vid=680387406&h_vw=y) | 2022 | $288,000 ~~$298,000~~ |  | 12-18 07:12 | Mr Cheung 張生 電話:93832062 | 1首行貨 306匹馬力 原廠升級配車身啞灰色 Keyless 玻璃天幕頂 原廠泊車鏡頭 氣氛燈 AMG包圍/19吋軚軨 |
 | Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=678557373&h_vw=y) | 2022 | $288,001 |  | 12-21 11:59 | Angus Yu 電話:90781780 | 行貨 2022登記 0首 低咪 原廠Option啞灰色 詳情如下 |
 | Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=678573728&h_vw=y) | 2022 | $288,008 ~~$308,000~~ |  | 12-23 13:23 | 權志龍 電話:98154848 | 行貨 原廠啞灰色 天窗 night Packge Option 市場罕有 咪少 保養極佳 有意直接致電 |
-| 🆕 Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=680830295&h_vw=y) | 2021 | $228,000 |  | 12-24 07:36 | leung 電話:56062472 | 車極靚 |
+| Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=680830295&h_vw=y) | 2021 | $228,000 |  | 12-24 07:36 | leung 電話:56062472 | 車極靚 |
 | Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=673925406&h_vw=y) | 2020 | $208,000 ~~$238,000~~ |  | 12-24 08:34 | Like Motor 電郵:likemotor0007@yahoo.com.hk | 行貨 原廠AMG黃色 天幕頂 記憶跑車皮座 Keyless 軚控+/-波 360泊車 電尾門 保養極佳 內外靚 |
 | Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=679654895&h_vw=y) | 2020 | $218,800 |  | 12-17 22:41 | Anson 電話:51145285 | 極緻完美高質行貨0首、咪少內外新車質素、頂級Night Package、零雜音、剛全車保養一年牌費.可Tradein 分… |
 | Benz CLA200/CLA35 | [CLA 35](https://www.28car.com/sell_dsp.php?h_vid=680129373&h_vw=y) | 2020 | $228,000 ~~$238,000~~ |  | 12-19 10:50 | tom tom 電話:68025660 | hre軨 remus中至尾喉mst風箱 全套45包圍 碳纖頭尾唇加尾燈 碳纖大風口 後冷氣出風口 a柱高音喇叭 amgo… |
-| Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=673929273&h_vw=y) | 2020 | $243,888 ~~$268,000~~ | 4xxxxkm | 12-23 12:57 | Mike 電話:98648329 | 行貨、1字、四條新呔、牌費到7月、4xxxxkm |
+| Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=673929273&h_vw=y) | 2020 | $243,800 ~~$268,000~~ | 4xxxxkm | 12-23 12:57 | Mike 電話:98648329 | 行貨、1字、四條新呔、牌費到7月、4xxxxkm |
 | Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=673970940&h_vw=y) | 2020 | $248,000 ~~$268,000~~ |  | 12-17 15:47 | 黃先生 電話:93244428 | Black Edition、行貨0手、咪少、2000C.C 306匹、柏林之聲音響、氣氛燈、好泊鏡頭、全原裝車 |
 | Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=672965762&h_vw=y) | 2020 | $248,001 ~~$268,000~~ | 54xxxkm | 12-24 12:17 | lucas 電話:67347767 | 行貨0首54xxxkm、Apple CarPlay、360 鏡頭、全景天窗、AMG包圍、Burmester 音響、主動煞… |
 | Benz CLA200/CLA35 | [CLA35 AMG](https://www.28car.com/sell_dsp.php?h_vid=680509539&h_vw=y) | 2020 | $248,001 ~~$253,000~~ |  | 12-22 14:32 | Gallant Ng 電話:92255813 | 0字、天幕、306匹、後波鏡頭、腳踢尾門、AMG包圍、雙記憶電動凳、音響極佳、牌費到5月、絕對直板歡迎驗車 |
-| 🆕 Benz CLA200/CLA35 | [CLA200](https://www.28car.com/sell_dsp.php?h_vid=675899940&h_vw=y) | 2015 | $39,000 ~~$43,000~~ | 8萬幾公里 | 12-23 17:14 | Long 電話:55468511 | 15年出廠/16年尾首次登記(15/16車) 2首 8萬幾公里 全原裝 牌費到12月 歡迎試車 |
-| 🆕 VW Golf GTI/R | [GOLF GTI MK7.5](https://www.28car.com/sell_dsp.php?h_vid=644184517&h_vw=y) | 2017 | $80,000 ~~$105,000~~ | 68000KM | 12-22 19:56 | Mr. Ma 電話:97839378 | 行貨 1字 68000KM Keyless 天窗 首次登記2018年 直版 泊有蓋 |
+| Benz CLA200/CLA35 | [CLA200](https://www.28car.com/sell_dsp.php?h_vid=675899940&h_vw=y) | 2015 | $39,000 ~~$43,000~~ | 8萬幾公里 | 12-23 17:14 | Long 電話:55468511 | 15年出廠/16年尾首次登記(15/16車) 2首 8萬幾公里 全原裝 牌費到12月 歡迎試車 |
+| VW Golf GTI/R | [GOLF GTI MK7.5](https://www.28car.com/sell_dsp.php?h_vid=644184517&h_vw=y) | 2017 | $80,000 ~~$105,000~~ | 68000KM | 12-22 19:56 | Mr. Ma 電話:97839378 | 行貨 1字 68000KM Keyless 天窗 首次登記2018年 直版 泊有蓋 |
 | VW Golf GTI/R | [GOLF GTI MK7](https://www.28car.com/sell_dsp.php?h_vid=671203351&h_vw=y) | 2016 | $65,000 ~~$68,000~~ |  | 12-23 01:29 | Keith Lee 電話:95311937 | 0首行貨 格仔籠 免匙啟動 泊車感應 軚盤撥片 波箱機器精神 冷氣凍 無需維修 內外新淨 |
 | VW Golf GTI/R | [GOLF GTI MK7](https://www.28car.com/sell_dsp.php?h_vid=677399017&h_vw=y) | 2016 | $69,000 |  | 12-23 22:38 | SIMON 電話:59655535 | 行貨1首、全原裝、OETTINGER包圍、軚盤撥片、天窗、18吋軨、泊車感應、電摺鏡、LED燈、保養極佳 |
 | VW Golf GTI/R | [GOLF GTI MK7](https://www.28car.com/sell_dsp.php?h_vid=680315940&h_vw=y) | 2016 | $69,999 ~~$78,000~~ |  | 12-18 02:47 | 劉先生 電話:92208883 | 2016年 福士 GOLF GTI MK7 1首行貨 全原装 有保養 |
 | VW Golf GTI/R | [GTI CLUBSPORT](https://www.28car.com/sell_dsp.php?h_vid=680493339&h_vw=y) | 2016 | $95,000 | 5公里 | 12-19 23:02 | Lo 電話:91617321 | 2字、9萬5公里、貼藍色PPF、原色白色、私人放、車行免問 |
+| VW Golf GTI/R | [MK7 GTI](https://www.28car.com/sell_dsp.php?h_vid=680223484&h_vw=y) | 2015 | $62,000 |  | 12-24 14:09 | 陳 電話:63915787 | 低咪 假日車 機件精神 |
 | VW Golf GTI/R | [GOLF GTI MK7](https://www.28car.com/sell_dsp.php?h_vid=680412662&h_vw=y) | 2014 | $56,800 | 13萬km | 12-22 12:52 | Tang 電話:94500058 | 行貨3字13萬km六速棍波大面板車機後波鏡頭快棍放氣蛙佬遙控開關中至尾喉多功能軚盤天窗電座椅可上架 |
 | VW Golf GTI/R | [GOLF GTI MK7](https://www.28car.com/sell_dsp.php?h_vid=680366551&h_vw=y) | 2014 | $56,800 |  | 12-18 17:50 | Nicole 電話:66438181 | 六速棍波 電動座椅 後波鏡頭 天窗 快棍 放氣嘩佬至中至尾喉 經典鋼炮 加速快 尾箱闊 元朗約睇車 時間隨時夾 |
 | VW Golf GTI/R | [GOLF GTI MK7](https://www.28car.com/sell_dsp.php?h_vid=680558940&h_vw=y) | 2014 | $60,000 |  | 12-20 20:11 | King Leung 電話:46444321 | 白色、保養佳、內外新淨、價可議 |
