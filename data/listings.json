@@ -6,14 +6,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 325i/328i/335i",
   "mileage": "8xxxx公里",
   "model": "328i SPORT",
   "original_price": 45000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2677000/2677929/96bd6b8b/2677929_m.jpg?20251216022744",
-  "prev_price": 42000,
+  "prev_price": null,
   "price": 40000,
   "price_dropped": true,
   "price_history": [
@@ -42,7 +42,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "福士",
   "matched": "VW Golf GTI/R",
   "mileage": "68000KM",
@@ -74,7 +74,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
@@ -82,7 +82,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2688000/2688049/99e36b9b/2688049_m.jpg",
   "prev_price": null,
-  "price": 398000,
+  "price": 398001,
   "price_dropped": false,
   "price_history": [
    [
@@ -96,13 +96,17 @@
    [
     "2026-12-24T12:46+08:00",
     398000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    398001
    ]
   ],
   "seats": "5座",
   "sid": "s2688049",
   "summary": "1字行貨、罕有銀色、全車啞PPF、碳纖包圍、M電動椅、+/-撥片、原廠藍芽音響、後泊鏡、19吋M PERFORMANCE鈴",
   "transmission": "自動波",
-  "updated": "2026-12-22T15:19:00+08:00",
+  "updated": "2026-12-26T18:34:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=645138095&h_vw=y",
   "vid": "645138095",
   "year": 2019
@@ -114,14 +118,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "",
   "model": "A4 AVANT",
   "original_price": 148000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2693000/2693056/48b6f0e5/2693056_m.jpg",
-  "prev_price": 108000,
+  "prev_price": null,
   "price": 107800,
   "price_dropped": true,
   "price_history": [
@@ -138,7 +142,7 @@
   "sid": "s2693056",
   "summary": "2字 改24尾期款 前後拋沙版 KWV3避震 19'Rays G025 Alcon鮑魚 S4電子錶版 B&O音響 機器波箱底盤剛大翻新",
   "transmission": "自動波",
-  "updated": "2026-12-24T23:27:00+08:00",
+  "updated": "2026-12-27T10:56:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=646332906&h_vw=y",
   "vid": "646332906",
   "year": 2017
@@ -182,7 +186,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "23000km",
@@ -218,7 +222,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -250,7 +254,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "6萬公里",
@@ -290,7 +294,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "5萬公里",
@@ -326,7 +330,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C300",
   "mileage": "46716公里",
@@ -334,7 +338,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2716000/2716569/663dce0e/2716569_m.jpg",
   "prev_price": null,
-  "price": 298000,
+  "price": 299000,
   "price_dropped": false,
   "price_history": [
    [
@@ -352,13 +356,17 @@
    [
     "2026-12-24T12:46+08:00",
     298000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    299000
    ]
   ],
   "seats": "5座",
   "sid": "s2716569",
   "summary": "20落地、行貨Facelift版、46716公里、泊車鏡頭、電動軟篷、CarPlay、柏林之星音響、keyless、原廠保養紀錄",
   "transmission": "自動波",
-  "updated": "2026-12-24T07:42:00+08:00",
+  "updated": "2026-12-27T08:24:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=651980373&h_vw=y",
   "vid": "651980373",
   "year": 2018
@@ -402,7 +410,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C180/C260",
   "mileage": "5萬km",
@@ -438,6 +446,38 @@
   "url": "https://www.28car.com/sell_dsp.php?h_vid=654155762&h_vw=y",
   "vid": "654155762",
   "year": 2015
+ },
+ "s2725655": {
+  "contact": "Nok 電話:62556792",
+  "engine": "1984cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "福士",
+  "matched": "VW Golf GTI/R",
+  "mileage": "9萬公里",
+  "model": "GOLF GTI CLUBSPORT EDITION",
+  "original_price": 138000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2725000/2725655/9ba26671/2725655_m.jpg?20260412002755",
+  "prev_price": null,
+  "price": 108000,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    108000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2725655",
+  "summary": "行貨16製 golf clubsport edition40週年限量版 recaro桶椅 4字牌簿 9萬公里 車行免問 牌費九月 沙田區睇車",
+  "transmission": "自動波",
+  "updated": "2026-12-26T15:23:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=654166295&h_vw=y",
+  "vid": "654166295",
+  "year": 2016
  },
  "s2731370": {
   "contact": "Jacky 電話:96254533",
@@ -478,7 +518,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -606,7 +646,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "54xxxKM",
@@ -642,7 +682,7 @@
   "sid": "s2745753",
   "summary": "行貨 AMG 54xxxKM Keyless 天窗 乾爽冇漏油 行車寧靜冇雜聲 內外靚仔 兩條車匙",
   "transmission": "自動波",
-  "updated": "2026-12-24T00:12:00+08:00",
+  "updated": "2026-12-27T11:04:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=658991406&h_vw=y",
   "vid": "658991406",
   "year": 2017
@@ -654,7 +694,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "54xxxkm",
@@ -662,7 +702,7 @@
   "original_price": 75000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2745000/2745755/ada5a1e4/2745755_m.jpg",
   "prev_price": null,
-  "price": 66800,
+  "price": 66900,
   "price_dropped": true,
   "price_history": [
    [
@@ -684,13 +724,17 @@
    [
     "2026-12-24T12:46+08:00",
     66800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    66900
    ]
   ],
   "seats": "5座",
   "sid": "s2745755",
   "summary": "行貨 AMG 54xxxkm Keyless 天窗 藍芽音樂 定速巡航 多功能軚控 原廠皮座 雙電動記憶座椅 安全氣袋x8",
   "transmission": "自動波",
-  "updated": "2026-12-24T10:39:00+08:00",
+  "updated": "2026-12-26T12:12:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=658990295&h_vw=y",
   "vid": "658990295",
   "year": 2017
@@ -702,15 +746,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "54XXX公里",
   "model": "C200 AMG",
   "original_price": 75000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2745000/2745757/102b3d32/2745757_m.jpg",
-  "prev_price": 66900,
-  "price": 66800,
+  "prev_price": null,
+  "price": 66900,
   "price_dropped": true,
   "price_history": [
    [
@@ -732,13 +776,17 @@
    [
     "2026-12-25T15:24+08:00",
     66800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    66900
    ]
   ],
   "seats": "5座",
   "sid": "s2745757",
   "summary": "行貨 AMG 54XXX公里 Keyless 天窗 定速巡航 多功能軚控 藍芽音樂 原廠皮座 安全氣袋X8 元朗睇車",
   "transmission": "自動波",
-  "updated": "2026-12-25T12:38:00+08:00",
+  "updated": "2026-12-27T12:25:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=658983728&h_vw=y",
   "vid": "658983728",
   "year": 2017
@@ -750,7 +798,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 325i/328i/335i",
   "mileage": "",
@@ -842,15 +890,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "5xxxxkm",
   "model": "M3",
   "original_price": 188000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2750000/2750303/a51675db/2750303_m.jpg",
-  "prev_price": 140001,
-  "price": 140000,
+  "prev_price": null,
+  "price": 140001,
   "price_dropped": true,
   "price_history": [
    [
@@ -876,13 +924,17 @@
    [
     "2026-12-25T15:24+08:00",
     140000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    140001
    ]
   ],
   "seats": "4座",
   "sid": "s2750303",
   "summary": "行貨、移民出讓、罕有M3原裝味道、5xxxxkm、心機保養、420匹基本改裝鮑魚 避震 死氣喉、電尾簾、車行免問",
   "transmission": "自動波",
-  "updated": "2026-12-24T16:56:00+08:00",
+  "updated": "2026-12-26T17:58:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=660083406&h_vw=y",
   "vid": "660083406",
   "year": 2008
@@ -998,15 +1050,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 325i/328i/335i",
   "mileage": "9萬餘km",
   "model": "328i SPORT",
   "original_price": 38000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2755000/2755802/861c9b1b/2755802_m.jpg",
-  "prev_price": null,
-  "price": 21111,
+  "prev_price": 21111,
+  "price": 21000,
   "price_dropped": true,
   "price_history": [
    [
@@ -1024,13 +1076,17 @@
    [
     "2026-12-24T12:46+08:00",
     21111
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    21000
    ]
   ],
   "seats": "5座",
   "sid": "s2755802",
   "summary": "0首 衹行9萬餘km 天窗 雙電動黑皮座椅 撥片+/- 波 原裝漆 無碰無揰無漏油 高質素 全原裝 內外新凈",
   "transmission": "自動波",
-  "updated": "2026-12-24T10:09:00+08:00",
+  "updated": "2026-12-26T12:19:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=661397406&h_vw=y",
   "vid": "661397406",
   "year": 2012
@@ -1042,7 +1098,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
@@ -1082,14 +1138,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "",
   "model": "420iA GRAN COUPE",
   "original_price": 60000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2757000/2757169/dc66c44d/2757169_m.jpg",
-  "prev_price": 38001,
+  "prev_price": null,
   "price": 38000,
   "price_dropped": true,
   "price_history": [
@@ -1134,15 +1190,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "",
   "model": "420iA GRAN COUPE",
   "original_price": 88000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2763000/2763949/225fbf99/2763949_m.jpg",
-  "prev_price": 78000,
-  "price": 77800,
+  "prev_price": null,
+  "price": 78000,
   "price_dropped": true,
   "price_history": [
    [
@@ -1168,13 +1224,17 @@
    [
     "2026-12-25T15:24+08:00",
     77800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    78000
    ]
   ],
   "seats": "5座",
   "sid": "s2763949",
   "summary": "行貨、0>1、Gran Coupe 4門5座轎跑、Facelift新版、電子錶板、原廠GPS導航、天窗、腳踢電動尾門、泊車鏡頭",
   "transmission": "自動波",
-  "updated": "2026-12-24T15:47:00+08:00",
+  "updated": "2026-12-26T14:37:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=663354095&h_vw=y",
   "vid": "663354095",
   "year": 2018
@@ -1326,7 +1386,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "",
@@ -1374,15 +1434,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A45",
   "mileage": "",
   "model": "A45 S AMG",
   "original_price": 448000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2769000/2769406/103aa8a2/2769406_m.jpg",
-  "prev_price": null,
-  "price": 388001,
+  "prev_price": 388001,
+  "price": 388000,
   "price_dropped": true,
   "price_history": [
    [
@@ -1408,13 +1468,17 @@
    [
     "2026-12-25T15:24+08:00",
     388001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    388000
    ]
   ],
   "seats": "5座",
   "sid": "s2769406",
   "summary": "0首車、天窗、後泊鏡頭、氣氛燈、暖桶蹬、carplay、android auto、盲点提示、.歡迎約睇!",
   "transmission": "自動波",
-  "updated": "2026-12-25T10:44:00+08:00",
+  "updated": "2026-12-27T13:32:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=664656906&h_vw=y",
   "vid": "664656906",
   "year": 2020
@@ -1494,15 +1558,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C300",
   "mileage": "",
   "model": "C300",
   "original_price": 298000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2770000/2770257/9060927f/2770257_m.jpg",
-  "prev_price": null,
-  "price": 297000,
+  "prev_price": 297000,
+  "price": 296000,
   "price_dropped": true,
   "price_history": [
    [
@@ -1516,13 +1580,17 @@
    [
     "2026-12-21T14:53+08:00",
     297000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    296000
    ]
   ],
   "seats": "4座",
   "sid": "s2770257",
   "summary": "行貨、柏林之聲、泊車鏡頭、GPS、Keyless Go、Apple Carplay、開蓬版、歡迎來電查詢",
   "transmission": "自動波",
-  "updated": "2026-12-21T10:51:00+08:00",
+  "updated": "2026-12-26T10:49:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=664863728&h_vw=y",
   "vid": "664863728",
   "year": 2018
@@ -1534,7 +1602,7 @@
   "fuel": "混能",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "5000km",
@@ -1566,7 +1634,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "",
@@ -1574,7 +1642,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2773000/2773747/df48f823/2773747_m.jpg?20261022220401",
   "prev_price": null,
-  "price": 62808,
+  "price": 62880,
   "price_dropped": false,
   "price_history": [
    [
@@ -1588,13 +1656,17 @@
    [
     "2026-12-24T12:46+08:00",
     62808
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    62880
    ]
   ],
   "seats": "5座",
   "sid": "s2773747",
   "summary": "1字 小鋼炮 RS 面罩 Keyless Go 天幕大頂 原裝黑皮內籠 後泊鏡頭 特大尾箱 車爽好力 歡迎查詢",
   "transmission": "自動波",
-  "updated": "2026-12-23T08:39:00+08:00",
+  "updated": "2026-12-27T12:05:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=665703484&h_vw=y",
   "vid": "665703484",
   "year": 2017
@@ -1642,7 +1714,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -1650,7 +1722,7 @@
   "original_price": 128000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2775000/2775661/a1f66709/2775661_m.jpg",
   "prev_price": null,
-  "price": 98000,
+  "price": 98001,
   "price_dropped": true,
   "price_history": [
    [
@@ -1672,13 +1744,17 @@
    [
     "2026-12-24T12:46+08:00",
     98000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    98001
    ]
   ],
   "seats": "4座",
   "sid": "s2775661",
   "summary": "18製行貨2字2.0T、184hp、7速波箱、keyless、內外100%新淨、大mon藍芽車機連後鏡頭、可上會碌卡免息分期",
   "transmission": "自動波",
-  "updated": "2026-12-22T22:55:00+08:00",
+  "updated": "2026-12-25T22:51:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=666157928&h_vw=y",
   "vid": "666157928",
   "year": 2018
@@ -1690,7 +1766,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A45",
   "mileage": "48000km",
@@ -1730,7 +1806,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
@@ -1802,7 +1878,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "",
@@ -1834,7 +1910,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "",
@@ -1842,7 +1918,7 @@
   "original_price": 86000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2778000/2778219/2c169b98/2778219_m.jpg",
   "prev_price": null,
-  "price": 75880,
+  "price": 75888,
   "price_dropped": true,
   "price_history": [
    [
@@ -1852,13 +1928,17 @@
    [
     "2026-12-19T13:55+08:00",
     75880
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    75888
    ]
   ],
   "seats": "4座",
   "sid": "s2778219",
   "summary": "M Sport PKG stage one keyless 19\"Advan GT Hawk四出變聲喉 碳纖擾流 泊車鏡頭",
   "transmission": "自動波",
-  "updated": "2026-12-18T22:21:00+08:00",
+  "updated": "2026-12-27T12:01:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=666776373&h_vw=y",
   "vid": "666776373",
   "year": 2014
@@ -1902,15 +1982,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-22T15:18+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
   "model": "C200",
   "original_price": 68000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2781000/2781613/6dca5d87/2781613_m.jpg?20260809022228",
-  "prev_price": null,
-  "price": 56500,
+  "prev_price": 56500,
+  "price": 55000,
   "price_dropped": true,
   "price_history": [
    [
@@ -1920,13 +2000,17 @@
    [
     "2026-12-17T14:52+08:00",
     56500
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    55000
    ]
   ],
   "seats": "5座",
   "sid": "s2781613",
   "summary": "2首、咪少、內外新車質素、高質素黑籠、天窗 後泊鏡 記憶座椅 軚控 +/-撥片AMG 煞車卡鉗",
   "transmission": "自動波",
-  "updated": "2026-12-16T22:46:00+08:00",
+  "updated": "2026-12-26T23:54:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=667594740&h_vw=y",
   "vid": "667594740",
   "year": 2016
@@ -2002,27 +2086,31 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-16T04:00+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
   "model": "A35 AMG",
-  "original_price": null,
+  "original_price": 173000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2784000/2784902/df84ea03/2784902_m.jpg?20261209120401",
-  "prev_price": null,
-  "price": 173000,
-  "price_dropped": false,
+  "prev_price": 173000,
+  "price": 172888,
+  "price_dropped": true,
   "price_history": [
    [
     "2026-12-14T16:17+08:00",
     173000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    172888
    ]
   ],
   "seats": "5座",
   "sid": "s2784902",
   "summary": "1字 雙前電動跑車座椅 雙10.25吋中央觸控螢幕 電動天窗天幕 64色氣氛燈 AMG制動 19' AMG RIMS",
   "transmission": "自動波",
-  "updated": "2026-12-09T12:04:00+08:00",
+  "updated": "2026-12-26T13:20:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=668381406&h_vw=y",
   "vid": "668381406",
   "year": 2019
@@ -2034,7 +2122,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -2114,7 +2202,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -2217,8 +2305,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "11.5萬km",
@@ -2250,15 +2338,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-24T15:01+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "7萬公里",
   "model": "C63 AMG",
   "original_price": 188000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2792000/2792000/fa23cf21/2792000_m.jpg",
-  "prev_price": null,
-  "price": 178001,
+  "prev_price": 178001,
+  "price": 178000,
   "price_dropped": true,
   "price_history": [
    [
@@ -2268,13 +2356,17 @@
    [
     "2026-12-18T14:14+08:00",
     178001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    178000
    ]
   ],
   "seats": "5座",
   "sid": "s2792000",
   "summary": "正16製行貨、2字、7萬公里、牌費到02/27、HUD投射錶版、柏林之聲、原裝476匹、可信用卡分期及trade in",
   "transmission": "自動波",
-  "updated": "2026-12-18T11:26:00+08:00",
+  "updated": "2026-12-26T11:55:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=670089273&h_vw=y",
   "vid": "670089273",
   "year": 2016
@@ -2286,14 +2378,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
   "model": "C43 AMG",
   "original_price": 168000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2792000/2792145/5a0d97b1/2792145_m.jpg",
-  "prev_price": 120001,
+  "prev_price": null,
   "price": 120000,
   "price_dropped": true,
   "price_history": [
@@ -2326,15 +2418,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
   "model": "C43 AMG",
   "original_price": 178000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2792000/2792194/26202722/2792194_m.jpg",
-  "prev_price": null,
-  "price": 120001,
+  "prev_price": 120001,
+  "price": 120000,
   "price_dropped": true,
   "price_history": [
    [
@@ -2356,13 +2448,17 @@
    [
     "2026-12-24T12:46+08:00",
     120001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    120000
    ]
   ],
   "seats": "5座",
   "sid": "s2792194",
   "summary": "17落地行貨、367HP、9速波箱、牌薄價73萬、藍芽車機連後泊鏡、內外100%新淨、牌費到27年5月尾、可上會換車",
   "transmission": "自動波",
-  "updated": "2026-12-22T22:54:00+08:00",
+  "updated": "2026-12-25T22:51:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=670127940&h_vw=y",
   "vid": "670127940",
   "year": 2017
@@ -2374,7 +2470,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
@@ -2382,7 +2478,7 @@
   "original_price": 198000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2792000/2792241/0152ad45/2792241_m.jpg",
   "prev_price": null,
-  "price": 178000,
+  "price": 178001,
   "price_dropped": true,
   "price_history": [
    [
@@ -2404,13 +2500,17 @@
    [
     "2026-12-24T12:46+08:00",
     178000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    178001
    ]
   ],
   "seats": "5座",
   "sid": "s2792241",
   "summary": "16製行貨4.0V8、476hp、7速波箱、twotone內籠、柏林之聲、牌薄價130萬、牌費到27年2月即買即玩、可上會換車",
   "transmission": "自動波",
-  "updated": "2026-12-23T21:12:00+08:00",
+  "updated": "2026-12-27T12:48:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=670130551&h_vw=y",
   "vid": "670130551",
   "year": 2016
@@ -2554,15 +2654,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
   "model": "M3 COMPETITION G80",
   "original_price": 858000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2793000/2793553/273b0442/2793553_m.jpg?20260907031344",
-  "prev_price": null,
-  "price": 815000,
+  "prev_price": 815000,
+  "price": 808000,
   "price_dropped": true,
   "price_history": [
    [
@@ -2572,13 +2672,17 @@
    [
     "2026-12-19T13:55+08:00",
     815000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    808000
    ]
   ],
   "seats": "5座",
   "sid": "s2793553",
   "summary": "行貨 2首 TwinTurbo 8速+/-510匹 電子錶板 桶椅360鏡 Carplay H/K音響 GPS Capristo喉 HRE鈴 氣氛燈",
   "transmission": "自動波",
-  "updated": "2026-12-19T10:42:00+08:00",
+  "updated": "2026-12-26T10:52:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=670463406&h_vw=y",
   "vid": "670463406",
   "year": 2021
@@ -2590,7 +2694,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
@@ -2630,7 +2734,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
@@ -2666,7 +2770,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
@@ -2738,7 +2842,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "28000km",
@@ -2770,7 +2874,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-17T14:52+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
@@ -2778,19 +2882,23 @@
   "original_price": 168000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2794000/2794959/8501342a/2794959_m.jpg",
   "prev_price": null,
-  "price": 119999,
+  "price": 120000,
   "price_dropped": true,
   "price_history": [
    [
     "2026-12-14T16:17+08:00",
     119999
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    120000
    ]
   ],
   "seats": "5座",
   "sid": "s2794959",
   "summary": "2字型男之選 長牌費到5/2027 全車超新 四驅 天窗 後排冷氣 後泊鏡頭 電動記憶座椅 Keyless 可換車碌卡分期",
   "transmission": "自動波",
-  "updated": "2026-12-11T13:24:00+08:00",
+  "updated": "2026-12-26T00:00:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=670794339&h_vw=y",
   "vid": "670794339",
   "year": 2016
@@ -2802,7 +2910,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "58000公里",
@@ -2874,7 +2982,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
@@ -2910,7 +3018,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "福士",
   "matched": "VW Golf GTI/R",
   "mileage": "",
@@ -2946,7 +3054,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -2986,7 +3094,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
@@ -3122,7 +3230,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "64xxxkm",
@@ -3154,7 +3262,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C180/C260",
   "mileage": "5公里",
@@ -3262,7 +3370,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M135i/M140i",
   "mileage": "",
@@ -3294,7 +3402,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
@@ -3342,7 +3450,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
@@ -3394,7 +3502,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 325i/328i/335i",
   "mileage": "",
@@ -3426,7 +3534,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "5xxxxkm",
@@ -3606,15 +3714,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "54xxxkm",
   "model": "CLA35 AMG",
   "original_price": 268000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2804000/2804017/c37999c3/2804017_m.jpg",
-  "prev_price": null,
-  "price": 248001,
+  "prev_price": 248001,
+  "price": 248000,
   "price_dropped": true,
   "price_history": [
    [
@@ -3628,13 +3736,17 @@
    [
     "2026-12-19T13:55+08:00",
     248001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    248000
    ]
   ],
   "seats": "5座",
   "sid": "s2804017",
   "summary": "行貨0首54xxxkm、Apple CarPlay、360 鏡頭、全景天窗、AMG包圍、Burmester 音響、主動煞車輔助、先驗後買",
   "transmission": "自動波",
-  "updated": "2026-12-24T12:17:00+08:00",
+  "updated": "2026-12-26T12:22:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=672965762&h_vw=y",
   "vid": "672965762",
   "year": 2020
@@ -3742,7 +3854,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-24T15:01+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 230i/M235i/M240i",
   "mileage": "11萬公里",
@@ -3770,7 +3882,7 @@
   "sid": "s2805002",
   "summary": "3.0 N55 機器、全原裝、11萬公里、機件精神勤保養、冷氣凍、Apple CarPlay、請WhatsApp",
   "transmission": "自動波",
-  "updated": "2026-12-17T21:28:00+08:00",
+  "updated": "2026-12-27T14:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=673205406&h_vw=y",
   "vid": "673205406",
   "year": 2014
@@ -3814,15 +3926,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "79000KM",
   "model": "CLA250 COUPE AMG",
   "original_price": 148000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2805000/2805064/209e15c6/2805064_m.jpg",
-  "prev_price": null,
-  "price": 147999,
+  "prev_price": 147999,
+  "price": 147998,
   "price_dropped": true,
   "price_history": [
    [
@@ -3844,13 +3956,17 @@
    [
     "2026-12-22T15:18+08:00",
     147999
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    147998
    ]
   ],
   "seats": "5座",
   "sid": "s2805064",
   "summary": "2字 79000KM 盲點輔助系統 360鏡頭 Start&Stop啟停功能 電動真皮座椅 Apple CarPlay 雙液晶顯示屏",
   "transmission": "自動波",
-  "updated": "2026-12-24T10:09:00+08:00",
+  "updated": "2026-12-26T13:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=673219351&h_vw=y",
   "vid": "673219351",
   "year": 2020
@@ -3862,15 +3978,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
   "model": "CLA250",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2805000/2805097/eed98eac/2805097_m.jpg?20261006140117",
-  "prev_price": null,
-  "price": 79001,
+  "prev_price": 79001,
+  "price": 79000,
   "price_dropped": false,
   "price_history": [
    [
@@ -3884,13 +4000,17 @@
    [
     "2026-12-22T15:18+08:00",
     79001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    79000
    ]
   ],
   "seats": "5座",
   "sid": "s2805097",
   "summary": "行貨、車靚直版、黑色黑籠、CarPlay、AMG包圍、+/-撥片、後泊鏡、19吋黑鈴",
   "transmission": "自動波",
-  "updated": "2026-12-22T15:18:00+08:00",
+  "updated": "2026-12-26T18:33:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=673227484&h_vw=y",
   "vid": "673227484",
   "year": 2014
@@ -3966,7 +4086,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "3萬幾公里",
@@ -4038,7 +4158,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "40000km",
@@ -4046,7 +4166,7 @@
   "original_price": 128000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2807000/2807020/6e993f12/2807020_m.jpg",
   "prev_price": null,
-  "price": 100000,
+  "price": 108000,
   "price_dropped": true,
   "price_history": [
    [
@@ -4064,13 +4184,17 @@
    [
     "2026-12-24T12:46+08:00",
     100000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    108000
    ]
   ],
   "seats": "5座",
   "sid": "s2807020",
   "summary": "行貨1字40000km、內外新淨冇需維修冇大撞歡迎驗車、全原裝、harman kardon音響、天窗、keyless、沙田睇.",
   "transmission": "自動波",
-  "updated": "2026-12-22T22:10:00+08:00",
+  "updated": "2026-12-27T10:25:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=673691551&h_vw=y",
   "vid": "673691551",
   "year": 2019
@@ -4146,14 +4270,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "4xxxxkm",
   "model": "CLA35 AMG",
   "original_price": 268000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2808000/2808000/6c064375/2808000_m.jpg",
-  "prev_price": 243800,
+  "prev_price": null,
   "price": 243000,
   "price_dropped": true,
   "price_history": [
@@ -4186,7 +4310,7 @@
   "sid": "s2808000",
   "summary": "行貨、1字、四條新呔、牌費到7月、4xxxxkm",
   "transmission": "自動波",
-  "updated": "2026-12-23T12:57:00+08:00",
+  "updated": "2026-12-27T12:02:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=673929273&h_vw=y",
   "vid": "673929273",
   "year": 2020
@@ -4198,7 +4322,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "",
@@ -4206,7 +4330,7 @@
   "original_price": 238000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2808000/2808002/4f058a05/2808002_m.jpg",
   "prev_price": null,
-  "price": 208000,
+  "price": 208001,
   "price_dropped": true,
   "price_history": [
    [
@@ -4236,13 +4360,17 @@
    [
     "2026-12-24T12:46+08:00",
     208000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    208001
    ]
   ],
   "seats": "5座",
   "sid": "s2808002",
   "summary": "行貨 原廠AMG黃色 天幕頂 記憶跑車皮座 Keyless 軚控+/-波 360泊車 電尾門 保養極佳 內外靚",
   "transmission": "自動波",
-  "updated": "2026-12-24T08:34:00+08:00",
+  "updated": "2026-12-26T14:11:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=673925406&h_vw=y",
   "vid": "673925406",
   "year": 2020
@@ -4358,7 +4486,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "25000km",
@@ -4494,7 +4622,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "59xxx公里",
@@ -4543,6 +4671,38 @@
   "vid": "674257539",
   "year": 2020
  },
+ "s2809612": {
+  "contact": "Kenneth Lo 電話:64693886",
+  "engine": "1496cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "32xxxKM",
+  "model": "C200 AMG W206",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2809000/2809612/93b0f45f/2809612_m.jpg?20261211200403",
+  "prev_price": null,
+  "price": 199000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    199000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2809612",
+  "summary": "21'22'車 0字 32xxxKM 原廠保養至29年 NIGHT PACKAGE 碳纖內飾件 盲點輔助 360鏡頭 電尾門",
+  "transmission": "自動波",
+  "updated": "2026-12-25T16:18:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=674308740&h_vw=y",
+  "vid": "674308740",
+  "year": 2021
+ },
  "s2810459": {
   "contact": "KZ 電話:68781283",
   "engine": "1991cc",
@@ -4586,7 +4746,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "32000公里",
@@ -4594,7 +4754,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2810000/2810572/96353928/2810572_m.jpg",
   "prev_price": null,
-  "price": 168000,
+  "price": 168001,
   "price_dropped": false,
   "price_history": [
    [
@@ -4608,13 +4768,17 @@
    [
     "2026-12-24T15:01+08:00",
     168000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    168001
    ]
   ],
   "seats": "4座",
   "sid": "s2810572",
   "summary": "行貨、啞黑色黑籠(底色藍)、3.0直六、370匹馬力、32000公里、免匙、HK音響、後泊鏡、+/-撥片、19吋黑鈴",
   "transmission": "自動波",
-  "updated": "2026-12-24T15:02:00+08:00",
+  "updated": "2026-12-25T16:25:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=674535095&h_vw=y",
   "vid": "674535095",
   "year": 2016
@@ -4626,7 +4790,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "福士",
   "matched": "VW Golf GTI/R",
   "mileage": "",
@@ -4662,15 +4826,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "39000km",
   "model": "C200 COUPE AMG",
   "original_price": 150000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2810000/2810701/4815a385/2810701_m.jpg?20261020022158",
-  "prev_price": null,
-  "price": 128001,
+  "prev_price": 128001,
+  "price": 120000,
   "price_dropped": true,
   "price_history": [
    [
@@ -4684,13 +4848,17 @@
    [
     "2026-12-25T15:24+08:00",
     128001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    120000
    ]
   ],
   "seats": "4座",
   "sid": "s2810701",
   "summary": "FL 2字 低咪39000km 超級新淨 勤保養泊室內 私人放售 有意WhatsApp詳談",
   "transmission": "自動波",
-  "updated": "2026-12-24T19:58:00+08:00",
+  "updated": "2026-12-25T23:15:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=674569684&h_vw=y",
   "vid": "674569684",
   "year": 2018
@@ -4734,15 +4902,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 430i",
   "mileage": "5xxxxKM",
   "model": "430iA COUPE M SPORT",
   "original_price": 298000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2811000/2811006/abc06bfd/2811006_m.jpg",
-  "prev_price": null,
-  "price": 278008,
+  "prev_price": 278008,
+  "price": 278000,
   "price_dropped": true,
   "price_history": [
    [
@@ -4768,13 +4936,17 @@
    [
     "2026-12-22T15:18+08:00",
     278008
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    278000
    ]
   ],
   "seats": "4座",
   "sid": "s2811006",
   "summary": "0首行貨、5xxxxKM、245匹、8速+/-波箱、M-PACKAGE、氣氛燈、防追撞、越線警報、盲點警示、KEYLESS GO",
   "transmission": "自動波",
-  "updated": "2026-12-24T05:07:00+08:00",
+  "updated": "2026-12-26T06:43:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=674640906&h_vw=y",
   "vid": "674640906",
   "year": 2022
@@ -4786,15 +4958,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "8萬公里",
   "model": "C200 AMG FL",
   "original_price": 108000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2811000/2811059/3f2f2aa6/2811059_m.jpg",
-  "prev_price": null,
-  "price": 98000,
+  "prev_price": 98000,
+  "price": 97500,
   "price_dropped": true,
   "price_history": [
    [
@@ -4808,13 +4980,17 @@
    [
     "2026-12-24T12:46+08:00",
     98000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    97500
    ]
   ],
   "seats": "5座",
   "sid": "s2811059",
   "summary": "行貨0首只行咗8萬公里、天窗keyless、車身機件靚已經驗車牌費有4個月、元朗睇車",
   "transmission": "自動波",
-  "updated": "2026-12-23T12:27:00+08:00",
+  "updated": "2026-12-27T05:38:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=674658339&h_vw=y",
   "vid": "674658339",
   "year": 2019
@@ -4826,7 +5002,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 430i",
   "mileage": "13000km",
@@ -4914,7 +5090,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
@@ -4962,7 +5138,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "45xxxkm",
@@ -5022,7 +5198,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -5058,7 +5234,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "6XXXXkm",
@@ -5094,7 +5270,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
@@ -5198,7 +5374,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -5206,7 +5382,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2813000/2813200/d57e7b8a/2813200_m.jpg",
   "prev_price": null,
-  "price": 49000,
+  "price": 49400,
   "price_dropped": false,
   "price_history": [
    [
@@ -5232,13 +5408,17 @@
    [
     "2026-12-24T15:01+08:00",
     49000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    49400
    ]
   ],
   "seats": "5座",
   "sid": "s2813200",
   "summary": "少咪、全原裝、行貨、天幕頂、碳纖維鏡殼、黑籠、AMG鈴、米仔PS5呔、車架正形冇撞",
   "transmission": "自動波",
-  "updated": "2026-12-24T13:25:00+08:00",
+  "updated": "2026-12-27T14:18:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675177273&h_vw=y",
   "vid": "675177273",
   "year": 2015
@@ -5250,15 +5430,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
   "model": "RS3 SPORTBACK QUATTRO",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2813000/2813271/8d10618e/2813271_m.jpg",
-  "prev_price": null,
-  "price": 518001,
+  "prev_price": 518001,
+  "price": 518000,
   "price_dropped": false,
   "price_history": [
    [
@@ -5292,13 +5472,17 @@
    [
     "2026-12-22T15:18+08:00",
     518001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    518000
    ]
   ],
   "seats": "5座",
   "sid": "s2813271",
   "summary": "行貨 0首車 直五Turbo引擎 400匹 Quattro四驅 360鏡頭、天窗HUD、B&O音響、Carplay、電尾冚",
   "transmission": "自動波",
-  "updated": "2026-12-22T12:30:00+08:00",
+  "updated": "2026-12-26T12:04:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675180273&h_vw=y",
   "vid": "675180273",
   "year": 2022
@@ -5346,15 +5530,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
   "model": "C200 AMG FL",
   "original_price": 118000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2813000/2813993/139ac7dc/2813993_m.jpg",
-  "prev_price": null,
-  "price": 108001,
+  "prev_price": 108001,
+  "price": 108000,
   "price_dropped": true,
   "price_history": [
    [
@@ -5380,13 +5564,17 @@
    [
     "2026-12-22T15:18+08:00",
     108001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    108000
    ]
   ],
   "seats": "5座",
   "sid": "s2813993",
   "summary": "行貨 0首 1500cc Turbo引擎 AMG版 天窗 氣氛燈 泊車鏡頭 原廠AMG包圍 AMG大卡鉗 18吋AMG軨 高質素",
   "transmission": "自動波",
-  "updated": "2026-12-22T12:25:00+08:00",
+  "updated": "2026-12-26T12:08:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675359373&h_vw=y",
   "vid": "675359373",
   "year": 2019
@@ -5459,6 +5647,38 @@
   "vid": "675371762",
   "year": 2018
  },
+ "s2814057": {
+  "contact": "Carro HK 電話:30016749",
+  "engine": "1998cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "寶馬",
+  "matched": "BMW 230i/M235i/M240i",
+  "mileage": "62900km",
+  "model": "M235IA XDRIVE GRAN CO",
+  "original_price": 158000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2814000/2814057/ea08c464/2814057_m.jpg",
+  "prev_price": null,
+  "price": 138001,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    138001
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2814057",
+  "summary": "2字行貨、62900km、半皮椅、天幕頂、多功能呔環、電子錶板、電摺鏡、有意請WHATSAPP以下電話",
+  "transmission": "自動波",
+  "updated": "2026-12-26T12:37:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=675375728&h_vw=y",
+  "vid": "675375728",
+  "year": 2020
+ },
  "s2814393": {
   "contact": "JASON 電話:70732884",
   "engine": "1991cc",
@@ -5466,15 +5686,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "3萬公里",
   "model": "CLA250 COUPE AMG",
   "original_price": 218000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2814000/2814393/89560fda/2814393_m.jpg?20261028224951",
-  "prev_price": null,
-  "price": 198008,
+  "prev_price": 198008,
+  "price": 198000,
   "price_dropped": true,
   "price_history": [
    [
@@ -5488,13 +5708,17 @@
    [
     "2026-12-24T12:46+08:00",
     198008
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    198000
    ]
   ],
   "seats": "5座",
   "sid": "s2814393",
   "summary": "正21制0首 約3萬公里 AMG套件 免匙 全景式天窗 氣氛燈 CarPlay 泊車鏡頭 MBUX多媒體系統 盲點偵測 直板任檢",
   "transmission": "自動波",
-  "updated": "2026-12-23T13:30:00+08:00",
+  "updated": "2026-12-26T12:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675455373&h_vw=y",
   "vid": "675455373",
   "year": 2021
@@ -5506,15 +5730,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "3萬公里",
   "model": "CLA250 COUPE AMG",
   "original_price": 218000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2814000/2814399/2611b3b5/2814399_m.jpg?20261028230132",
-  "prev_price": null,
-  "price": 198008,
+  "prev_price": 198008,
+  "price": 198000,
   "price_dropped": true,
   "price_history": [
    [
@@ -5532,13 +5756,17 @@
    [
     "2026-12-25T15:24+08:00",
     198008
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    198000
    ]
   ],
   "seats": "5座",
   "sid": "s2814399",
   "summary": "正21制0首 約3萬公里 AMG套件 免匙 全景式天窗 氣氛燈 CarPlay 泊車鏡頭 MBUX多媒體系統 盲點偵測 直板任檢",
   "transmission": "自動波",
-  "updated": "2026-12-24T23:36:00+08:00",
+  "updated": "2026-12-27T08:51:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675462095&h_vw=y",
   "vid": "675462095",
   "year": 2021
@@ -5550,7 +5778,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "3萬公里",
@@ -5558,7 +5786,7 @@
   "original_price": 218000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2814000/2814405/569ade3f/2814405_m.jpg?20261028232512",
   "prev_price": null,
-  "price": 198000,
+  "price": 198008,
   "price_dropped": true,
   "price_history": [
    [
@@ -5576,13 +5804,17 @@
    [
     "2026-12-24T12:46+08:00",
     198000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    198008
    ]
   ],
   "seats": "5座",
   "sid": "s2814405",
   "summary": "正21制0首 約3萬公里 AMG套件 免匙 全景式天窗 氣氛燈 CarPlay 泊車鏡頭 MBUX多媒體系統 盲點偵測 直板任檢",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:40:00+08:00",
+  "updated": "2026-12-27T11:11:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675466295&h_vw=y",
   "vid": "675466295",
   "year": 2021
@@ -5626,15 +5858,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "7萬幾公里",
   "model": "C200 AMG EDITION",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2814000/2814436/beed92b1/2814436_m.jpg?20261029023851",
-  "prev_price": null,
-  "price": 78009,
+  "prev_price": 78009,
+  "price": 78000,
   "price_dropped": false,
   "price_history": [
    [
@@ -5660,13 +5892,17 @@
    [
     "2026-12-24T12:46+08:00",
     78009
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    78000
    ]
   ],
   "seats": "5座",
   "sid": "s2814436",
   "summary": "行貨1首、只行7萬幾公里、AMG包圉、Keyless go、天窗、真皮內籠、記憶電椅、後波鏡頭、內外新淨",
   "transmission": "自動波",
-  "updated": "2026-12-24T02:48:00+08:00",
+  "updated": "2026-12-26T03:17:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675457539&h_vw=y",
   "vid": "675457539",
   "year": 2018
@@ -5678,7 +5914,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "5xxxxkm",
@@ -5702,7 +5938,7 @@
   "sid": "s2814694",
   "summary": "行貨1字12月車5xxxxkm天窗7速224匹氣氛燈泊車鏡頭18寸Advan GT鈴後排出風口已做coating長泊室內內外極新",
   "transmission": "自動波",
-  "updated": "2026-12-25T12:18:00+08:00",
+  "updated": "2026-12-26T13:16:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675527940&h_vw=y",
   "vid": "675527940",
   "year": 2019
@@ -5714,15 +5950,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
   "model": "CLA250 AMG FACELIFT",
   "original_price": 66000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2814000/2814771/6b061408/2814771_m.jpg",
-  "prev_price": null,
-  "price": 55001,
+  "prev_price": 55001,
+  "price": 55000,
   "price_dropped": true,
   "price_history": [
    [
@@ -5736,13 +5972,17 @@
    [
     "2026-12-24T12:46+08:00",
     55001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    55000
    ]
   ],
   "seats": "5座",
   "sid": "s2814771",
   "summary": "2015制、白色、FACELIFT、AMG版、3手、全原裝、HARMAN KARDON、天窗、藍芽、泊車鏡頭、企理新淨、即買即玩",
   "transmission": "自動波",
-  "updated": "2026-12-24T12:24:00+08:00",
+  "updated": "2026-12-26T10:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675540273&h_vw=y",
   "vid": "675540273",
   "year": 2015
@@ -5754,15 +5994,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
   "model": "C43 AMG",
   "original_price": 138000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2814000/2814789/ea0a62df/2814789_m.jpg",
-  "prev_price": 98000,
-  "price": 96000,
+  "prev_price": null,
+  "price": 96800,
   "price_dropped": true,
   "price_history": [
    [
@@ -5796,13 +6036,17 @@
    [
     "2026-12-25T15:24+08:00",
     96000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    96800
    ]
   ],
   "seats": "5座",
   "sid": "s2814789",
   "summary": "2016製造 2016登記 1首行貨 367匹 9速波箱 玻璃天窗 跑車記憶電座 Night Package 泊車鏡頭感應 19鈴",
   "transmission": "自動波",
-  "updated": "2026-12-25T13:05:00+08:00",
+  "updated": "2026-12-26T12:38:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675550928&h_vw=y",
   "vid": "675550928",
   "year": 2016
@@ -5814,7 +6058,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
@@ -5878,14 +6122,14 @@
   "fuel": "混能",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "6萬公里",
   "model": "C200 AMG FL",
   "original_price": 109000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2815000/2815278/c4679b23/2815278_m.jpg",
-  "prev_price": 96800,
+  "prev_price": null,
   "price": 95000,
   "price_dropped": true,
   "price_history": [
@@ -5950,15 +6194,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "7萬km",
   "model": "C200 AMG EDITION",
   "original_price": 83803,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2815000/2815458/8cee4558/2815458_m.jpg?20261031172414",
-  "prev_price": null,
-  "price": 78003,
+  "prev_price": 78003,
+  "price": 78002,
   "price_dropped": true,
   "price_history": [
    [
@@ -5988,13 +6232,17 @@
    [
     "2026-12-24T12:46+08:00",
     78003
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    78002
    ]
   ],
   "seats": "5座",
   "sid": "s2815458",
   "summary": "行貨0首現7萬km 天窗 Mercedes star面罩 AMG包圍合金軨 Keyless 全黑真皮內裝 雙記憶跑車櫈 BT後波鏡",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:49:00+08:00",
+  "updated": "2026-12-27T11:26:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675717728&h_vw=y",
   "vid": "675717728",
   "year": 2017
@@ -6006,7 +6254,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "30000公里",
@@ -6078,15 +6326,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-22T15:18+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "5xxxxKM",
   "model": "C43 COUPE AMG",
   "original_price": 228000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2816000/2816192/62a1b05f/2816192_m.jpg",
-  "prev_price": null,
-  "price": 188001,
+  "prev_price": 188001,
+  "price": 188000,
   "price_dropped": true,
   "price_history": [
    [
@@ -6096,13 +6344,17 @@
    [
     "2026-12-16T20:04+08:00",
     188001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    188000
    ]
   ],
   "seats": "4座",
   "sid": "s2816192",
   "summary": "尾期款 5xxxxKM 原裝油 NIGHT PACKAGE 避震軟硬 開關響喉 原廠芳香系統 CarPlay 後泊鏡 腳踢電尾 20吋BC軨",
   "transmission": "自動波",
-  "updated": "2026-12-16T16:44:00+08:00",
+  "updated": "2026-12-25T16:17:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675881373&h_vw=y",
   "vid": "675881373",
   "year": 2018
@@ -6114,7 +6366,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "8萬幾公里",
@@ -6146,7 +6398,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
@@ -6186,7 +6438,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -6214,7 +6466,7 @@
   "sid": "s2816397",
   "summary": "2015制、白色、FACELIFT、AMG版、3手、全原裝、HARMAN KARDON、天窗、藍芽、泊車鏡頭、企理新淨、即買即玩",
   "transmission": "自動波",
-  "updated": "2026-12-20T07:42:00+08:00",
+  "updated": "2026-12-27T11:35:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=675939484&h_vw=y",
   "vid": "675939484",
   "year": 2015
@@ -6334,15 +6586,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "8萬咪",
   "model": "C200 AMG FL",
   "original_price": 85000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2817000/2817557/a90aa876/2817557_m.jpg?20261218120401",
-  "prev_price": 83008,
-  "price": 83000,
+  "prev_price": 83000,
+  "price": 82001,
   "price_dropped": true,
   "price_history": [
    [
@@ -6384,13 +6636,17 @@
    [
     "2026-12-25T15:24+08:00",
     83000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    82001
    ]
   ],
   "seats": "5座",
   "sid": "s2817557",
   "summary": "行貨2字海豚灰大天幕8萬咪牌至27年3月尾360泊車鏡頭 新款1.5 Turbo慳油電動尾箱Carplay 電子標板 keyless",
   "transmission": "自動波",
-  "updated": "2026-12-25T09:30:00+08:00",
+  "updated": "2026-12-27T10:39:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=676215728&h_vw=y",
   "vid": "676215728",
   "year": 2018
@@ -6402,7 +6658,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "63xxxkm",
@@ -6410,7 +6666,7 @@
   "original_price": 58000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2817000/2817844/2feb7db7/2817844_m.jpg",
   "prev_price": null,
-  "price": 38000,
+  "price": 38800,
   "price_dropped": true,
   "price_history": [
    [
@@ -6428,13 +6684,17 @@
    [
     "2026-12-24T12:46+08:00",
     38000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    38800
    ]
   ],
   "seats": "5座",
   "sid": "s2817844",
   "summary": "罕有0首車 咪少63xxxkm 天窗 電尾門 電動記憶皮座 keyless go 泊車鏡頭 藍芽 內外新淨企理",
   "transmission": "自動波",
-  "updated": "2026-12-23T13:32:00+08:00",
+  "updated": "2026-12-26T12:21:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=676283940&h_vw=y",
   "vid": "676283940",
   "year": 2015
@@ -6446,7 +6706,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "30000km",
@@ -6482,14 +6742,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
   "model": "RS3 SPORTBACK QUATTRO",
   "original_price": 518000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2818000/2818314/36353c4f/2818314_m.jpg",
-  "prev_price": 498001,
+  "prev_price": null,
   "price": 498000,
   "price_dropped": true,
   "price_history": [
@@ -6530,7 +6790,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "",
@@ -6606,14 +6866,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "37000KM",
   "model": "A220 W177 A250",
   "original_price": 105000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2818000/2818470/577ef461/2818470_m.jpg",
-  "prev_price": 95001,
+  "prev_price": null,
   "price": 95000,
   "price_dropped": true,
   "price_history": [
@@ -6654,7 +6914,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "38xxx公里",
@@ -6686,7 +6946,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "2萬公里",
@@ -6790,15 +7050,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
   "model": "C200 AMG ESTATE",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2818000/2818725/af59a8e9/2818725_m.jpg",
-  "prev_price": null,
-  "price": 138003,
+  "prev_price": 138003,
+  "price": 138000,
   "price_dropped": false,
   "price_history": [
    [
@@ -6808,13 +7068,17 @@
    [
     "2026-12-20T13:54+08:00",
     138003
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    138000
    ]
   ],
   "seats": "5座",
   "sid": "s2818725",
   "summary": "一九落地 行貨 罕有旅行版 新款EQ boost引擎 已改新款液晶標版 特大後排儲物空間 電動記憶座椅 可免息分期",
   "transmission": "自動波",
-  "updated": "2026-12-20T09:04:00+08:00",
+  "updated": "2026-12-27T00:13:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=676497873&h_vw=y",
   "vid": "676497873",
   "year": 2019
@@ -6862,7 +7126,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -6898,15 +7162,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
   "model": "C63 AMG COUPE FACELIFT",
   "original_price": 98000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2819000/2819063/1b762655/2819063_m.jpg?20261109111010",
-  "prev_price": 81000,
-  "price": 80000,
+  "prev_price": 80000,
+  "price": 78000,
   "price_dropped": true,
   "price_history": [
    [
@@ -6928,13 +7192,17 @@
    [
     "2026-12-25T15:24+08:00",
     80000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    78000
    ]
   ],
   "seats": "4座",
   "sid": "s2819063",
   "summary": "C63 AMG V8引擎 馬力澎湃 正廠Rays 頭尾AMG鮑魚 碳纖包圍 天窗 泊車鏡頭 內外新淨 泊有蓋 有意Whatsapp",
   "transmission": "自動波",
-  "updated": "2026-12-25T10:34:00+08:00",
+  "updated": "2026-12-27T11:54:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=676582740&h_vw=y",
   "vid": "676582740",
   "year": 2012
@@ -6978,14 +7246,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
   "model": "RS3 SPORTBACK QUATTRO",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2819000/2819340/33987bb0/2819340_m.jpg?20261207090401",
-  "prev_price": 498000,
+  "prev_price": null,
   "price": 497999,
   "price_dropped": false,
   "price_history": [
@@ -7014,7 +7282,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -7079,6 +7347,38 @@
   "vid": "676657539",
   "year": 2020
  },
+ "s2819449": {
+  "contact": "HYERI 電話:62933812",
+  "engine": "2996cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C43",
+  "mileage": "75xxxKM",
+  "model": "C43 AMG",
+  "original_price": 160000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2819000/2819449/1f3fbf58/2819449_m.jpg?20261110150401",
+  "prev_price": null,
+  "price": 138000,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    138000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2819449",
+  "summary": "首次登記2017年 75xxxKM 天窗 後泊鏡 電動記憶座椅 暖櫈 電尾 CARPLAY Burmester音響 牌費到27年2月",
+  "transmission": "自動波",
+  "updated": "2026-12-27T12:25:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=676674095&h_vw=y",
+  "vid": "676674095",
+  "year": 2016
+ },
  "s2819463": {
   "contact": "Carro HK 電話:30016749",
   "engine": "1497cc",
@@ -7086,7 +7386,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "70600km",
@@ -7126,7 +7426,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-16T04:00+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "74400km",
@@ -7134,19 +7434,23 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2819000/2819470/f62518bc/2819470_m.jpg",
   "prev_price": null,
-  "price": 98000,
+  "price": 98001,
   "price_dropped": false,
   "price_history": [
    [
     "2026-12-14T16:17+08:00",
     98000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    98001
    ]
   ],
   "seats": "5座",
   "sid": "s2819470",
   "summary": "0字行貨、74400km、Keyless、皮座、泊車鏡頭、電摺鏡、有意請WHATSAPP以下電話",
   "transmission": "自動波",
-  "updated": "2026-12-09T11:05:00+08:00",
+  "updated": "2026-12-26T12:42:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=676679551&h_vw=y",
   "vid": "676679551",
   "year": 2020
@@ -7158,15 +7462,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
   "model": "A250 AMG",
   "original_price": 108000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2819000/2819485/5a002b3f/2819485_m.jpg",
-  "prev_price": null,
-  "price": 107777,
+  "prev_price": 107777,
+  "price": 98000,
   "price_dropped": true,
   "price_history": [
    [
@@ -7188,13 +7492,17 @@
    [
     "2026-12-21T14:53+08:00",
     107777
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    98000
    ]
   ],
   "seats": "5座",
   "sid": "s2819485",
   "summary": "2019 12月登記落地 極新 罕有底咪 全車企理 即買即用 AMG版 桶櫈 包圍 氣氛燈 電子錶版",
   "transmission": "自動波",
-  "updated": "2026-12-23T11:25:00+08:00",
+  "updated": "2026-12-27T12:48:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=676677128&h_vw=y",
   "vid": "676677128",
   "year": 2018
@@ -7270,7 +7578,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 325i/328i/335i",
   "mileage": "118000km",
@@ -7334,14 +7642,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "",
   "model": "420iA GRAN COUPE",
   "original_price": 28000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2820000/2820232/7f6ac31f/2820232_m.jpg",
-  "prev_price": 26000,
+  "prev_price": null,
   "price": 25100,
   "price_dropped": true,
   "price_history": [
@@ -7378,7 +7686,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "6萬公里",
@@ -7386,7 +7694,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2820000/2820367/109c956c/2820367_m.jpg",
   "prev_price": null,
-  "price": 188000,
+  "price": 188001,
   "price_dropped": false,
   "price_history": [
    [
@@ -7396,13 +7704,17 @@
    [
     "2026-12-20T13:54+08:00",
     188000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    188001
    ]
   ],
   "seats": "5座",
   "sid": "s2820367",
   "summary": "行貨 2020制 罕有尾期旅行版 0首 6萬公里 Night Edition 詳情如下",
   "transmission": "自動波",
-  "updated": "2026-12-20T12:46:00+08:00",
+  "updated": "2026-12-26T12:36:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=676889762&h_vw=y",
   "vid": "676889762",
   "year": 2020
@@ -7450,7 +7762,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "85000km",
@@ -7475,6 +7787,38 @@
   "vid": "676965873",
   "year": 2013
  },
+ "s2820765": {
+  "contact": "Mr. Li 電話:92279389",
+  "engine": "2998cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "寶馬",
+  "matched": "BMW 340i",
+  "mileage": "",
+  "model": "M340i XDRIVE",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2820000/2820765/8bcc53f9/2820765_m.jpg?20261113142546",
+  "prev_price": null,
+  "price": 300000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    300000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2820765",
+  "summary": "全黑内外籠、有天窗、前後包圍、行貨、Harman Kardon音響、360鏡頭、私人放售、PPF、原廠記錄",
+  "transmission": "自動波",
+  "updated": "2026-12-26T17:39:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=676990539&h_vw=y",
+  "vid": "676990539",
+  "year": 2020
+ },
  "s2820850": {
   "contact": "Peter 電話:95906005",
   "engine": "1798cc",
@@ -7482,7 +7826,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -7490,7 +7834,7 @@
   "original_price": 28000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2820000/2820850/edf5dd5c/2820850_m.jpg",
   "prev_price": null,
-  "price": 26800,
+  "price": 26808,
   "price_dropped": true,
   "price_history": [
    [
@@ -7520,13 +7864,17 @@
    [
     "2026-12-24T12:46+08:00",
     26800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    26808
    ]
   ],
   "seats": "5座",
   "sid": "s2820850",
   "summary": "絕對企理 行貨3字 AMG包圍合金鈴 天窗 黑皮籠 後泊鏡 EasyEntry +/-撥片軚控 牌費至12月可2季 見車合",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:49:00+08:00",
+  "updated": "2026-12-26T15:49:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677013273&h_vw=y",
   "vid": "677013273",
   "year": 2013
@@ -7570,15 +7918,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "34000KM",
   "model": "M2 COMPETITION",
   "original_price": 488000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2821000/2821158/954e187d/2821158_m.jpg",
-  "prev_price": 418000,
-  "price": 398000,
+  "prev_price": null,
+  "price": 398800,
   "price_dropped": true,
   "price_history": [
    [
@@ -7616,13 +7964,17 @@
    [
     "2026-12-25T15:24+08:00",
     398000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    398800
    ]
   ],
   "seats": "4座",
   "sid": "s2821158",
   "summary": "2018製造 2019登記 行貨 34000KM Harman Kardon 大Mon M Performance軚 Eventuri風箱 AK喉 20'BBS",
   "transmission": "棍波",
-  "updated": "2026-12-25T13:08:00+08:00",
+  "updated": "2026-12-26T12:40:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677085728&h_vw=y",
   "vid": "677085728",
   "year": 2018
@@ -7634,14 +7986,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
   "model": "A250 AMG",
   "original_price": 118000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2821000/2821203/bea26b45/2821203_m.jpg?20261114090401",
-  "prev_price": 108000,
+  "prev_price": null,
   "price": 99800,
   "price_dropped": true,
   "price_history": [
@@ -7658,7 +8010,7 @@
   "sid": "s2821203",
   "summary": "行貨 0首 日行燈 Keyless 雙Mon電子錶板 泊車鏡頭 64色氣氛燈 Turbo引擎 214匹 7速波箱 AMG包圍 18吋AMG鈴",
   "transmission": "自動波",
-  "updated": "2026-12-25T02:00:00+08:00",
+  "updated": "2026-12-25T17:16:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677099406&h_vw=y",
   "vid": "677099406",
   "year": 2019
@@ -7706,7 +8058,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M135i/M140i",
   "mileage": "",
@@ -7714,7 +8066,7 @@
   "original_price": 58000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2821000/2821699/b1bd52c6/2821699_m.jpg",
   "prev_price": null,
-  "price": 45000,
+  "price": 46000,
   "price_dropped": true,
   "price_history": [
    [
@@ -7732,13 +8084,17 @@
    [
     "2026-12-22T15:18+08:00",
     45000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    46000
    ]
   ],
   "seats": "5座",
   "sid": "s2821699",
   "summary": "0首行貨、N55高性能引擎、天窗皮座、新車貭素、見車必合",
   "transmission": "自動波",
-  "updated": "2026-12-22T12:48:00+08:00",
+  "updated": "2026-12-27T13:54:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677214095&h_vw=y",
   "vid": "677214095",
   "year": 2014
@@ -7798,7 +8154,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -7878,7 +8234,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "6萬km",
@@ -7958,7 +8314,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -7994,15 +8350,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "4萬公里",
   "model": "M2 COMPETITION",
   "original_price": 420000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2821000/2821961/b041f12b/2821961_m.jpg",
-  "prev_price": null,
-  "price": 375001,
+  "prev_price": 375001,
+  "price": 370000,
   "price_dropped": true,
   "price_history": [
    [
@@ -8028,16 +8384,52 @@
    [
     "2026-12-25T15:24+08:00",
     375001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    370000
    ]
   ],
   "seats": "4座",
   "sid": "s2821961",
   "summary": "1字 4萬公里 2019登記 車極靚 內外如新 過10萬正廠改裝(有單)剛完成大保養(有單)",
   "transmission": "棍波",
-  "updated": "2026-12-25T10:07:00+08:00",
+  "updated": "2026-12-27T11:46:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677269928&h_vw=y",
   "vid": "677269928",
   "year": 2019
+ },
+ "s2822059": {
+  "contact": "Freddy 電話:64796565",
+  "engine": "3498cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C350e/C63",
+  "mileage": "80000公里",
+  "model": "C350 COUPE AMG",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2822000/2822059/33857e3a/2822059_m.jpg",
+  "prev_price": null,
+  "price": 48000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    48000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2822059",
+  "summary": "行貨 一二落地 罕有放盤 80000公里 性價比公子雙門跑車 電動記憶座椅 牌費到下年二月 可免息分期",
+  "transmission": "自動波",
+  "updated": "2026-12-26T12:49:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=677298339&h_vw=y",
+  "vid": "677298339",
+  "year": 2012
  },
  "s2822288": {
   "contact": "leung 電話:67726012",
@@ -8046,14 +8438,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "10萬公里",
   "model": "C200",
   "original_price": 56000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2822000/2822288/b97457b3/2822288_m.jpg",
-  "prev_price": 55000,
+  "prev_price": null,
   "price": 54500,
   "price_dropped": true,
   "price_history": [
@@ -8082,7 +8474,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "4萬km",
@@ -8158,7 +8550,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "福士",
   "matched": "VW Golf GTI/R",
   "mileage": "",
@@ -8194,7 +8586,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -8202,7 +8594,7 @@
   "original_price": 218000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2822000/2822578/68973a2a/2822578_m.jpg",
   "prev_price": null,
-  "price": 188000,
+  "price": 188008,
   "price_dropped": true,
   "price_history": [
    [
@@ -8232,13 +8624,17 @@
    [
     "2026-12-25T15:24+08:00",
     188000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    188008
    ]
   ],
   "seats": "5座",
   "sid": "s2822578",
   "summary": "行貨 0首 AMG旅行版 雙天窗 電尾門 氣氛燈 後鏡 原廠AMG Option 9速 見車必合 有意直接致電",
   "transmission": "自動波",
-  "updated": "2026-12-25T14:52:00+08:00",
+  "updated": "2026-12-26T14:52:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677423017&h_vw=y",
   "vid": "677423017",
   "year": 2020
@@ -8250,7 +8646,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "37000KM",
@@ -8290,15 +8686,15 @@
   "fuel": "電動",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "5100KM",
   "model": "CLA250 PLUS AMG",
   "original_price": 578000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2822000/2822731/79e0f59d/2822731_m.jpg",
-  "prev_price": 538800,
-  "price": 538000,
+  "prev_price": 538000,
+  "price": 528000,
   "price_dropped": true,
   "price_history": [
    [
@@ -8328,13 +8724,17 @@
    [
     "2026-12-25T15:24+08:00",
     538000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    528000
    ]
   ],
   "seats": "5座",
   "sid": "s2822731",
   "summary": "2025製造 2026登記 1首行貨 5100KM 延長三年保養 玻璃天幕 Night Package 發光鬼面罩 360泊車鏡頭 電尾門",
   "transmission": "自動波",
-  "updated": "2026-12-25T13:08:00+08:00",
+  "updated": "2026-12-26T12:41:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677448517&h_vw=y",
   "vid": "677448517",
   "year": 2025
@@ -8378,7 +8778,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 325i/328i/335i",
   "mileage": "29xxx公里",
@@ -8414,7 +8814,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "",
@@ -8554,7 +8954,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
@@ -8658,7 +9058,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 340i",
   "mileage": "52000KM",
@@ -8666,7 +9066,7 @@
   "original_price": 398000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2823000/2823913/fd9324d8/2823913_m.jpg",
   "prev_price": null,
-  "price": 377999,
+  "price": 378000,
   "price_dropped": true,
   "price_history": [
    [
@@ -8676,13 +9076,17 @@
    [
     "2026-12-24T12:46+08:00",
     377999
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    378000
    ]
   ],
   "seats": "5座",
   "sid": "s2823913",
   "summary": "0首行貨、只行52000KM、罕有旅行版、四驅xDrive B58機器、H/K音響、360鏡頭、電子避震、內外如新、品味首選",
   "transmission": "自動波",
-  "updated": "2026-12-23T17:23:00+08:00",
+  "updated": "2026-12-26T16:16:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677746740&h_vw=y",
   "vid": "677746740",
   "year": 2020
@@ -8694,7 +9098,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "89000KM",
@@ -8702,7 +9106,7 @@
   "original_price": 58000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2824000/2824081/d4e5be46/2824081_m.jpg",
   "prev_price": null,
-  "price": 48000,
+  "price": 48001,
   "price_dropped": true,
   "price_history": [
    [
@@ -8724,13 +9128,17 @@
    [
     "2026-12-24T12:46+08:00",
     48000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    48001
    ]
   ],
   "seats": "4座",
   "sid": "s2824081",
   "summary": "12落地行貨V6NA引擎、89000KM、306HP、7速波箱、四出喉、Niche鈴、牌費27年2月尾、型格單門跑車可換車分期",
   "transmission": "自動波",
-  "updated": "2026-12-23T21:15:00+08:00",
+  "updated": "2026-12-27T13:01:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=677772517&h_vw=y",
   "vid": "677772517",
   "year": 2012
@@ -8742,14 +9150,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 340i",
   "mileage": "52000km",
   "model": "M340i XDRIVE TOURING",
   "original_price": 388000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2824000/2824291/3b206c6b/2824291_m.jpg",
-  "prev_price": 378000,
+  "prev_price": null,
   "price": 377999,
   "price_dropped": true,
   "price_history": [
@@ -8782,7 +9190,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -8926,7 +9334,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -9050,7 +9458,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "8萬餘公里",
@@ -9114,15 +9522,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
   "model": "C200 AMG ESTATE",
   "original_price": 148000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2825000/2825560/70c0ed38/2825560_m.jpg?20261125200401",
-  "prev_price": null,
-  "price": 138001,
+  "prev_price": 138001,
+  "price": 138000,
   "price_dropped": true,
   "price_history": [
    [
@@ -9140,13 +9548,17 @@
    [
     "2026-12-24T12:46+08:00",
     138001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    138000
    ]
   ],
   "seats": "5座",
   "sid": "s2825560",
   "summary": "19落地行貨、罕有旅行版、新款EQBoost、特大尾箱、內外100%新淨、牌費到27年1月、型格家庭代步首選",
   "transmission": "自動波",
-  "updated": "2026-12-22T22:44:00+08:00",
+  "updated": "2026-12-25T22:45:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678141517&h_vw=y",
   "vid": "678141517",
   "year": 2019
@@ -9190,15 +9602,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
   "model": "CLA250 AMG",
   "original_price": 50000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2825000/2825867/148ef6ea/2825867_m.jpg",
-  "prev_price": null,
-  "price": 43000,
+  "prev_price": 43000,
+  "price": 40000,
   "price_dropped": true,
   "price_history": [
    [
@@ -9212,13 +9624,17 @@
    [
     "2026-12-16T20:04+08:00",
     43000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    40000
    ]
   ],
   "seats": "5座",
   "sid": "s2825867",
   "summary": "1首 AMG SPORTS PACKAGE 已換損耗品 全原裝 藍牙音響 泊車鏡頭 內外新淨 有意Wts",
   "transmission": "自動波",
-  "updated": "2026-12-25T10:00:00+08:00",
+  "updated": "2026-12-27T11:36:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678209762&h_vw=y",
   "vid": "678209762",
   "year": 2014
@@ -9230,15 +9646,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M135i/M140i",
   "mileage": "",
   "model": "M135IA M PERFORMANCE",
   "original_price": 68000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2826000/2826291/abd54b8a/2826291_m.jpg",
-  "prev_price": null,
-  "price": 48800,
+  "prev_price": 48800,
+  "price": 48000,
   "price_dropped": true,
   "price_history": [
    [
@@ -9252,13 +9668,17 @@
    [
     "2026-12-25T15:24+08:00",
     48800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    48000
    ]
   ],
   "seats": "5座",
   "sid": "s2826291",
   "summary": "罕有直版 全車原裝油 1首車 19吋RAYS軨 KW避震 天窗 Keyless 泊車鏡頭 藍牙",
   "transmission": "自動波",
-  "updated": "2026-12-24T15:05:00+08:00",
+  "updated": "2026-12-26T13:57:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678302551&h_vw=y",
   "vid": "678302551",
   "year": 2014
@@ -9302,7 +9722,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -9310,7 +9730,7 @@
   "original_price": 28800,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2826000/2826634/6df37ec4/2826634_m.jpg",
   "prev_price": null,
-  "price": 20000,
+  "price": 21800,
   "price_dropped": true,
   "price_history": [
    [
@@ -9344,13 +9764,17 @@
    [
     "2026-12-24T12:46+08:00",
     20000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    21800
    ]
   ],
   "seats": "5座",
   "sid": "s2826634",
   "summary": "W203 C200 堅咪29xxx、剛0轉1、功能正常、無需維修、已驗車",
   "transmission": "自動波",
-  "updated": "2026-12-24T09:29:00+08:00",
+  "updated": "2026-12-26T14:58:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678393906&h_vw=y",
   "vid": "678393906",
   "year": 2007
@@ -9362,14 +9786,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
   "model": "C200",
   "original_price": 68000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2826000/2826645/816ba4a4/2826645_m.jpg",
-  "prev_price": 49801,
+  "prev_price": null,
   "price": 49800,
   "price_dropped": true,
   "price_history": [
@@ -9406,14 +9830,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "8萬多km",
   "model": "C200 AMG FL",
   "original_price": 38000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2826000/2826807/d243f476/2826807_m.jpg",
-  "prev_price": 29800,
+  "prev_price": null,
   "price": 28800,
   "price_dropped": true,
   "price_history": [
@@ -9458,7 +9882,7 @@
   "sid": "s2826807",
   "summary": "仁孚行貨、1字、只8萬多km、AMG版、Facelift尾期款、Harman Kardon音響、天窗、保養極佳、牌費至4/2027",
   "transmission": "自動波",
-  "updated": "2026-12-25T14:44:00+08:00",
+  "updated": "2026-12-27T14:25:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678435728&h_vw=y",
   "vid": "678435728",
   "year": 2013
@@ -9502,15 +9926,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "5xxxxkm",
   "model": "C200 COUPE AMG FL",
   "original_price": 168000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2826000/2826818/567ebbdd/2826818_m.jpg?20261129030310",
-  "prev_price": 128001,
-  "price": 125001,
+  "prev_price": 125001,
+  "price": 125000,
   "price_dropped": true,
   "price_history": [
    [
@@ -9536,13 +9960,17 @@
    [
     "2026-12-25T15:24+08:00",
     125001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    125000
    ]
   ],
   "seats": "4座",
   "sid": "s2826818",
   "summary": "2首 5xxxxkm AMG版 記憶双電座 天窗 9速波箱 EQ BOOST 電尾門 Keyless go 歡迎約試",
   "transmission": "自動波",
-  "updated": "2026-12-25T13:00:00+08:00",
+  "updated": "2026-12-27T00:18:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678443762&h_vw=y",
   "vid": "678443762",
   "year": 2019
@@ -9554,15 +9982,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
   "model": "CLA45 AMG",
   "original_price": 100000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2826000/2826982/7cc116ca/2826982_m.jpg",
-  "prev_price": null,
-  "price": 85000,
+  "prev_price": 85000,
+  "price": 80000,
   "price_dropped": true,
   "price_history": [
    [
@@ -9584,13 +10012,17 @@
    [
     "2026-12-24T15:01+08:00",
     85000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    80000
    ]
   ],
   "seats": "5座",
   "sid": "s2826982",
   "summary": "型格房跑、天窗、AMG碳纖跑車桶櫈、電動暖椅、包圍、尾翼、藍牙車機、後泊鏡頭、行車紀錄儀、可wts",
   "transmission": "自動波",
-  "updated": "2026-12-25T10:45:00+08:00",
+  "updated": "2026-12-27T12:05:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678471339&h_vw=y",
   "vid": "678471339",
   "year": 2014
@@ -9602,7 +10034,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "5xxxxkm",
@@ -9610,7 +10042,7 @@
   "original_price": 238000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2827000/2827042/31f718ec/2827042_m.jpg",
   "prev_price": null,
-  "price": 218000,
+  "price": 218001,
   "price_dropped": true,
   "price_history": [
    [
@@ -9632,13 +10064,17 @@
    [
     "2026-12-24T12:46+08:00",
     218000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    218001
    ]
   ],
   "seats": "5座",
   "sid": "s2827042",
   "summary": "行貨1首、5xxxxkm、M package、內外新淨、電子錶板、360泊車感應、大天幕頂、GPS、Keyless Go、新車質素",
   "transmission": "自動波",
-  "updated": "2026-12-23T12:38:00+08:00",
+  "updated": "2026-12-26T12:23:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678485373&h_vw=y",
   "vid": "678485373",
   "year": 2021
@@ -9743,6 +10179,38 @@
   "vid": "678537728",
   "year": 2019
  },
+ "s2827287": {
+  "contact": "Mr. Wu 電話:65051234",
+  "engine": "1991cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz A35/A250",
+  "mileage": "7.1萬公里",
+  "model": "A250",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2827000/2827287/07fbd758/2827287_m.jpg?20261226200402",
+  "prev_price": null,
+  "price": 95000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    95000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2827287",
+  "summary": "銀色0手家庭車 約7.1萬公里 12月全面檢查保養維修 不連車牌 價可議 KEYLESS 後泊鏡頭 電動座椅 氣氛燈",
+  "transmission": "自動波",
+  "updated": "2026-12-26T20:04:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=678544351&h_vw=y",
+  "vid": "678544351",
+  "year": 2018
+ },
  "s2827342": {
   "contact": "Angus Yu 電話:90781780",
   "engine": "2000cc",
@@ -9750,7 +10218,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "",
@@ -9822,14 +10290,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "",
   "model": "CLA35 AMG",
   "original_price": 308000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2827000/2827358/66c392d2/2827358_m.jpg",
-  "prev_price": 288008,
+  "prev_price": null,
   "price": 288000,
   "price_dropped": true,
   "price_history": [
@@ -9967,6 +10435,38 @@
   "vid": "678610895",
   "year": 2016
  },
+ "s2827539": {
+  "contact": "KARZ Automotive 峠 電話:67900956",
+  "engine": "1998cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "7萬餘公里",
+  "model": "C200 AMG",
+  "original_price": 78000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2827000/2827539/5d7a6872/2827539_m.jpg?20261201024715",
+  "prev_price": null,
+  "price": 58002,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    58002
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2827539",
+  "summary": "行貨2字 7萬餘公里 2.0T引擎 7G Tronic波箱 AMG Line AMG包圍 AMG鈴 保養定時 行車順暢 牌費特長至明年7月",
+  "transmission": "自動波",
+  "updated": "2026-12-27T12:12:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=678610928&h_vw=y",
+  "vid": "678610928",
+  "year": 2015
+ },
  "s2827548": {
   "contact": "Stella 電話:94380673",
   "engine": "3000cc",
@@ -9974,15 +10474,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
   "model": "C43 AMG",
   "original_price": 138000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2827000/2827548/1d57ea02/2827548_m.jpg",
-  "prev_price": null,
-  "price": 115000,
+  "prev_price": 115000,
+  "price": 110000,
   "price_dropped": true,
   "price_history": [
    [
@@ -9996,13 +10496,17 @@
    [
     "2026-12-16T20:04+08:00",
     115000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    110000
    ]
   ],
   "seats": "5座",
   "sid": "s2827548",
   "summary": "0首、少咪、AMG馬力足、直版全原裝、天窗、Keyless、後泊鏡、後排冷氣、車cam、新車質素、有興趣whatsapp聯",
   "transmission": "自動波",
-  "updated": "2026-12-25T10:21:00+08:00",
+  "updated": "2026-12-27T11:42:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678621484&h_vw=y",
   "vid": "678621484",
   "year": 2016
@@ -10046,7 +10550,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -10086,7 +10590,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
@@ -10130,7 +10634,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -10162,14 +10666,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
   "model": "CLA250 AMG",
   "original_price": 49800,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2827000/2827964/d2f60af1/2827964_m.jpg",
-  "prev_price": 32800,
+  "prev_price": null,
   "price": 32000,
   "price_dropped": true,
   "price_history": [
@@ -10262,7 +10766,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "7萬幾公里",
@@ -10314,7 +10818,7 @@
   "sid": "s2828035",
   "summary": "行貨1首、只行7萬幾公里、AMG包圉、Keyless go、天窗、真皮內籠、記憶電椅、後波鏡頭、內外新淨",
   "transmission": "自動波",
-  "updated": "2026-12-24T23:39:00+08:00",
+  "updated": "2026-12-27T00:30:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678729128&h_vw=y",
   "vid": "678729128",
   "year": 2018
@@ -10466,7 +10970,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -10474,19 +10978,23 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2828000/2828348/8b755391/2828348_m.jpg",
   "prev_price": null,
-  "price": 78000,
+  "price": 78001,
   "price_dropped": false,
   "price_history": [
    [
     "2026-12-21T14:53+08:00",
     78000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    78001
    ]
   ],
   "seats": "5座",
   "sid": "s2828348",
   "summary": "三字牌簿 九萬餘公里(持續上升中)牌費至6/2027",
   "transmission": "自動波",
-  "updated": "2026-12-20T14:57:00+08:00",
+  "updated": "2026-12-26T15:43:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678813484&h_vw=y",
   "vid": "678813484",
   "year": 2016
@@ -10534,7 +11042,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "5xxxxkm",
@@ -10578,7 +11086,7 @@
   "sid": "s2828513",
   "summary": "行貨MSport版、1首車、5xxxxkm、天窗、H/K喇叭、CarPlay、氣氛燈、18\"M軨、M卡鉗、電尾冚、泊車鏡頭",
   "transmission": "自動波",
-  "updated": "2026-12-22T12:24:00+08:00",
+  "updated": "2026-12-26T12:07:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678850740&h_vw=y",
   "vid": "678850740",
   "year": 2019
@@ -10590,15 +11098,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "",
   "model": "428i CAB M SPORT",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2828000/2828778/aeb6f97f/2828778_m.jpg",
-  "prev_price": null,
-  "price": 75800,
+  "prev_price": 75800,
+  "price": 75000,
   "price_dropped": false,
   "price_history": [
    [
@@ -10616,13 +11124,17 @@
    [
     "2026-12-21T14:53+08:00",
     75800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    75000
    ]
   ],
   "seats": "4座",
   "sid": "s2828778",
   "summary": "行貨 罕有硬頂開蓬 原廠M SPORT包圍 KEYLESS-GO STAGE-1 19吋 ADVAN呤",
   "transmission": "自動波",
-  "updated": "2026-12-21T12:06:00+08:00",
+  "updated": "2026-12-25T21:13:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678911017&h_vw=y",
   "vid": "678911017",
   "year": 2014
@@ -10634,7 +11146,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
@@ -10654,7 +11166,7 @@
   "sid": "s2828847",
   "summary": "0手 全原裝 假日車 勤保養 上個月換咗正廠尾避震",
   "transmission": "自動波",
-  "updated": "2026-12-23T01:05:00+08:00",
+  "updated": "2026-12-26T02:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678927484&h_vw=y",
   "vid": "678927484",
   "year": 2015
@@ -10702,7 +11214,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "6萬km",
@@ -10810,16 +11322,16 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "100000km",
   "model": "C200",
-  "original_price": null,
+  "original_price": 68000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2829000/2829073/71eba4c8/2829073_m.jpg",
-  "prev_price": null,
-  "price": 68000,
-  "price_dropped": false,
+  "prev_price": 68000,
+  "price": 66000,
+  "price_dropped": true,
   "price_history": [
    [
     "2026-12-14T16:01+08:00",
@@ -10836,13 +11348,17 @@
    [
     "2026-12-19T13:55+08:00",
     68000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    66000
    ]
   ],
   "seats": "5座",
   "sid": "s2829073",
   "summary": "1首、行貨、AMG 全原廠保養紀錄、另有免費檢查至29年4月、牌費27年4月、100000km、天窗、泊車鏡頭、keyless",
   "transmission": "自動波",
-  "updated": "2026-12-25T12:26:00+08:00",
+  "updated": "2026-12-27T11:37:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=678981095&h_vw=y",
   "vid": "678981095",
   "year": 2017
@@ -10854,7 +11370,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C180/C260",
   "mileage": "42000km",
@@ -10934,7 +11450,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "81xxxkm",
@@ -10970,7 +11486,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "90000公里",
@@ -11038,7 +11554,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "5萬公里",
@@ -11110,7 +11626,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "",
@@ -11138,7 +11654,7 @@
   "sid": "s2829560",
   "summary": "2019制、行貨、一字、全原裝、電子標板、Harman/Kardon音響、三區恆溫冷氣、內外新淨、大方得體、見客一流",
   "transmission": "自動波",
-  "updated": "2026-12-20T07:40:00+08:00",
+  "updated": "2026-12-27T11:40:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679101517&h_vw=y",
   "vid": "679101517",
   "year": 2019
@@ -11150,7 +11666,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 330i",
   "mileage": "68000公里",
@@ -11178,6 +11694,38 @@
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679100373&h_vw=y",
   "vid": "679100373",
   "year": 2018
+ },
+ "s2829606": {
+  "contact": "Jun 電話:63985084",
+  "engine": "2000cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "寶馬",
+  "matched": "BMW 320i G20",
+  "mileage": "5萬餘公里",
+  "model": "320i M SPORT",
+  "original_price": 158000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2829000/2829606/9d88d27d/2829606_m.jpg",
+  "prev_price": null,
+  "price": 153000,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    153000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2829606",
+  "summary": "行貨 高質素1首 5萬餘公里 天窗 keyless go 雙電凳 後泊鏡頭 電子錶板 歡迎查詢 代辦政府驗車",
+  "transmission": "自動波",
+  "updated": "2026-12-26T11:46:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=679104906&h_vw=y",
+  "vid": "679104906",
+  "year": 2020
  },
  "s2829635": {
   "contact": "marco 電話:61623136",
@@ -11254,15 +11802,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C180/C260",
   "mileage": "42000km",
   "model": "C250",
   "original_price": 63499,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2829000/2829706/fa237c78/2829706_m.jpg",
-  "prev_price": null,
-  "price": 63000,
+  "prev_price": 63000,
+  "price": 62999,
   "price_dropped": true,
   "price_history": [
    [
@@ -11272,13 +11820,17 @@
    [
     "2026-12-19T13:55+08:00",
     63000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    62999
    ]
   ],
   "seats": "5座",
   "sid": "s2829706",
   "summary": "行貨 0首 42000km 全景雙天窗 泊車鏡頭前後感應 藍牙 定速巡航 真皮記憶座椅 後排出風口 內外極企理",
   "transmission": "自動波",
-  "updated": "2026-12-19T13:54:00+08:00",
+  "updated": "2026-12-26T14:49:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679128906&h_vw=y",
   "vid": "679128906",
   "year": 2015
@@ -11290,7 +11842,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "40000km",
@@ -11354,7 +11906,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "",
@@ -11362,7 +11914,7 @@
   "original_price": 108988,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2829000/2829934/210cab64/2829934_m.jpg",
   "prev_price": null,
-  "price": 93000,
+  "price": 93001,
   "price_dropped": true,
   "price_history": [
    [
@@ -11380,13 +11932,17 @@
    [
     "2026-12-24T12:46+08:00",
     93000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    93001
    ]
   ],
   "seats": "5座",
   "sid": "s2829934",
   "summary": "大方得體、見客一流、2019制、行貨、一字、全原裝、電子標板、Harman Kardon音響、三區恆溫冷氣、內外新淨",
   "transmission": "自動波",
-  "updated": "2026-12-24T12:27:00+08:00",
+  "updated": "2026-12-27T11:34:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679185906&h_vw=y",
   "vid": "679185906",
   "year": 2019
@@ -11398,7 +11954,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "",
@@ -11486,15 +12042,15 @@
   "fuel": "混能",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "4萬km",
   "model": "C200 AMG EDITION",
   "original_price": 288000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2830000/2830309/ca8aea2a/2830309_m.jpg?20261208112019",
-  "prev_price": null,
-  "price": 250000,
+  "prev_price": 250000,
+  "price": 248000,
   "price_dropped": true,
   "price_history": [
    [
@@ -11536,13 +12092,17 @@
    [
     "2026-12-24T15:01+08:00",
     250000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    248000
    ]
   ],
   "seats": "5座",
   "sid": "s2830309",
   "summary": "1首 4萬km c63樣 中尾喉 armaspeed intake 19吋AMG鈴 碳纖軚盤 車主極錫車 移民放售 歡迎WhatsApp",
   "transmission": "自動波",
-  "updated": "2026-12-24T14:31:00+08:00",
+  "updated": "2026-12-26T16:33:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679278339&h_vw=y",
   "vid": "679278339",
   "year": 2022
@@ -11554,15 +12114,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
   "model": "M4 COMPETITION",
   "original_price": 848000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2830000/2830435/3cf1d308/2830435_m.jpg",
-  "prev_price": null,
-  "price": 798001,
+  "prev_price": 798001,
+  "price": 798000,
   "price_dropped": true,
   "price_history": [
    [
@@ -11580,13 +12140,17 @@
    [
     "2026-12-22T15:18+08:00",
     798001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    798000
    ]
   ],
   "seats": "4座",
   "sid": "s2830435",
   "summary": "行貨*0首*電子&投射錶板510匹碳纖車頂GPS&360鏡頭H&K音響腳掃電尾門防追撞系統 氣氛燈全原廠保養紀錄無中港",
   "transmission": "自動波",
-  "updated": "2026-12-22T11:06:00+08:00",
+  "updated": "2026-12-25T21:19:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679305128&h_vw=y",
   "vid": "679305128",
   "year": 2022
@@ -11826,15 +12390,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "38000KM",
   "model": "S3 SPORTBACK QUATTRO FACELIFT",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2830000/2830771/e6888630/2830771_m.jpg",
-  "prev_price": 158800,
-  "price": 158000,
+  "prev_price": null,
+  "price": 158800,
   "price_dropped": false,
   "price_history": [
    [
@@ -11872,13 +12436,17 @@
    [
     "2026-12-25T15:24+08:00",
     158000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    158800
    ]
   ],
   "seats": "5座",
   "sid": "s2830771",
   "summary": "2016製造 2017登記 1首行貨 全原廠保養紀錄 38000KM 310匹 玻璃天幕 猄皮跑車電座 泊車鏡頭感應 18鈴",
   "transmission": "自動波",
-  "updated": "2026-12-25T13:07:00+08:00",
+  "updated": "2026-12-26T12:39:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679380273&h_vw=y",
   "vid": "679380273",
   "year": 2016
@@ -12018,7 +12586,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M135i/M140i",
   "mileage": "5xxxx公里",
@@ -12306,15 +12874,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "35000km",
   "model": "320i MSPORT",
   "original_price": 179900,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2831000/2831146/197ac9f3/2831146_m.jpg?20261211035739",
-  "prev_price": null,
-  "price": 148900,
+  "prev_price": 148900,
+  "price": 146900,
   "price_dropped": true,
   "price_history": [
    [
@@ -12332,13 +12900,17 @@
    [
     "2026-12-24T12:46+08:00",
     148900
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    146900
    ]
   ],
   "seats": "5座",
   "sid": "s2831146",
   "summary": "35000kms 全原裝 M Sport package + 791M 19吋 輕合金拎、絕無中港或港車北上 無煙冇寵物 週末車 全車直板",
   "transmission": "自動波",
-  "updated": "2026-12-23T23:51:00+08:00",
+  "updated": "2026-12-26T15:03:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679476662&h_vw=y",
   "vid": "679476662",
   "year": 2019
@@ -12430,7 +13002,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "7萬幾公里",
@@ -12474,7 +13046,7 @@
   "sid": "s2831272",
   "summary": "行貨1首、天窗、氣氛燈、只行7萬幾公里、AMG包圍、Keyless go、真皮內籠、記憶電椅、後波鏡頭、內外新淨",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:28:00+08:00",
+  "updated": "2026-12-27T11:34:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679503095&h_vw=y",
   "vid": "679503095",
   "year": 2017
@@ -12550,7 +13122,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "7萬公里",
@@ -12586,15 +13158,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
   "model": "A250 SPORT AMG",
   "original_price": 128000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2831000/2831323/690d1ea5/2831323_m.jpg",
-  "prev_price": null,
-  "price": 108000,
+  "prev_price": 108000,
+  "price": 98008,
   "price_dropped": true,
   "price_history": [
    [
@@ -12624,13 +13196,17 @@
    [
     "2026-12-22T15:18+08:00",
     108000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    98008
    ]
   ],
   "seats": "5座",
   "sid": "s2831323",
   "summary": "行貨、0首、原廠真皮電動座椅、泊車鏡、AMG版、包圍、合金軨",
   "transmission": "自動波",
-  "updated": "2026-12-24T17:12:00+08:00",
+  "updated": "2026-12-27T11:18:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679521095&h_vw=y",
   "vid": "679521095",
   "year": 2018
@@ -12842,7 +13418,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-22T15:18+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -12850,7 +13426,7 @@
   "original_price": 128888,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2831000/2831479/aa06378b/2831479_m.jpg",
   "prev_price": null,
-  "price": 108880,
+  "price": 108888,
   "price_dropped": true,
   "price_history": [
    [
@@ -12860,13 +13436,17 @@
    [
     "2026-12-17T14:52+08:00",
     108880
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    108888
    ]
   ],
   "seats": "5座",
   "sid": "s2831479",
   "summary": "0首行貨 AMG Package EQ Boost Turbo引擎 9速波箱 天窗 18\"AMG鈴 大迫力 CarPlay 泊車鏡頭 keyless",
   "transmission": "自動波",
-  "updated": "2026-12-17T12:18:00+08:00",
+  "updated": "2026-12-25T22:46:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679558684&h_vw=y",
   "vid": "679558684",
   "year": 2020
@@ -12946,7 +13526,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "5xxxx公里",
@@ -13122,7 +13702,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "41000km",
@@ -13130,7 +13710,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2831000/2831694/2d6de629/2831694_m.jpg?20261210200402",
   "prev_price": null,
-  "price": 63000,
+  "price": 63001,
   "price_dropped": false,
   "price_history": [
    [
@@ -13140,13 +13720,17 @@
    [
     "2026-12-24T12:46+08:00",
     63000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    63001
    ]
   ],
   "seats": "5座",
   "sid": "s2831694",
   "summary": "15年 行貨 0首 只行41000km 雙天窗 泊車鏡頭 keyless 後排出風口 全原裝車 內外極企理",
   "transmission": "自動波",
-  "updated": "2026-12-22T23:33:00+08:00",
+  "updated": "2026-12-26T10:40:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679607940&h_vw=y",
   "vid": "679607940",
   "year": 2015
@@ -13318,7 +13902,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A45",
   "mileage": "",
@@ -13418,14 +14002,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "9萬多km",
   "model": "CLA250 SHOOTING BRAKE",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2831000/2831812/b930acc2/2831812_m.jpg",
-  "prev_price": 58005,
+  "prev_price": null,
   "price": 58000,
   "price_dropped": false,
   "price_history": [
@@ -13462,15 +14046,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
   "model": "M3 COUPE",
   "original_price": 218000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2831000/2831830/c76e706d/2831830_m.jpg",
-  "prev_price": null,
-  "price": 216800,
+  "prev_price": 216800,
+  "price": 215800,
   "price_dropped": true,
   "price_history": [
    [
@@ -13484,13 +14068,17 @@
    [
     "2026-12-19T13:55+08:00",
     216800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    215800
    ]
   ],
   "seats": "4座",
   "sid": "s2831830",
   "summary": "一首車、V8 自然吸氣引擎、DCT 加減撥片波箱、KW Clubsport、19\"Advan Racing Rims、Akrapovic Titanium、",
   "transmission": "自動波",
-  "updated": "2026-12-19T00:27:00+08:00",
+  "updated": "2026-12-26T16:37:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679642895&h_vw=y",
   "vid": "679642895",
   "year": 2011
@@ -13610,7 +14198,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -13714,7 +14302,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "53xxxkm",
@@ -13738,7 +14326,7 @@
   "sid": "s2831999",
   "summary": "罕有0首行貨黑色電子錶版53xxxkm9速波箱玻璃天幕頂天窗電動記憶皮座後波鏡氣氛燈CarPlay藍芽音響18吋AMG軨",
   "transmission": "自動波",
-  "updated": "2026-12-25T12:18:00+08:00",
+  "updated": "2026-12-26T13:16:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679686095&h_vw=y",
   "vid": "679686095",
   "year": 2021
@@ -13782,15 +14370,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-22T15:18+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "70750km",
   "model": "CLA250",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832068/ce3da42a/2832068_m.jpg",
-  "prev_price": null,
-  "price": 128001,
+  "prev_price": 128001,
+  "price": 128000,
   "price_dropped": false,
   "price_history": [
    [
@@ -13800,13 +14388,17 @@
    [
     "2026-12-16T20:04+08:00",
     128001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    128000
    ]
   ],
   "seats": "5座",
   "sid": "s2832068",
   "summary": "19年製 0首 70750km 全原裝 無需維修",
   "transmission": "自動波",
-  "updated": "2026-12-16T19:29:00+08:00",
+  "updated": "2026-12-27T01:13:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679703762&h_vw=y",
   "vid": "679703762",
   "year": 2019
@@ -14042,15 +14634,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
   "model": "C63S AMG",
   "original_price": 158000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832152/94e0585c/2832152_m.jpg?20261213010149",
-  "prev_price": null,
-  "price": 155999,
+  "prev_price": 155999,
+  "price": 155000,
   "price_dropped": true,
   "price_history": [
    [
@@ -14068,13 +14660,17 @@
    [
     "2026-12-24T12:46+08:00",
     155999
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    155000
    ]
   ],
   "seats": "5座",
   "sid": "s2832152",
   "summary": "手數略高 公里略高 價錢對板 歡迎上架驗車",
   "transmission": "自動波",
-  "updated": "2026-12-23T06:19:00+08:00",
+  "updated": "2026-12-26T21:53:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679721406&h_vw=y",
   "vid": "679721406",
   "year": 2015
@@ -14118,7 +14714,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "73000km",
@@ -14198,7 +14794,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
@@ -14206,7 +14802,7 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832247/ec90c242/2832247_m.jpg",
   "prev_price": null,
-  "price": 798000,
+  "price": 798001,
   "price_dropped": false,
   "price_history": [
    [
@@ -14236,13 +14832,17 @@
    [
     "2026-12-22T15:18+08:00",
     798000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    798001
    ]
   ],
   "seats": "5座",
   "sid": "s2832247",
   "summary": "行貨 0首車 510匹 碳纖車頂 賽車座椅 碳纖飾件 harman/kardon音響 氣氛燈 360鏡頭 19\"軨 電尾冚!",
   "transmission": "自動波",
-  "updated": "2026-12-22T12:28:00+08:00",
+  "updated": "2026-12-26T12:02:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679743484&h_vw=y",
   "vid": "679743484",
   "year": 2022
@@ -14286,7 +14886,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -14326,7 +14926,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
@@ -14450,15 +15050,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "7萬公里",
   "model": "CLA45 AMG",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832328/9e928e64/2832328_m.jpg",
-  "prev_price": 98008,
-  "price": 98000,
+  "prev_price": null,
+  "price": 98008,
   "price_dropped": false,
   "price_history": [
    [
@@ -14484,13 +15084,17 @@
    [
     "2026-12-25T15:24+08:00",
     98000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    98008
    ]
   ],
   "seats": "5座",
   "sid": "s2832328",
   "summary": "灰色PPF 7萬公里 360匹馬力、配4MATIC四驅與7速雙離合器、0-100km/h僅4.6秒、兼具四門轎跑加激昂排氣聲浪",
   "transmission": "自動波",
-  "updated": "2026-12-24T20:47:00+08:00",
+  "updated": "2026-12-26T15:16:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679763017&h_vw=y",
   "vid": "679763017",
   "year": 2015
@@ -14502,7 +15106,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
@@ -14546,7 +15150,7 @@
   "sid": "s2832330",
   "summary": "14制、Wrap啞黑、45 AMG版本、超靚聲响喉、玻璃頂、跑車座椅、車爽好力、全齊設備",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:29:00+08:00",
+  "updated": "2026-12-27T11:35:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679762895&h_vw=y",
   "vid": "679762895",
   "year": 2014
@@ -14598,14 +15202,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "8萬公里",
   "model": "320i M SPORT",
   "original_price": 148000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832403/313bdc58/2832403_m.jpg?20261213120401",
-  "prev_price": 129000,
+  "prev_price": null,
   "price": 128001,
   "price_dropped": true,
   "price_history": [
@@ -14738,15 +15342,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "21000km",
   "model": "C200 AMG EDITION",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832429/033a9888/2832429_m.jpg",
-  "prev_price": null,
-  "price": 258001,
+  "prev_price": 258001,
+  "price": 258000,
   "price_dropped": false,
   "price_history": [
    [
@@ -14780,13 +15384,17 @@
    [
     "2026-12-22T15:18+08:00",
     258001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    258000
    ]
   ],
   "seats": "5座",
   "sid": "s2832429",
   "summary": "仁孚行貨、1首、21000km 1.5Turbo引擎48V、雙天窗、CarPlay、氣氛燈BM音響Keyless電尾冚360泊車鏡頭",
   "transmission": "自動波",
-  "updated": "2026-12-22T12:30:00+08:00",
+  "updated": "2026-12-26T12:06:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679786684&h_vw=y",
   "vid": "679786684",
   "year": 2022
@@ -14798,16 +15406,16 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-24T12:46+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
   "model": "C63S ESTATE",
-  "original_price": null,
+  "original_price": 380000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832435/a446fe1b/2832435_m.jpg",
-  "prev_price": null,
-  "price": 380001,
-  "price_dropped": false,
+  "prev_price": 380001,
+  "price": 368000,
+  "price_dropped": true,
   "price_history": [
    [
     "2026-12-14T16:01+08:00",
@@ -14820,13 +15428,17 @@
    [
     "2026-12-17T14:52+08:00",
     380001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    368000
    ]
   ],
   "seats": "5座",
   "sid": "s2832435",
   "summary": "17行貨 上會價 45'XXXKM 長排費 剛驗車 質素高 多選配 硒灰 AMG桶凳 360 柏林之音 天窗 電尾門",
   "transmission": "自動波",
-  "updated": "2026-12-17T14:14:00+08:00",
+  "updated": "2026-12-26T12:40:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679785128&h_vw=y",
   "vid": "679785128",
   "year": 2017
@@ -14902,7 +15514,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "",
@@ -14942,7 +15554,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -15162,15 +15774,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
   "model": "CLA45 AMG",
   "original_price": 115003,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832744/f507a12f/2832744_m.jpg?20261213152404",
-  "prev_price": null,
-  "price": 98003,
+  "prev_price": 98003,
+  "price": 98002,
   "price_dropped": true,
   "price_history": [
    [
@@ -15188,13 +15800,17 @@
    [
     "2026-12-20T13:54+08:00",
     98003
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    98002
    ]
   ],
   "seats": "5座",
   "sid": "s2832744",
   "summary": "行貨 消光黑PPF 大turbo輸出365匹馬力 DCT變速 雙電動記憶真皮Recaro桶櫈 AMG中控台 鋁合金+/-軑環",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:45:00+08:00",
+  "updated": "2026-12-26T12:56:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679859940&h_vw=y",
   "vid": "679859940",
   "year": 2015
@@ -15286,7 +15902,7 @@
   "fuel": "電動",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "900km",
@@ -15330,15 +15946,15 @@
   "fuel": "電動",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "792km",
   "model": "CLA250 PLUS AMG LINE",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832814/c6f12bd2/2832814_m.jpg?20261216200402",
-  "prev_price": 558001,
-  "price": 558000,
+  "prev_price": null,
+  "price": 558001,
   "price_dropped": false,
   "price_history": [
    [
@@ -15368,13 +15984,17 @@
    [
     "2026-12-25T15:24+08:00",
     558000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    558001
    ]
   ],
   "seats": "5座",
   "sid": "s2832814",
   "summary": "26登記、行貨792km續航、只行900KM、原廠保養、玻璃天幕、發光鬼面罩、360泊車6鏡頭、電尾門、歡迎trade-in",
   "transmission": "自動波",
-  "updated": "2026-12-24T20:06:00+08:00",
+  "updated": "2026-12-25T15:34:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679879351&h_vw=y",
   "vid": "679879351",
   "year": 2025
@@ -15530,15 +16150,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "38000km",
   "model": "A250 AMG",
   "original_price": 128000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2832000/2832929/1578e3a4/2832929_m.jpg",
-  "prev_price": null,
-  "price": 105500,
+  "prev_price": 105500,
+  "price": 105000,
   "price_dropped": true,
   "price_history": [
    [
@@ -15572,13 +16192,17 @@
    [
     "2026-12-25T15:24+08:00",
     105500
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    105000
    ]
   ],
   "seats": "5座",
   "sid": "s2832929",
   "summary": "2018製造 2019登記 1首行貨 38000km 玻璃天幕 雙屏幕 跑車記憶電桶座 Keyless 藍牙音響 泊車鏡頭感應 18鈴",
   "transmission": "自動波",
-  "updated": "2026-12-25T13:06:00+08:00",
+  "updated": "2026-12-26T12:39:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679906684&h_vw=y",
   "vid": "679906684",
   "year": 2018
@@ -15654,15 +16278,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "6xxxxkm",
   "model": "CLA250 AMG FACELIFT",
   "original_price": 95000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2833000/2833018/fcb61651/2833018_m.jpg",
-  "prev_price": null,
-  "price": 73000,
+  "prev_price": 73000,
+  "price": 72000,
   "price_dropped": true,
   "price_history": [
    [
@@ -15684,13 +16308,17 @@
    [
     "2026-12-24T12:46+08:00",
     73000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    72000
    ]
   ],
   "seats": "5座",
   "sid": "s2833018",
   "summary": "尾期行貨 6xxxxkm 大天窗 記憶電櫈 Engine start免匙啟動 19吋鈴 車身完美冇花 元朗睇車 價可議",
   "transmission": "自動波",
-  "updated": "2026-12-23T11:04:00+08:00",
+  "updated": "2026-12-27T14:03:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679931762&h_vw=y",
   "vid": "679931762",
   "year": 2017
@@ -15766,7 +16394,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "",
@@ -15774,7 +16402,7 @@
   "original_price": 228000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2833000/2833193/b7669925/2833193_m.jpg",
   "prev_price": null,
-  "price": 218000,
+  "price": 218001,
   "price_dropped": true,
   "price_history": [
    [
@@ -15796,13 +16424,17 @@
    [
     "2026-12-24T12:46+08:00",
     218000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    218001
    ]
   ],
   "seats": "5座",
   "sid": "s2833193",
   "summary": "原廠M sport edition 雙電子屏幕、活動式天窗、雙電動椅、全自動感應keyless、腳踢尾門、泊車鏡、保養極佳",
   "transmission": "自動波",
-  "updated": "2026-12-23T14:35:00+08:00",
+  "updated": "2026-12-26T13:22:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679967373&h_vw=y",
   "vid": "679967373",
   "year": 2021
@@ -15878,7 +16510,7 @@
   "fuel": "混能",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -15918,15 +16550,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "",
   "model": "428iA COUPE M SPORT",
   "original_price": 59000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2833000/2833223/b22da1e0/2833223_m.jpg",
-  "prev_price": null,
-  "price": 48001,
+  "prev_price": 48001,
+  "price": 48000,
   "price_dropped": true,
   "price_history": [
    [
@@ -15944,13 +16576,17 @@
    [
     "2026-12-24T12:46+08:00",
     48001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    48000
    ]
   ],
   "seats": "4座",
   "sid": "s2833223",
   "summary": "14製行貨1字、245hp、8速波箱、option紅籠、天窗、藍牙車機後鏡頭、牌費到27年4月、內外極新可換車免息分期",
   "transmission": "自動波",
-  "updated": "2026-12-22T22:37:00+08:00",
+  "updated": "2026-12-25T22:40:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=679977095&h_vw=y",
   "vid": "679977095",
   "year": 2014
@@ -16090,15 +16726,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 340i",
   "mileage": "46000km",
   "model": "M340i XDRIVE TOURING",
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2833000/2833353/7025ccd5/2833353_m.jpg?20261215090401",
-  "prev_price": null,
-  "price": 438001,
+  "prev_price": 438001,
+  "price": 438000,
   "price_dropped": false,
   "price_history": [
    [
@@ -16108,13 +16744,17 @@
    [
     "2026-12-24T12:46+08:00",
     438001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    438000
    ]
   ],
   "seats": "5座",
   "sid": "s2833353",
   "summary": "22年 行貨 1首 46000km 全原廠保養記錄 天幕頂 Harmon Kardon音響 HUD 主動式電子M避震 全車原裝油絕無碰撞",
   "transmission": "自動波",
-  "updated": "2026-12-22T23:34:00+08:00",
+  "updated": "2026-12-26T10:40:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680015406&h_vw=y",
   "vid": "680015406",
   "year": 2022
@@ -16350,16 +16990,16 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 340i",
   "mileage": "46000km",
   "model": "M340i XDRIVE TOURING",
-  "original_price": 438000,
+  "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2833000/2833458/9d31342b/2833458_m.jpg",
   "prev_price": null,
-  "price": 437999,
-  "price_dropped": true,
+  "price": 438000,
+  "price_dropped": false,
   "price_history": [
    [
     "2026-12-15T13:25+08:00",
@@ -16368,13 +17008,17 @@
    [
     "2026-12-21T14:53+08:00",
     437999
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    438000
    ]
   ],
   "seats": "5座",
   "sid": "s2833458",
   "summary": "行貨0首46000km 齊原廠保養紀錄全車原裝油 360鏡頭 電尾門 全景天窗 HarmonKardon音響 定速巡行 內外極企理",
   "transmission": "自動波",
-  "updated": "2026-12-20T14:13:00+08:00",
+  "updated": "2026-12-26T14:50:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680037728&h_vw=y",
   "vid": "680037728",
   "year": 2022
@@ -16386,7 +17030,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 340i",
   "mileage": "46000km",
@@ -16394,7 +17038,7 @@
   "original_price": 448000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2833000/2833465/ff10a44d/2833465_m.jpg",
   "prev_price": null,
-  "price": 438000,
+  "price": 438001,
   "price_dropped": true,
   "price_history": [
    [
@@ -16416,13 +17060,17 @@
    [
     "2026-12-24T12:46+08:00",
     438000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    438001
    ]
   ],
   "seats": "5座",
   "sid": "s2833465",
   "summary": "1字 46000km 原廠保養紀錄 HK音響 360鏡頭 HUD ACC 行人防撞 越線警示 盲點警示 Adaptive避震",
   "transmission": "自動波",
-  "updated": "2026-12-23T10:08:00+08:00",
+  "updated": "2026-12-26T12:34:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680038539&h_vw=y",
   "vid": "680038539",
   "year": 2022
@@ -16758,7 +17406,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -17170,7 +17818,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "65000KM",
@@ -17210,15 +17858,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "",
   "model": "A4 40TFSI SLINE",
   "original_price": 78000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2834000/2834043/171508f7/2834043_m.jpg",
-  "prev_price": null,
-  "price": 58008,
+  "prev_price": 58008,
+  "price": 48008,
   "price_dropped": true,
   "price_history": [
    [
@@ -17248,13 +17896,17 @@
    [
     "2026-12-24T12:46+08:00",
     58008
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    48008
    ]
   ],
   "seats": "5座",
   "sid": "s2834043",
   "summary": "0首、行貨、S-Line、玻璃天窗、原廠真皮電動座椅、多功能軚盤、包圍、合金軨、泊車鏡頭",
   "transmission": "自動波",
-  "updated": "2026-12-25T14:05:00+08:00",
+  "updated": "2026-12-27T11:18:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680171373&h_vw=y",
   "vid": "680171373",
   "year": 2017
@@ -17426,27 +18078,31 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
   "model": "C63 AMG",
   "original_price": 198000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2834000/2834130/897b8d11/2834130_m.jpg?20261216212354",
-  "prev_price": null,
-  "price": 188000,
+  "prev_price": 188000,
+  "price": 185000,
   "price_dropped": true,
   "price_history": [
    [
     "2026-12-17T14:52+08:00",
     188000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    185000
    ]
   ],
   "seats": "5座",
   "sid": "s2834130",
   "summary": "AMG V8 Engine Twins Turbo 馬力澎湃 2首 電動座椅 Keyless 藍牙Burmester音響 雙天幕 後泊鏡 車cam Wts聯",
   "transmission": "自動波",
-  "updated": "2026-12-25T10:28:00+08:00",
+  "updated": "2026-12-27T11:49:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680194895&h_vw=y",
   "vid": "680194895",
   "year": 2015
@@ -17458,7 +18114,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -17610,7 +18266,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "福士",
   "matched": "VW Golf GTI/R",
   "mileage": "",
@@ -17642,7 +18298,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "75000咪",
@@ -17770,7 +18426,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A45",
   "mileage": "6000km",
@@ -18006,14 +18662,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
   "model": "CLA250",
   "original_price": 63000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2834000/2834498/5b92fa1f/2834498_m.jpg?20261218033257",
-  "prev_price": 62500,
+  "prev_price": null,
   "price": 62400,
   "price_dropped": true,
   "price_history": [
@@ -18050,7 +18706,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "22000km",
@@ -18118,7 +18774,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "2萬km",
@@ -18154,7 +18810,7 @@
   "sid": "s2834519",
   "summary": "0首、2萬km、原廠M sport package、詳細描述在留言區、歡迎上會trade in",
   "transmission": "自動波",
-  "updated": "2026-12-25T09:16:00+08:00",
+  "updated": "2026-12-27T09:49:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680288373&h_vw=y",
   "vid": "680288373",
   "year": 2021
@@ -18166,7 +18822,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "",
@@ -18298,7 +18954,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "",
@@ -18318,7 +18974,7 @@
   "sid": "s2834596",
   "summary": "0首 天窗 M Sport包圍 M Sport電動座椅 氣氛燈 GPS 後波鏡 Harman Kardon音響 M Sport鮑魚 KEYLESS GO 藍芽",
   "transmission": "自動波",
-  "updated": "2026-12-25T00:52:00+08:00",
+  "updated": "2026-12-27T13:06:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680304662&h_vw=y",
   "vid": "680304662",
   "year": 2020
@@ -18330,14 +18986,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 330i",
   "mileage": "12萬公里",
   "model": "330i M SPORT",
   "original_price": 55000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2834000/2834597/c1172c29/2834597_m.jpg",
-  "prev_price": 55000,
+  "prev_price": null,
   "price": 53000,
   "price_dropped": true,
   "price_history": [
@@ -18398,7 +19054,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-24T15:01+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "",
@@ -18406,19 +19062,23 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2834000/2834609/b362a9be/2834609_m.jpg?20261218025629",
   "prev_price": null,
-  "price": 48000,
+  "price": 48008,
   "price_dropped": false,
   "price_history": [
    [
     "2026-12-18T14:14+08:00",
     48000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    48008
    ]
   ],
   "seats": "4座",
   "sid": "s2834609",
   "summary": "14製造一首 型格單門跑車 原廠M Sport版 牌費到27年4月 紅籠 原裝電子錶板 泊車鏡頭 可換車免息分期",
   "transmission": "自動波",
-  "updated": "2026-12-17T20:36:00+08:00",
+  "updated": "2026-12-27T02:12:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680310339&h_vw=y",
   "vid": "680310339",
   "year": 2014
@@ -18494,7 +19154,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 420i",
   "mileage": "10萬公里",
@@ -18978,14 +19638,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "72xxx公里",
   "model": "CLA45 AMG",
   "original_price": 118000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2834000/2834985/7b3d0bd5/2834985_m.jpg",
-  "prev_price": 98001,
+  "prev_price": null,
   "price": 98000,
   "price_dropped": true,
   "price_history": [
@@ -19014,7 +19674,7 @@
   "sid": "s2834985",
   "summary": "行貨啞黑色、只行72xxx公里、AMG包圍、19吋呔鈴、6遮鲍魚、双出喉、後波鏡頭、機件正常",
   "transmission": "自動波",
-  "updated": "2026-12-24T22:14:00+08:00",
+  "updated": "2026-12-26T23:57:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680397128&h_vw=y",
   "vid": "680397128",
   "year": 2015
@@ -19122,7 +19782,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "",
@@ -19274,14 +19934,14 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "65000KM",
   "model": "428iA COUPE M SPORT",
   "original_price": 66000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2835000/2835126/ce427927/2835126_m.jpg",
-  "prev_price": 53801,
+  "prev_price": null,
   "price": 53800,
   "price_dropped": true,
   "price_history": [
@@ -19638,15 +20298,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "53xxx公里",
   "model": "C200 AMG FL",
   "original_price": 120000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2835000/2835391/c18dbf85/2835391_m.jpg",
-  "prev_price": null,
-  "price": 116000,
+  "prev_price": 116000,
+  "price": 113000,
   "price_dropped": true,
   "price_history": [
    [
@@ -19656,13 +20316,17 @@
    [
     "2026-12-24T12:46+08:00",
     116000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    113000
    ]
   ],
   "seats": "5座",
   "sid": "s2835391",
   "summary": "行貨 1字 53xxx公里 牌費到27年10月 天幕頂 電子錶版 港島東睇車 詳程請睇留言",
   "transmission": "自動波",
-  "updated": "2026-12-24T15:28:00+08:00",
+  "updated": "2026-12-26T15:59:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680486551&h_vw=y",
   "vid": "680486551",
   "year": 2020
@@ -19802,15 +20466,15 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "",
   "model": "CLA35 AMG",
   "original_price": 253000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2835000/2835486/1569efa7/2835486_m.jpg",
-  "prev_price": null,
-  "price": 248001,
+  "prev_price": 248001,
+  "price": 248000,
   "price_dropped": true,
   "price_history": [
    [
@@ -19820,13 +20484,17 @@
    [
     "2026-12-22T15:18+08:00",
     248001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    248000
    ]
   ],
   "seats": "5座",
   "sid": "s2835486",
   "summary": "0字、天幕、306匹、後波鏡頭、腳踢尾門、AMG包圍、雙記憶電動凳、音響極佳、牌費到5月、絕對直板歡迎驗車",
   "transmission": "自動波",
-  "updated": "2026-12-22T14:32:00+08:00",
+  "updated": "2026-12-25T15:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680509539&h_vw=y",
   "vid": "680509539",
   "year": 2020
@@ -19870,7 +20538,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "19000KM",
@@ -19878,19 +20546,23 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2835000/2835520/3b38058f/2835520_m.jpg",
   "prev_price": null,
-  "price": 193333,
+  "price": 243888,
   "price_dropped": false,
   "price_history": [
    [
     "2026-12-21T14:53+08:00",
     193333
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    243888
    ]
   ],
   "seats": "5座",
   "sid": "s2835520",
   "summary": "2021年尾、Vorsprung 頂版、錫車小揸19000KM、長拍室內 原廠保養剛更換Potenza Sport、0字",
   "transmission": "自動波",
-  "updated": "2026-12-20T14:43:00+08:00",
+  "updated": "2026-12-26T20:40:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680531551&h_vw=y",
   "vid": "680531551",
   "year": 2021
@@ -19934,7 +20606,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -19942,19 +20614,23 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2835000/2835582/4bf66c86/2835582_m.jpg",
   "prev_price": null,
-  "price": 138000,
+  "price": 138002,
   "price_dropped": false,
   "price_history": [
    [
     "2026-12-21T14:53+08:00",
     138000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    138002
    ]
   ],
   "seats": "5座",
   "sid": "s2835582",
   "summary": "CLA35包圍、AMG、新款雙連屏+MBUX系統、電動記憶皮椅、電動天窗、CarPlay、後泊鏡頭、氣氛燈、RAYS車鈴",
   "transmission": "自動波",
-  "updated": "2026-12-20T08:24:00+08:00",
+  "updated": "2026-12-27T11:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680535339&h_vw=y",
   "vid": "680535339",
   "year": 2019
@@ -19966,7 +20642,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "7xxxxKM",
@@ -19998,15 +20674,15 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "5萬km",
   "model": "CLA250 COUPE AMG",
   "original_price": 188000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2835000/2835622/b86b8f39/2835622_m.jpg?20261220200402",
-  "prev_price": null,
-  "price": 168800,
+  "prev_price": 168800,
+  "price": 168000,
   "price_dropped": true,
   "price_history": [
    [
@@ -20016,13 +20692,17 @@
    [
     "2026-12-24T12:46+08:00",
     168800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    168000
    ]
   ],
   "seats": "5座",
   "sid": "s2835622",
   "summary": "行貨 市場罕有Edition One 5萬km 天幕頂 10.25吋數碼儀表 MBUX系統 64色氣氛燈 泊車鏡頭 CarPlay 19\"AMG鈴",
   "transmission": "自動波",
-  "updated": "2026-12-23T13:44:00+08:00",
+  "updated": "2026-12-26T12:21:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680547095&h_vw=y",
   "vid": "680547095",
   "year": 2020
@@ -20098,7 +20778,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 428i/435i",
   "mileage": "3公里",
@@ -20258,7 +20938,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "11xxxxkm",
@@ -20290,7 +20970,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -20322,7 +21002,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -20354,7 +21034,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "76xxxKM",
@@ -20390,7 +21070,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "75xxxKM",
@@ -20426,7 +21106,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "40xxxKM",
@@ -20434,7 +21114,7 @@
   "original_price": 158000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2835000/2835815/1d786ac7/2835815_m.jpg",
   "prev_price": null,
-  "price": 149000,
+  "price": 150000,
   "price_dropped": true,
   "price_history": [
    [
@@ -20448,13 +21128,17 @@
    [
     "2026-12-24T12:46+08:00",
     149000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    150000
    ]
   ],
   "seats": "5座",
   "sid": "s2835815",
   "summary": "40xxxKM 天窗 KEYLESS 後泊鏡頭 電動座椅記憶 座椅加熱 電尾門 後排冷氣 CARPLAY 牌費到27年5月",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:18:00+08:00",
+  "updated": "2026-12-27T11:42:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680602539&h_vw=y",
   "vid": "680602539",
   "year": 2016
@@ -20466,7 +21150,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -20530,7 +21214,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "70000公里",
@@ -20562,7 +21246,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "2萬幾公里",
@@ -20594,7 +21278,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -20626,7 +21310,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -20690,7 +21374,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -20722,7 +21406,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "27xxx公里",
@@ -20754,7 +21438,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "41xxx公里",
@@ -20794,7 +21478,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "70xxxkm",
@@ -20826,7 +21510,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "16xxxkm",
@@ -20890,7 +21574,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "6萬公里",
@@ -20926,7 +21610,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -20962,7 +21646,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
@@ -20998,7 +21682,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -21034,7 +21718,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "4萬公里",
@@ -21066,7 +21750,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "62200km",
@@ -21166,7 +21850,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "42000Km",
@@ -21190,7 +21874,7 @@
   "sid": "s2836272",
   "summary": "1字行貨、42000Km、還有一次免費回廠換油、碳纖車頂、510匹、變聲響喉、投射錶板、跑車桶椅、HK音響、質高.",
   "transmission": "自動波",
-  "updated": "2026-12-24T13:38:00+08:00",
+  "updated": "2026-12-27T14:48:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680703095&h_vw=y",
   "vid": "680703095",
   "year": 2021
@@ -21234,7 +21918,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "10xxxxkm",
@@ -21266,7 +21950,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
@@ -21298,7 +21982,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -21330,7 +22014,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -21362,7 +22046,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "",
@@ -21394,7 +22078,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
@@ -21426,7 +22110,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "4萬公里",
@@ -21490,7 +22174,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "5萬幾公里",
@@ -21554,7 +22238,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -21578,7 +22262,7 @@
   "sid": "s2836588",
   "summary": "行貨 特大玻璃天窗 AMG版 車一切正常 牌費至27年5月 勤保養 即買即用",
   "transmission": "自動波",
-  "updated": "2026-12-24T21:20:00+08:00",
+  "updated": "2026-12-27T13:05:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680782351&h_vw=y",
   "vid": "680782351",
   "year": 2014
@@ -21590,27 +22274,31 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 230i/M235i/M240i",
   "mileage": "",
   "model": "M235I",
   "original_price": 69000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2836000/2836626/8458f7d1/2836626_m.jpg",
-  "prev_price": null,
-  "price": 68000,
+  "prev_price": 68000,
+  "price": 65000,
   "price_dropped": true,
   "price_history": [
    [
     "2026-12-24T12:46+08:00",
     68000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    65000
    ]
   ],
   "seats": "4座",
   "sid": "s2836626",
   "summary": "Msport Ed Ap鮑魚 RaysTE37 BC避震 M呔環 嘩佬喉 天窗 罕有紅籠 電動座椅 藍牙 內外新淨 勤保養 有興趣wts",
   "transmission": "自動波",
-  "updated": "2026-12-25T10:26:00+08:00",
+  "updated": "2026-12-27T11:47:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680785295&h_vw=y",
   "vid": "680785295",
   "year": 2014
@@ -21622,7 +22310,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "",
@@ -21654,27 +22342,31 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
   "model": "C200 AMG FL",
   "original_price": 96000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2836000/2836669/48b48d24/2836669_m.jpg",
-  "prev_price": null,
-  "price": 85001,
+  "prev_price": 85001,
+  "price": 85000,
   "price_dropped": true,
   "price_history": [
    [
     "2026-12-24T12:46+08:00",
     85001
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    85000
    ]
   ],
   "seats": "5座",
   "sid": "s2836669",
   "summary": "18製行貨1字AMG、EQboost引擎、全原廠保養至上星期、藍芽後鏡頭、牌費到27年1月尾、內外極新可上會換車分期",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:36:00+08:00",
+  "updated": "2026-12-27T13:10:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680804373&h_vw=y",
   "vid": "680804373",
   "year": 2018
@@ -21686,7 +22378,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -21718,7 +22410,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz A35/A250",
   "mileage": "",
@@ -21750,7 +22442,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
@@ -21782,7 +22474,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
@@ -21806,7 +22498,7 @@
   "sid": "s2836693",
   "summary": "14製0首新車至今、355HP、7速DCT波箱、定期保養、車爽好玩、內外100%新淨、牌費到27年6月、可換車免息分期",
   "transmission": "自動波",
-  "updated": "2026-12-24T23:18:00+08:00",
+  "updated": "2026-12-26T02:44:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680807373&h_vw=y",
   "vid": "680807373",
   "year": 2014
@@ -21818,7 +22510,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "",
@@ -21850,7 +22542,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "",
@@ -21882,7 +22574,7 @@
   "fuel": "汽油",
   "group": "similar",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "",
@@ -21914,7 +22606,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 320i G20",
   "mileage": "",
@@ -21946,7 +22638,7 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "6萬km",
@@ -21978,14 +22670,14 @@
   "fuel": "汽油",
   "group": "core",
   "is_new": false,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "",
   "model": "C43 AMG",
   "original_price": 168000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2836000/2836828/ddbe5d55/2836828_m.jpg",
-  "prev_price": 168000,
+  "prev_price": null,
   "price": 158888,
   "price_dropped": true,
   "price_history": [
@@ -22013,8 +22705,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW 230i/M235i/M240i",
   "mileage": "7xxxxkm",
@@ -22077,8 +22769,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA200/CLA35",
   "mileage": "",
@@ -22109,8 +22801,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C43",
   "mileage": "83XXX公里",
@@ -22118,19 +22810,23 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2836000/2836962/eb92e55f/2836962_m.jpg?20261225014703",
   "prev_price": null,
-  "price": 170000,
+  "price": 170001,
   "price_dropped": false,
   "price_history": [
    [
     "2026-12-25T15:24+08:00",
     170000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    170001
    ]
   ],
   "seats": "5座",
   "sid": "s2836962",
   "summary": "17年登陸、1字、83XXX公里、V6頂級版本、18吋BBS輪轂、加熱記憶真皮座椅、AMG煞車、剛剛檢查過、可WhatsApp",
   "transmission": "自動波",
-  "updated": "2026-12-24T11:08:00+08:00",
+  "updated": "2026-12-25T18:57:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680872740&h_vw=y",
   "vid": "680872740",
   "year": 2016
@@ -22141,8 +22837,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "23xxxxx公里",
@@ -22173,8 +22869,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "福士",
   "matched": "VW Golf GTI/R",
   "mileage": "42000公里",
@@ -22205,8 +22901,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "7000公里",
@@ -22237,8 +22933,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "福士",
   "matched": "VW Golf GTI/R",
   "mileage": "13萬km",
@@ -22246,19 +22942,23 @@
   "original_price": null,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837035/586fa302/2837035_m.jpg",
   "prev_price": null,
-  "price": 52800,
+  "price": 56800,
   "price_dropped": false,
   "price_history": [
    [
     "2026-12-25T15:24+08:00",
     52800
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    56800
    ]
   ],
   "seats": "5座",
   "sid": "s2837035",
   "summary": "行貨3字13萬km六速棍波大面板車機後波鏡頭快棍 歡迎whatsapp 了解詳情",
   "transmission": "棍波",
-  "updated": "2026-12-25T06:02:00+08:00",
+  "updated": "2026-12-25T16:51:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680889128&h_vw=y",
   "vid": "680889128",
   "year": 2014
@@ -22269,8 +22969,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "7萬公里",
@@ -22290,7 +22990,7 @@
   "sid": "s2837044",
   "summary": "0首 7萬公里 牌費2027/10 已換所有消耗品 換電車急售 冇需維修 睇相wts我",
   "transmission": "自動波",
-  "updated": "2026-12-25T08:52:00+08:00",
+  "updated": "2026-12-26T15:30:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680891940&h_vw=y",
   "vid": "680891940",
   "year": 2017
@@ -22301,8 +23001,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi A4/S4/A5/S5",
   "mileage": "",
@@ -22333,8 +23033,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "",
@@ -22354,7 +23054,7 @@
   "sid": "s2837067",
   "summary": "灰色、皮座、合金鈴、保養佳",
   "transmission": "棍波",
-  "updated": "2026-12-25T12:20:00+08:00",
+  "updated": "2026-12-25T16:00:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680897762&h_vw=y",
   "vid": "680897762",
   "year": 2007
@@ -22365,8 +23065,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA45",
   "mileage": "",
@@ -22386,7 +23086,7 @@
   "sid": "s2837083",
   "summary": "行貨 極罕有零字牌簿 地表2.0機器 全原裝 內外極度企理 藍牙車機 AMG跑車座椅 牌費到下年六月",
   "transmission": "自動波",
-  "updated": "2026-12-25T08:08:00+08:00",
+  "updated": "2026-12-26T02:44:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680901339&h_vw=y",
   "vid": "680901339",
   "year": 2014
@@ -22397,8 +23097,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "奧迪",
   "matched": "Audi S3/RS3",
   "mileage": "",
@@ -22429,8 +23129,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "寶馬",
   "matched": "BMW M2/M3/M4",
   "mileage": "41000km",
@@ -22438,19 +23138,23 @@
   "original_price": 768000,
   "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837102/d7964433/2837102_m.jpg",
   "prev_price": null,
-  "price": 738000,
+  "price": 738001,
   "price_dropped": true,
   "price_history": [
    [
     "2026-12-25T15:24+08:00",
     738000
+   ],
+   [
+    "2026-12-27T14:51+08:00",
+    738001
    ]
   ],
   "seats": "4座",
   "sid": "s2837102",
   "summary": "1字行貨、41000km、原廠保養紀錄(還有一次免費換油)、510HP、HUD、H&K音響、碳纖車頂、質素極高",
   "transmission": "自動波",
-  "updated": "2026-12-25T05:50:00+08:00",
+  "updated": "2026-12-27T01:04:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680909406&h_vw=y",
   "vid": "680909406",
   "year": 2021
@@ -22461,8 +23165,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C200",
   "mileage": "",
@@ -22482,7 +23186,7 @@
   "sid": "s2837110",
   "summary": "2017制 1首 行貨AMG 牌費到10/27天窗 黑皮電凳 Keyless go 已改大mon車機、荃灣睇車",
   "transmission": "自動波",
-  "updated": "2026-12-25T14:04:00+08:00",
+  "updated": "2026-12-27T09:49:00+08:00",
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680913517&h_vw=y",
   "vid": "680913517",
   "year": 2017
@@ -22493,8 +23197,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "similar",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz C350e/C63",
   "mileage": "62000km",
@@ -22525,8 +23229,8 @@
   "first_seen": "2026-12-25T15:24+08:00",
   "fuel": "汽油",
   "group": "core",
-  "is_new": true,
-  "last_seen": "2026-12-25T15:24+08:00",
+  "is_new": false,
+  "last_seen": "2026-12-27T14:51+08:00",
   "make": "平治",
   "matched": "Benz CLA250",
   "mileage": "30000公里",
@@ -22582,5 +23286,581 @@
   "url": "https://www.28car.com/sell_dsp.php?h_vid=680904517&h_vw=y",
   "vid": "680904517",
   "year": 2018
+ },
+ "s2837211": {
+  "contact": "阿軒 電話:59390227",
+  "engine": "1500cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "",
+  "model": "C200 AMG FL",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837211/8beeda39/2837211_m.jpg",
+  "prev_price": null,
+  "price": 85000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    85000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837211",
+  "summary": "新車原廠保養至今 牌費至一月 EQboost 後拍鏡頭 藍牙車機 keyless 代步首選 溝女一流 內外新淨 上會分期",
+  "transmission": "自動波",
+  "updated": "2026-12-25T09:25:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680929928&h_vw=y",
+  "vid": "680929928",
+  "year": 2018
+ },
+ "s2837280": {
+  "contact": "Ka Ming 電話:69932936",
+  "engine": "1500cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "",
+  "model": "C200 AMG FL",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837280/8cdf830d/2837280_m.jpg?20261226012103",
+  "prev_price": null,
+  "price": 85000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    85000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837280",
+  "summary": "18製1手 Facelift版 慳油代步房車 1.5EQ Boost 內外非常新 真皮座椅 後排冷氣 carplay 可換車免息分期",
+  "transmission": "自動波",
+  "updated": "2026-12-25T19:45:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680950895&h_vw=y",
+  "vid": "680950895",
+  "year": 2018
+ },
+ "s2837285": {
+  "contact": "Jim 電話:53208068",
+  "engine": "3000cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "寶馬",
+  "matched": "BMW M2/M3/M4",
+  "mileage": "49000km",
+  "model": "M4 COMPETITION G82",
+  "original_price": 808000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837285/e27f431c/2837285_m.jpg",
+  "prev_price": null,
+  "price": 798000,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    798000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837285",
+  "summary": "1字牌簿 49000km 原色黃色 基本改裝(全部有原裝件)車行勿擾 大刀者勿擾 不喜勿插 不急賣",
+  "transmission": "自動波",
+  "updated": "2026-12-26T11:36:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680949128&h_vw=y",
+  "vid": "680949128",
+  "year": 2021
+ },
+ "s2837314": {
+  "contact": "👑!請看留言板!WTS我 電話:69069093",
+  "engine": "2000cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz A45",
+  "mileage": "",
+  "model": "A45 AMG",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837314/28a7a50e/2837314_m.jpg",
+  "prev_price": null,
+  "price": 99800,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    99800
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837314",
+  "summary": "14制 A45 AMG全景天幕AMG桶坐原廠後泊鏡多功能撥片+/-包圍直版車靚保証免修即用歡迎約試",
+  "transmission": "自動波",
+  "updated": "2026-12-26T03:38:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680959351&h_vw=y",
+  "vid": "680959351",
+  "year": 2014
+ },
+ "s2837341": {
+  "contact": "s 電話:90136938",
+  "engine": "1800cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "72000km",
+  "model": "C200 AMG",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837341/5819b818/2837341_m.jpg",
+  "prev_price": null,
+  "price": 23000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    23000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837341",
+  "summary": "2字、72000km、牌費到明年3月、AMG版、低價走、機件正常冷氣凍",
+  "transmission": "自動波",
+  "updated": "2026-12-26T21:27:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680954551&h_vw=y",
+  "vid": "680954551",
+  "year": 2013
+ },
+ "s2837366": {
+  "contact": "Peeta Yuen 電話:91637028",
+  "engine": "6208cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C350e/C63",
+  "mileage": "",
+  "model": "C63 AMG COUPE",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837366/fc8ab974/2837366_m.jpg",
+  "prev_price": null,
+  "price": 128000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    128000
+   ]
+  ],
+  "seats": "4座",
+  "sid": "s2837366",
+  "summary": "2012年出廠 2字 低里數 紅黑雙色真皮電動記憶座椅 雙區恆溫冷氣 Harman/Kardon音響 AppleCarplay 內外新淨",
+  "transmission": "自動波",
+  "updated": "2026-12-26T09:59:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680966940&h_vw=y",
+  "vid": "680966940",
+  "year": 2012
+ },
+ "s2837379": {
+  "contact": "katrina 電話:61691818",
+  "engine": "1500cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "48xxxkm",
+  "model": "C200 AMG FL",
+  "original_price": 138000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837379/9827498b/2837379_m.jpg?20261226151359",
+  "prev_price": null,
+  "price": 118000,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    118000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837379",
+  "summary": "行貨1首、48xxxkm、黑色黑籠、Keyless、後泊鏡頭、CarPlay、AMG Package、可上會trade in",
+  "transmission": "自動波",
+  "updated": "2026-12-26T15:13:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680974684&h_vw=y",
+  "vid": "680974684",
+  "year": 2019
+ },
+ "s2837402": {
+  "contact": "Tom 電話:52229150",
+  "engine": "1991cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz CLA250",
+  "mileage": "9km",
+  "model": "CLA250 AMG",
+  "original_price": 178000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837402/04b300d9/2837402_m.jpg",
+  "prev_price": null,
+  "price": 168001,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    168001
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837402",
+  "summary": "1字 牌費到27年6月29 只行4萬9km 車內氣氛燈 19吋HRE鈴 全景天窗 Apple Carplay 藍牙系統 後泊鏡頭",
+  "transmission": "自動波",
+  "updated": "2026-12-27T12:13:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680981406&h_vw=y",
+  "vid": "680981406",
+  "year": 2020
+ },
+ "s2837409": {
+  "contact": "Rico Chan 電話:46121662",
+  "engine": "3982cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C350e/C63",
+  "mileage": "9萬km",
+  "model": "C63S AMG COUPE EDITION 1",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837409/b3aa6f61/2837409_m.jpg",
+  "prev_price": null,
+  "price": 308000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    308000
+   ]
+  ],
+  "seats": "4座",
+  "sid": "s2837409",
+  "summary": "行貨Edition1 原廠啞灰特別色 1字 9萬km AMG陶瓷剎車 AMG格仔跑車座 猄皮軚 360鏡頭 柏林音響",
+  "transmission": "自動波",
+  "updated": "2026-12-26T08:15:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680982339&h_vw=y",
+  "vid": "680982339",
+  "year": 2016
+ },
+ "s2837410": {
+  "contact": "Gabbles 電郵:gabbles-70.manors@icloud.com",
+  "engine": "1984cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "奧迪",
+  "matched": "Audi S3/RS3",
+  "mileage": "55000咪",
+  "model": "S3 SPORTBACK QUATTRO",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837410/8efd7e9e/2837410_m.jpg?20261226161925",
+  "prev_price": null,
+  "price": 248888,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    248888
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837410",
+  "summary": "頂配、B&O音響、剛換四條新呔、55000咪",
+  "transmission": "自動波",
+  "updated": "2026-12-26T16:19:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680985517&h_vw=y",
+  "vid": "680985517",
+  "year": 2021
+ },
+ "s2837421": {
+  "contact": "Raymond 電話:96193557",
+  "engine": "2000cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "寶馬",
+  "matched": "BMW 430i",
+  "mileage": "5xxxxKM",
+  "model": "430iA COUPE M SPORT",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837421/c8712da3/2837421_m.jpg",
+  "prev_price": null,
+  "price": 278000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    278000
+   ]
+  ],
+  "seats": "4座",
+  "sid": "s2837421",
+  "summary": "0首行貨、5xxxxKM、245匹、8速+/-波箱、M-PACKAGE、氣氛燈、防追撞、越線警報、盲點警示、KEYLESS GO",
+  "transmission": "自動波",
+  "updated": "2026-12-26T05:39:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680976273&h_vw=y",
+  "vid": "680976273",
+  "year": 2022
+ },
+ "s2837436": {
+  "contact": "chris 電話:97769550",
+  "engine": "2000cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "寶馬",
+  "matched": "BMW 320i G20",
+  "mileage": "",
+  "model": "320i M SPORT G20",
+  "original_price": 158000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837436/fede83a2/2837436_m.jpg?20261226170512",
+  "prev_price": null,
+  "price": 148000,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    148000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837436",
+  "summary": "行貨、h/k音響、天窗、keylessgo、後泊鏡、msport包圍、大迫力、頂級半皮猄皮桶座、Bluetooth、gps",
+  "transmission": "自動波",
+  "updated": "2026-12-26T17:05:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680977539&h_vw=y",
+  "vid": "680977539",
+  "year": 2020
+ },
+ "s2837459": {
+  "contact": "Royce 電話:94876662",
+  "engine": "1991cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz CLA250",
+  "mileage": "49000km",
+  "model": "CLA250 AMG",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837459/c062aa4d/2837459_m.jpg",
+  "prev_price": null,
+  "price": 168000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    168000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837459",
+  "summary": "行貨 1首 49000km 19'HRE鈴 360感應 泊車鏡頭 全景天窗 AppleCarplay 自適應巡航定速 氣氛燈 內外極企理",
+  "transmission": "自動波",
+  "updated": "2026-12-26T09:54:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=680994339&h_vw=y",
+  "vid": "680994339",
+  "year": 2020
+ },
+ "s2837499": {
+  "contact": "cheung 電話:96677171",
+  "engine": "1991cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C180/C260",
+  "mileage": "",
+  "model": "C250 COUPE",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837499/f5072e55/2837499_m.jpg",
+  "prev_price": null,
+  "price": 118000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    118000
+   ]
+  ],
+  "seats": "4座",
+  "sid": "s2837499",
+  "summary": "2字 長牌費至下年八月、車爽免維修、keyless 電動記憶座椅、AMG鈴、特大天窗、內外新淨、勤保養、私人自讓",
+  "transmission": "自動波",
+  "updated": "2026-12-26T22:00:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=681006095&h_vw=y",
+  "vid": "681006095",
+  "year": 2018
+ },
+ "s2837555": {
+  "contact": "Tristan 電話:95051625",
+  "engine": "1984cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "similar",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "福士",
+  "matched": "VW Golf GTI/R",
+  "mileage": "",
+  "model": "GOLF GTI MK7",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837555/5dcd1a74/2837555_m.jpg",
+  "prev_price": null,
+  "price": 83800,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    83800
+   ]
+  ],
+  "seats": "4座",
+  "sid": "s2837555",
+  "summary": "紅色、皮座、泊車感應、開蓬、保養佳、咪數少、歡迎試車",
+  "transmission": "自動波",
+  "updated": "2026-12-27T14:04:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=681022295&h_vw=y",
+  "vid": "681022295",
+  "year": 2014
+ },
+ "s2837566": {
+  "contact": "HYERI 電話:62933812",
+  "engine": "1991cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz CLA250",
+  "mileage": "32xxxKM",
+  "model": "CLA250 AMG",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837566/f0853f94/2837566_m.jpg",
+  "prev_price": null,
+  "price": 190000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    190000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837566",
+  "summary": "首次登記2020年 0首 32xxxKM CARPLAY 氣氛燈 前電動記憶猄皮座椅 天窗 KEYLESS 後泊鏡 牌費到27年1月",
+  "transmission": "自動波",
+  "updated": "2026-12-27T12:37:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=681014940&h_vw=y",
+  "vid": "681014940",
+  "year": 2019
+ },
+ "s2837600": {
+  "contact": "王生 電話:95884699",
+  "engine": "1500cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "",
+  "model": "C200 AMG",
+  "original_price": null,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837600/cfc837bd/2837600_m.jpg?20261227140854",
+  "prev_price": null,
+  "price": 88000,
+  "price_dropped": false,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    88000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837600",
+  "summary": "行貨0首、日常代步車、勤保養、無需維修、1500cc慳油引擎、原廠泊車鏡、Keyless、盲點、防撞、藍芽、24cam",
+  "transmission": "自動波",
+  "updated": "2026-12-27T14:08:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=681033273&h_vw=y",
+  "vid": "681033273",
+  "year": 2018
+ },
+ "s2837620": {
+  "contact": "WING 電話:98676675",
+  "engine": "1497cc",
+  "first_seen": "2026-12-27T14:51+08:00",
+  "fuel": "汽油",
+  "group": "core",
+  "is_new": true,
+  "last_seen": "2026-12-27T14:51+08:00",
+  "make": "平治",
+  "matched": "Benz C200",
+  "mileage": "48xxxkm",
+  "model": "C200 AMG FL",
+  "original_price": 128000,
+  "photo": "https://dj1jdjkadk.28car.com/data/image/sell/2837000/2837620/fb4a5a76/2837620_m.jpg?20261227142029",
+  "prev_price": null,
+  "price": 118000,
+  "price_dropped": true,
+  "price_history": [
+   [
+    "2026-12-27T14:51+08:00",
+    118000
+   ]
+  ],
+  "seats": "5座",
+  "sid": "s2837620",
+  "summary": "行貨1首、48xxxkm、黑色黑籠、Keyless、後泊鏡頭、CarPlay、AMG Package、可上會trade in",
+  "transmission": "自動波",
+  "updated": "2026-12-27T14:20:00+08:00",
+  "url": "https://www.28car.com/sell_dsp.php?h_vid=681035551&h_vw=y",
+  "vid": "681035551",
+  "year": 2019
  }
 }
